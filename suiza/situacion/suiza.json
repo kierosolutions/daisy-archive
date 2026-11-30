@@ -2,18 +2,18 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-11-28",
-   "news": "El Parlamento Europeo aprobó el paquete de acuerdos Bilaterales III con Suiza por 584 votos a favor y 13 en contra, según informan 20 Minuten, SRF, Le Temps, Blick y NZZ; la NZZ destaca que el rechazo provino únicamente de la extrema derecha. La UE ha adoptado la denominación «Bilaterales III» y presiona a Suiza para acelerar el proceso, señala la NZZ, mientras el Consejo Nacional suizo debe aún pronunciarse y los políticos de exteriores mantienen el paquete en curso, según la misma fuente. Un eventual referéndum en 2028 podría decidir el destino del tratado, indica SWI swissinfo.ch. Además, la NZZ advierte que los acuerdos podrían costar a Suiza hasta 900 millones de francos más en concepto de trabajadores fronterizos.",
+   "asOf": "2026-11-29",
+   "news": "El Parlamento Europeo aprobó el paquete de acuerdos bilaterales (Bilaterales III) con Suiza por una amplia mayoría de 584 votos a favor y 13 en contra, según informan SRF, NZZ, Blick, Le Temps y 20 Minuten. La votación, descrita como histórica por Tages-Anzeiger, fue respaldada por casi todos los grupos salvo la extrema derecha, señala NZZ. Los nuevos tratados incluyen disposiciones sobre trabajadores fronterizos que podrían costar a Suiza hasta 900 millones de francos adicionales, según NZZ, y también afectan al sector agrícola, indica BauernZeitung. SWI swissinfo.ch destaca la importancia de estos acuerdos para las relaciones bilaterales.",
    "sources": [
+    {
+     "title": "EU-Parlament stimmt Vertragspaket mit der Schweiz zu",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1g5OXZBMGpkam9PYmxJN1FoeUlTUjUxdHJDOXVvSDBLT1kwQzFzVzhST2JSbWRlVmw5bWZ3MHIwWVRkNzgteFZpekU0cldhUTNIcHVTQmhTOGhsSXd0anFiLXR0cVRJZlA3eVBEYl9XSW9XdzUzS0tXdFl2d1hId2EtQVJrXzk1WklCUFRlUk8xV21NQ0hzTGxzb1ZScEg3MDFQUFl0UQ?oc=5"
+    },
     {
      "title": "Neue EU-Verträge: Grenzgänger kosten die Schweiz bis zu 900 Millionen Franken mehr",
      "source": "NZZ",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVHo4VjM4aVJmOUpfRTJyY0hpcktlSmdKUnJkVEhfTy13UG5RZWlHZElyekMzakt6eGdRcHJiZHd6ZUU0bmE5bG9uanBZOUZ1RThWcUJKMUxPbEozLTVtajdBYy1FbUo1UVdHbGJEWnFnbjE4aG9YMnllZ3BQdVhBa0dtRTVZcE1FN2o1aGxoSEdDQ2p0TUtBd3A0T2w3cnUxelZEUVhSdlY5bVdtNFJOSGJYeWYxM2FHSFhVLTFrZw?oc=5"
-    },
-    {
-     "title": "Die EU fremdelte mit dem Begriff der Bilateralen III. Nun übernimmt sie die Wortwahl – und drängt die Schweiz zur Eile",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzRBM2liYWdoQjVicHdtdFd0NTZjcHN6cHU3TW1weEtidmFMRVNBWVczaERBODBjblgzX3hmZVY0Tl8wNWJLOVotb0hjVlEzbUlBWXFvNjYwYXU2RDhYUkJMcjIyZ3E3bjhmNE5kRi1Ca2pXOEhWazFtRE92aExTS0cwc2t2bjJpOWZ2U2xZSy1leXlTWTkySUlKUUpRS0NVOVlZWlV2WmpDaVBXYThFcFZJTXI5VnlhMmNxbFh0ZmRWeTFtYmI0NUJhSWNBNnl4YUtENVQ5SnBiQWUtUGpUdjhfeWZjXzh4dC1QdQ?oc=5"
     },
     {
      "title": "Bilaterale III: Die EU sagt Ja zu Verträgen mit der Schweiz",
@@ -21,9 +21,9 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2E1NjBjMGxfa18tVGE4NXBOUmFyd0Q4UXp4ODVBdFdERUNjdF9oY1ZGdlU1dVJQOTJHblJOZnlyLVJIN09wRTJZelZOTEZ2ZE5pNVB0b0N2Ykw0TEhNZ3hCZzlIdHZHdWVvcjNnUVBNSHpEa2kyUS1za3N1czBqaFdlRlJZMTBoblo1aFVTX25DaklFcjBUMUh0Yw?oc=5"
     },
     {
-     "title": "EU-Parlament stimmt Vertragspaket mit der Schweiz zu",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1g5OXZBMGpkam9PYmxJN1FoeUlTUjUxdHJDOXVvSDBLT1kwQzFzVzhST2JSbWRlVmw5bWZ3MHIwWVRkNzgteFZpekU0cldhUTNIcHVTQmhTOGhsSXd0anFiLXR0cVRJZlA3eVBEYl9XSW9XdzUzS0tXdFl2d1hId2EtQVJrXzk1WklCUFRlUk8xV21NQ0hzTGxzb1ZScEg3MDFQUFl0UQ?oc=5"
+     "title": "Ablehnung nur von ganz rechts: Das EU-Parlament stimmt dem bilateralen Vertrag mit der Schweiz haushoch zu",
+     "source": "NZZ",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlc1Tl9ubHZWY01MQk44ak56MGRYOFBrdmY1NFMwaHFXVFFUeDdMeG9vVFR1SDNKV0xkb0ZpaEpNLWkyZ3N6TXM1dEZFSElEYUZleFdUeS1MU1BSZ1k1eW5rUHh4bEw3UzUxZ2M3eGFsWTRWYmhkTHB1OWdKdzZOZEllMXMta1hrcVY3YjlhWTdQckh2MFFzMThncGc1R0RsWEx0enJYdW1sM3dJYkFNT0g1dEJ0QTBmdW5qWmwzdm1RaG5BZ0FYUFM4ckE1UTJYNEJxOEVTRmoxN3VpN1o2Umxn?oc=5"
     },
     {
      "title": "Bilaterale III: Das Europäische Parlament genehmigt die Abkommen mit der Schweiz",
@@ -36,9 +36,9 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmdkUHFoQ3g4eVV2UGpUaWVENy1ReUtoUjhta1RIdHN2cnRDTjFxMVM5YkhCWnFVMnViN0JUV2h1VkZsSUZRMmFwdzY2R2UwbVhHU3B6QkVYTE01UmlRMzdiOVk3cXNEenc5YTVhRHlrX0FfOHI0cFFnTU53MnVOc19qRThfMm9Oa3RGQVE0bjJJOHBOQm5CYkxQSzVlWUR2TG83dldQT3JnVEVTbDFv?oc=5"
     },
     {
-     "title": "Vor dem Showdown im Nationalrat: Aussenpolitiker halten EU-Vertragspaket auf Kurs",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlYzTGRac1VMOXFDS1F4aHRjdTBKYVZGZFhkcG5wRURYN19VUDkzUjE1ZjM5VFFWUVJNUnJVek9VUmFrRTJ6RW80bG5XWENrVUtrc1Mtc0x6NFhKcTI0cUFRWExwRURTY0hWQVhwVFJMNUowaW1VelNoVVdVODhRRzRCbktHRUJXeDgxa1pKaWxmMTFNV1JNWjg0bW5DNFc2Q0JRbWIwV1M1MVlSdEVMZ3hMeVVuSkFDOWJV?oc=5"
+     "title": "Bilaterale III: Was das EU-Paket für die Bauern bedeutet",
+     "source": "BauernZeitung",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVI3OGtaTmtncDRUWndHWXVtSHVXOUdSanRZMzZ4aUZ0dXJtUmNNR2xnd1VlMF9YaW04aWNHRVg5OHJ5RTdjelljRVpLX20zS3NjN2xMckYtbkRVVlNwbFRaaHRESzliMWpoWVVHeDBZQjVaMFZ2Q242cmsyek9ZLTVlVk0?oc=5"
     },
     {
      "title": "«Ich bin sehr glücklich. Es ist ein historischer Tag», sagt der Franzose nach dem Ja zu den Bilateralen III",
@@ -46,24 +46,24 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODM0ZGg3V3VfRnZuUHJ4b0hzUEQ2WWdiMGlKWjU5dkJubU55SG41UE1jMmpyaTl0T3E1R3VWMGlrUk4yaTlHQmRZLTZGT2d2YzZONUowcFMyZXJYVW14VDZRallkT2NkOVctd296LVM2NFAtUURpSlJKaERJWGhzcUEyZnB2V2ZNSllHeEEyYW1oc1hNX0FVNQ?oc=5"
     },
     {
-     "title": "Bilaterale III: Was das EU-Paket für die Bauern bedeutet",
-     "source": "BauernZeitung",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVI3OGtaTmtncDRUWndHWXVtSHVXOUdSanRZMzZ4aUZ0dXJtUmNNR2xnd1VlMF9YaW04aWNHRVg5OHJ5RTdjelljRVpLX20zS3NjN2xMckYtbkRVVlNwbFRaaHRESzliMWpoWVVHeDBZQjVaMFZ2Q242cmsyek9ZLTVlVk0?oc=5"
-    },
-    {
      "title": "Wie wichtig sind die Bilateralen III für die Schweiz?",
      "source": "SWI swissinfo.ch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkdFT1Vld2NickVzbVFqRG00UUE2NlhrVHIwN2dLSDVaQjZJQk1BaG9YVUxBejl1VDJ4UjM0ZE8xb0dEMFZVdVJJV1JIVURiRl9RUkVJZUdncWJta1RZSVcybjQ2akEzSnZfam4zbWlMaHlvb2Q1bjNHb1V2Uk5tNjR1OG1FdXdtU0dvOG82MzlqZVZHVDc5b0tCUTNNRmh5bExHZy1B?oc=5"
     },
     {
-     "title": "How a 2028 vote could change the fate of the Swiss-EU treaty package",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQblpLb3RrekVsdk9PM0ZGUzZ6VzNlSTYyREZ6bDl2MVZxaVpyMmJra0Q3SVFZOVotalVUcmltem9WdHh4ZFBZYWRWMXhyNzBIOFp4RUdCcnVSaU5BVnYxbGNfb1JkaU5IUU4xRDl0QldPbUpnQ0ZPUjJzbldqWFJjODdlNGtYZ0ZOTERJQ1ZPZGRzRHhmRzJuZmZ4SlJweEltQUZJdm1PNmllY2ROX2NLc3pzZFJnaXk1VnNhRHF0TQ?oc=5"
+     "title": "Auch bei einem Nein zu den Bilateralen III hat die Schweiz Trümpfe in der Hand",
+     "source": "Aargauer Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VXQ3doZi1MZzVpYmxPallGZllzOHVHMnlyMEduWGVhWWF5M0N4RFhtaUZvUDI0VDRfYjZ6cng0R3ItbnZkalNmeTdqSzJseFFxczNzbE9vMENJb3dObGs5dmFrRE0zVmhhOHBMU2NfcVFuWWt3Y1JweGVNbjVhV04ybjBQY0xwYVJkVUUtdU1DNjdOVkxKTkZtWERWME81RUlJQUVmUjJWOTNwQlR1NXFIdXg4SDhPOVVr?oc=5"
     },
     {
-     "title": "Ablehnung nur von ganz rechts: Das EU-Parlament stimmt dem bilateralen Vertrag mit der Schweiz haushoch zu",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlc1Tl9ubHZWY01MQk44ak56MGRYOFBrdmY1NFMwaHFXVFFUeDdMeG9vVFR1SDNKV0xkb0ZpaEpNLWkyZ3N6TXM1dEZFSElEYUZleFdUeS1MU1BSZ1k1eW5rUHh4bEw3UzUxZ2M3eGFsWTRWYmhkTHB1OWdKdzZOZEllMXMta1hrcVY3YjlhWTdQckh2MFFzMThncGc1R0RsWEx0enJYdW1sM3dJYkFNT0g1dEJ0QTBmdW5qWmwzdm1RaG5BZ0FYUFM4ckE1UTJYNEJxOEVTRmoxN3VpN1o2Umxn?oc=5"
+     "title": "«Ich bin offen für Alternativen zu den Bilateralen – aber ich habe bis heute keine gehört»",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkI3RGcxQ3ZoZUxpbDI1c3ZZd3RwZHFEUEpNUlhmUDFYVW9zWFYyeFhVZWw3YnhBMEoxZVZFSmpnMXk1LW9GcTU2dEI3T0ZrV2t0TjFxQjV3MzRlYVJjT1dieFl2Ujd1TGRMWmZsbTY1RHBKT1pOS2p4c1hnZkl2d3BueGZCNS1TNTdLNERtTC1YZTN2OXZrdVpoakZMWTc0QnJPbDZJSUg?oc=5"
+    },
+    {
+     "title": "Die Bilateralen III passieren das Europäische Parlament spielend leicht – mit einem massiven Ja",
+     "source": "Le Temps",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVAzZzFSSXY0SFZyM1dOUjZHdHUyS0hvTUQzakpmLWFiQkJxdjkzRGcyQ1NBbmV2ZkF1ZGZ0ZWdRTU1yQk44d0xQV0xYOHJEazd4dDlkTE4tM2pGZDYtendzRk9yVjVhdTJkTXFFSnlNaUFjOFpxWXZCMDVmT3ZzeFZZRFQ4cGpuT2tKTHhHOHJ0Rko3MzVQZHFsVUpCUnVjVmo5QmtpNVhNVlkzMXVzeEdxbVhYLU52QlQwbTRKNXNTb0lScWc?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
@@ -133,18 +133,13 @@
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-11-28",
-   "news": "Según Newland Chase, Fragomen, Erickson Immigration Group y The Local Switzerland, Suiza mantendrá sin cambios los cupos de permisos de trabajo para nacionales de terceros países (no UE) en 2027. Las publicaciones, fechadas entre el 25 y el 27 de noviembre, indican que los contingentes actuales se mantendrán para el próximo año, lo que afecta a quienes no poseen pasaporte de la UE y buscan autorización de trabajo en Suiza.",
+   "asOf": "2026-11-29",
+   "news": "Varios medios especializados informan que Suiza mantendrá sin cambios los cupos de permisos de trabajo para nacionales de terceros países durante 2027. Newland Chase, Fragomen, Erickson Immigration Group y The Local Switzerland coinciden en que las cuotas actuales para trabajadores no comunitarios permanecerán vigentes el próximo año. La decisión afecta a quienes no poseen pasaporte de la UE y buscan empleo en Suiza.",
    "sources": [
     {
      "title": "Schweiz führt erste Asylsuchende nach Italien zurück",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR19qMGtKdmtoYU1ZMlRtLThaYVlEcWV2UDcwY2JYdnFvc19UdE4wbUtKUXJZU1hZdGduOFR5WUxJQkRpa1hmQVJ6ZTZlSHoyVHdqNnEzTWRLNVExVFpHaF90V1V4WG1UdWo4Vk1zMFctSW9pMTVrbjQ5MnFvQUpVMlF5YkpfZk8tVHhGb1ljVXY1c1VRNU9LbGZLMDRHUGpwWUZ5TG9OY1A5cTZHOHR2cTZPdEE?oc=5"
-    },
-    {
-     "title": "Asylpolitik: Schweiz zeigt Interesse an Abschiebe-Deal mit Ruanda",
-     "source": "Blick",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHJVSDdLb0p0ZmQ4d0hSVTYzb21uTktJVEw0SHhpdFpuTU55anlpT01MbHVJVF9RSWZsQi1CSWExNDR5dHVPd0VrNUg2dEpuRUJFbUk3dXJpNHRtWk03QUdQdVltS1pBaFZVcU9KejJnTVd3bjdZb2dtamtGLXMyelpyUS1CdTVZS3BxUHV4MVJEWXF2Vy0wMVYwdkFtUHh1VTVF?oc=5"
     },
     {
      "title": "Völkermordes in Ruanda: Bundesrat räumt Versäumnisse im Fall Kabuga ein",
@@ -195,6 +190,11 @@
      "title": "European Parliament approves agreements between Switzerland and EU",
      "source": "The Local Switzerland",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMG15aHQ5S09KUlhSY0FmMEZkVk5DalNkYm5DLUJ4dDZDZk5Xd09NRlB3YjA0eVN4VVRDWWU0MFVlM0Z5R0plbWh3bEJvVUlTS25zdDJLaUhLZzdZaFhhemJKVGxrazhSdTBLem1QQ3lOS2YxZ0F1eHFlc2NMTnNnV3ZKQ290ZUlhWllHbzEwM1k2QlB0bDZubXNhSFZjalct?oc=5"
+    },
+    {
+     "title": "Romania Unveils 372-Occupation Shortage List in Major Work Permit Reform",
+     "source": "ProPakistani",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWQmRXekN1LWRuYjJacGlqSHk1UUNKcHlLOS1SVE82VUhOYVcyNnlOaVZ5bHM2V3lHZ05HUy1pbzktZzc1UUpOamR3VmM4Mm80NWxwRnlFSUlEdFNxNUJWNVVSbE02U3lvNDJhc3V2bzVBQmJWYS02dTR0b0E4SzR5WThkUVltRVROWnpQRkY4RThSUHlXU1JObWlkaC1PWFg5dDYwX1c2YnlM0gGyAUFVX3lxTE9DR29WVFhtTmdTQVRjVXdZSjdMRm9fTWcxejN1c0ZYLThvSGdjM0x5WWdORlpYeFhVb0RTRDhDOFB1QXBpZU5NZm0xNkdrSDdmSnhoY2hDSDBQTThvNDdsc2dEQTRNekZ2dVNxcU95VlhhT1VyTFB6OHVuNnVqd3JLblh6UjYyYmNWZm0zWnBZRjFWa0d4OEpTLWd1UFkzU0VaUDIzZ0FsMUtUUmFFT2RhbHc?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
@@ -269,5 +269,5 @@
   }
  },
  "asOf": "2026-11-28",
- "generatedAt": "2026-11-29T07:00:02.778211+00:00"
+ "generatedAt": "2026-11-30T06:00:02.852491+00:00"
 }
