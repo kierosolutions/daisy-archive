@@ -70,7 +70,7 @@
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
-   "asOf": "2026-11-28",
+   "asOf": "2026-11-29",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -99,24 +99,14 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5"
     },
     {
-     "title": "CONVINUS Global Mobility Alert 47.2026",
-     "source": "Legal 500",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1FsRDhROVdJa2U1SEI1YWZjbS1jZHNjZHhubHFYbjNnT1VWMW95MEtta2ZReVFVTjZXUEpaUXducUNUQUFIYmpvMWp2cWk2THlRMWg5WFFweFAwRlBzbVhFUFRLallXaEU5R2JZc3hzZEkxbmYtMlpOeHctR1hLMk5Fd0dwTXlKX21BQjRaY1JNNmlLSDlCbk53?oc=5"
-    },
-    {
      "title": "Australia faces challenging 2027 as early international student figures emerge",
      "source": "The PIE News",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzNpbkR5MkxTTXBQSC1sOTNnTUE4UzZqSW9mWG5xb1ZoRVAxbTB0cm01T2JFMU1abGlaWmlKdGdLdXBlc1hZdC03REpiRk94QlAxYUc2SFE5U2o0UWVkQncxcGtESUs1N1RJNHlBdjRINy1tMHUtTnJpbjFOWXRpQjd2WkRCZEdrVm1fQ25FOEQtbVBYTTdUUnJNTHhJWFAtdjBvNw?oc=5"
     },
     {
-     "title": "Top 10 Easiest European Countries to Get Citizenship",
-     "source": "Get Golden Visa",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XNUg4MVBRSG53MHAwcUo1d3JZVHVKVDVkaFR3ZHFrcU1BX1JJMVRhVlVraHdMLTVaRkZUdEZlZlVFS2c1dEpvckNwZHRyenhpZmQ4OGlPLTRFSzIzNGswaw?oc=5"
-    },
-    {
-     "title": "Top 10 Countries to Immigrate from India in 2026",
-     "source": "Shiksha.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanlvOFc4aTlyeDFPZll4WE5KYUxkRlN6Qjd1OFNoWW9DRzFNN2ZTeUdwWXpkUFF6Q0FONTk2bERMd3R5UHVHYzg0bjZUVnR6bDJrTjZJRTREaXdnT3hLNl84OTZZemxCZ1g3aUVqZ2VGbEx2a0p6U1ZyNTluclE2M3hWOG9tZFFlSmlfeDI2eGNLVWVHVXdDNg?oc=5"
+     "title": "A new competition is emerging on the global study abroad map.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sUDRJdlExdVY0eW5ieVJfdmh6ZEc2QU5LNk15bzFOWUlvQzEydm9pcU1TX21NR1Babmg0WDhRME9PdE5QM2puaURFWnp6ZUt1OTRZaHpTbVBSX29uZ040dzZxRGllNmRaOUthQ3Y3ZzRJNzZpQlp1Q2ZDNmZjdw?oc=5"
     },
     {
      "title": "One Future Conference Switzerland 2027: 100 Fully and Partially Funded Opportunities in Geneva for Applicants Worldwide",
@@ -129,7 +119,7 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWXEyaFBwS0t2eVctSlZkcmQ1cXFiWXpOWWxKT2lwM2VEckxiRVZDeklrbjZmejE3MDlLampudldtQ0tYeFN0RTVNaDVHZnJlWkpEUlN5S1VDTXBvaW5vYVZrMnpKWkJmbG1ULUJrWjdpam41SVA0RlNPZGNOLUhreENtajBWODdvc3c?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 11 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 9 Google News headlines"
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
@@ -201,18 +191,13 @@
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-11-28",
+   "asOf": "2026-11-29",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
      "title": "Schweiz führt erste Asylsuchende nach Italien zurück",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR19qMGtKdmtoYU1ZMlRtLThaYVlEcWV2UDcwY2JYdnFvc19UdE4wbUtKUXJZU1hZdGduOFR5WUxJQkRpa1hmQVJ6ZTZlSHoyVHdqNnEzTWRLNVExVFpHaF90V1V4WG1UdWo4Vk1zMFctSW9pMTVrbjQ5MnFvQUpVMlF5YkpfZk8tVHhGb1ljVXY1c1VRNU9LbGZLMDRHUGpwWUZ5TG9OY1A5cTZHOHR2cTZPdEE?oc=5"
-    },
-    {
-     "title": "Asylpolitik: Schweiz zeigt Interesse an Abschiebe-Deal mit Ruanda",
-     "source": "Blick",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHJVSDdLb0p0ZmQ4d0hSVTYzb21uTktJVEw0SHhpdFpuTU55anlpT01MbHVJVF9RSWZsQi1CSWExNDR5dHVPd0VrNUg2dEpuRUJFbUk3dXJpNHRtWk03QUdQdVltS1pBaFZVcU9KejJnTVd3bjdZb2dtamtGLXMyelpyUS1CdTVZS3BxUHV4MVJEWXF2Vy0wMVYwdkFtUHh1VTVF?oc=5"
     },
     {
      "title": "Völkermordes in Ruanda: Bundesrat räumt Versäumnisse im Fall Kabuga ein",
@@ -223,6 +208,11 @@
      "title": "ETIAS for British Travellers With EU Family Members",
      "source": "https://www.thetraveler.org/",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjN3X1AxRFp6UEZDaThPQmZzWTBQek9IaE9DeXdORmtiUE4xRWcxMGRwemtmYzBManl4NTNpUHdYV09OZzh3Tmhnc29fUWNjSHZnY2pRMWhiYXh2cTR6eUlUQzFtTVFVeUV4aFVucUZ2VmotR1NaLS1hTnd3SzlNVVZqVFdaSW8?oc=5"
+    },
+    {
+     "title": "Solothurn: Verwaltungsgericht stoppt Wegweisung eines 39-jährigen Türken",
+     "source": "Solothurner Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa25OZEQ5MDZOX0p0dmFwcFdmRV8zaUY5elVNYzBUWkVyVC1nRDJidDJQUXZ1UDJxM1lITGFzX05Ddm9VemptUUpGcUF3dlRHcE1nQkw0Uk03aGIxenFSR3AyUlpoZzlVRmJBdmUxeGc1S2xPNUpxMXVCSmdFRF9vVnBUME5QeTMwbDM4eDFXRTZzdXNMRlVwelN2OHNFUVhLVnpPT050OEdIcFk1VUFYZ3hUV2dGME5BcEYyWU92V0h1bmZScS1Db3ZQR2k?oc=5"
     },
     {
      "title": "«Besser ein unterirdisches Dach als gar keins»: Bund zu umstrittenem Asylheim in Aesch",
@@ -241,13 +231,13 @@
     },
     {
      "title": "Sicherheit um Bundesasylzentrum: Stadt Altstätten fordert mehr Massnahmen",
-     "source": "Vaterland online",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUpMTU1PSjdRMVBiaE1BSHlQZnhxc05RUFJhc19nTGREcDVkVHM3dFBUR3FIMndFaHpYN0lEdFBkTEVOby1BYjRZa0huQkdQc1R0SkJvcXVhZ0l0NFJlOGZSSU5ZZ2l6Z3l2Z05LSHExTDNpT0lCcmhyNDNyQm1wVlVhUUNqdWVHWEhRZ2lfcHlhRkMxVERiMFhkUE9kU2p5aXYxY3NCQVlUbk1SQXFNZ1RMbVR3cG1adjd0M21CZFp3dnB2LWJnbEZFdUJINDhr?oc=5"
+     "source": "St. Galler Tagblatt",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR2w1Um03NTlWT0pXMXd1TjRURkdJeGowUHRiRTZ1bTFuWGk5bUczam9xbEJpYk4xWVA1TnVwVndzQXFhTHZ1VEpQcm1GclQxUTFYbFNXSlU3S21wWEhxQmVsVXJMV3h5dTRtNmQzMFBDLUhlZ1J5WlBIenVtZE5aWHNDMG1BTVl6d185c2ZfLWJtUGZKLTUtckt0dlRiLS1NUHJEUk1yNFFqUllxNUpZUnA3REFzdWw0OGNsM3FrQ2owN1k2TVNLcFg2bGQtcEs2dHFTb21raXRrTHJX?oc=5"
     },
     {
-     "title": "Bundesrat räumt nach Untersuchung Versäumnisse im Fall Kabuga ein",
-     "source": "Radio Central",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlE1OGlxd1pKamM4RFFRZ3dRMUxVQmYybUZKSkNkTjktMUFJRzMzdFFmZVJQaG1PbVd6dnc3ZGVSUkM0RXgxVWJlUVlCUXR0RUg3Z3BXbFZ2SWE0bERaNDVVbGxqNm5OZ0EydHhiQlN4enZBZ2lhajVEdzFZeFpvTDdmUlFpUkZ1azZzTW9yYldaZUt2NHlBWjZ2SlZ0QzE1dUY4Z2dka3dHLVA0QXpPbVZCNXlRcnJrNWc?oc=5"
+     "title": "Die Schweiz bald wie China? Fachleute warnen vor gläsernem Bürger",
+     "source": "Südostschweiz",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd01pcHNjeHVFZnZEUXVJdjM5VW92eFpvam53MGlZRXQ1V3QtRUZoMEV6OE1YazdXM1dTSHJiRmhFNHFVZFMtR21fc1VUamdaWk10MXY4VVc5RG9fZDZ5RkF6SVBHdXNMeXo5NWcyTTkybVJpWTd6a05PTm50VnBJMnFBMFhUaHBDMU5SdURaS1ZsZHRQVzdIbjBaQlBaYWRYbnF1SjV0MWtuaGVfS195WFdLcDNUWl9sUG9nanJB?oc=5"
     },
     {
      "title": "Stoppt die Ausschaffung von Dilan Pınar: Schutz und Aufenthaltsrecht statt Lebensgefahr!",
@@ -268,6 +258,6 @@
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   }
  },
- "asOf": "2026-11-28",
- "generatedAt": "2026-11-30T06:00:02.852491+00:00"
+ "asOf": "2026-11-29",
+ "generatedAt": "2026-11-30T07:00:02.520183+00:00"
 }
