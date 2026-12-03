@@ -2,23 +2,33 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-01",
-   "news": "El Parlamento Europeo aprobó el paquete de acuerdos Bilaterales III con Suiza por una amplia mayoría de 584 votos a favor y 13 en contra, según informan SRF, NZZ, Blick, Le Temps y 20 Minuten. La votación, calificada de histórica por el diario Tages-Anzeiger, fue seguida por el lanzamiento de una campaña de apoyo a los acuerdos, reportada por Der Bund. Por su parte, Watson señala que la opinión pública suiza se muestra mayoritariamente favorable a los nuevos convenios. SWI swissinfo.ch advierte que una eventual votación en 2028 podría modificar el futuro del tratado.",
+   "asOf": "2026-12-02",
+   "news": "El Parlamento Europeo aprobó el paquete de acuerdos bilaterales III con Suiza por 584 votos a favor y 13 en contra, según 20 Minuten (25 nov); NZZ, Blick, Le Temps y SRF también informaron de la aprobación. Los partidarios lanzaron una campaña con «infinitos argumentos a favor de los Bilaterales III», según Tages-Anzeiger (30 nov). Watson (1 dic) indica que los suizos ven positivamente los nuevos pactos. SRF (1 dic) publicó preguntas y respuestas sobre el acuerdo marco.  \n\nNZZ (25 nov) advirtió que los trabajadores fronterizos podrían costar a Suiza hasta 900 millones de francos. 20 Minuten (30 nov) reportó que economistas proponen una tasa de 10 a 25 francos para los recién llegados. Thurgauer Zeitung (30 nov) señaló que la inmigración impulsa los alquileres. SWI swissinfo.ch (23 nov) analizó la importancia de los Bilaterales III para Suiza.",
    "sources": [
     {
-     "title": "«Unendlich viele Argumente für die Bilateralen III»: Befürworter starten mit Kampagne",
-     "source": "Der Bund",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWFJNHBHbHNybDBvaHlEZU5kMU1lS3Z3X0lhcWxxM2s4eWRkZi1UbDIzVUFXMENWY0gweWctZmN5T21sQUp3S1A5VXUweHcyTm9YN1MzUEpPNG5yTXJMNHdMX1JKcmxGNkpQeTl0VTUweHlTZjdvNVRrdlNyajU1cjA2Y0t2Yy1pNUdITWpvWURiMnhPbG5hMnlpN0k?oc=5"
+     "title": "Vier spannende Fragen und Antworten zum EU-Rahmenvertrag",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFJuSEpUdUtoWHhZZ0h6OTBPaHZTVzVxMVFFemdfSG9pY0hjNk56a09obUZadUlwRXREX0Z4dXdzeVRDMnRveDBnbVNLWTY3TF9QRklKMjRsX1BVTml0NEtkRnRKb3lSV05OaDBWN09oSFUxdUlKTTlJdDNad2VHTDJzeW9PVTBTWHVYOFlOVGpsRnlybHNoMG9WWE9DYW1lVVRmeno5bnRUNEJPREE?oc=5"
     },
     {
-     "title": "EU-Parlament stimmt Vertragspaket mit der Schweiz zu",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1g5OXZBMGpkam9PYmxJN1FoeUlTUjUxdHJDOXVvSDBLT1kwQzFzVzhST2JSbWRlVmw5bWZ3MHIwWVRkNzgteFZpekU0cldhUTNIcHVTQmhTOGhsSXd0anFiLXR0cVRJZlA3eVBEYl9XSW9XdzUzS0tXdFl2d1hId2EtQVJrXzk1WklCUFRlUk8xV21NQ0hzTGxzb1ZScEg3MDFQUFl0UQ?oc=5"
+     "title": "«Unendlich viele Argumente für die Bilateralen III»: Befürworter starten mit Kampagne",
+     "source": "Tages-Anzeiger",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUxQb1drbTkwOWdVYVZ3cHFCUV91NF9VMjlaT1RZSnJoc1dJVk44bEYxWWpteVNBYXIxMldBZEpVb3lwU1BXR2FSX1loV3BjY2hxMzVPQm55elFiZ3JCTFl4T3J1S1FOR21PaUNjRUlxSUdMLXVaMnkzUllVSXV0QkstSnZqTXZfMDQwTWRMNHlkWHZMVWVhSnNxb0JzT2RLSDktRg?oc=5"
+    },
+    {
+     "title": "Schweizer stehen neuen Abkommen mit der EU eher positiv gegenüber",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnAyTFk2emFCZ3VXQnZySjZWdUFWdFByYVlSUFFvY3VkUl81NDNKY2wydjdkc1ZtT2lfRW02TUpuTGR2ZFA3YnhtdXBNb1E3UlIyX0dGcTNjdEZxN1F1NXZsdGNEUEZXcTdHam43cmVfLTg3eXloMDVwY05jcjlUVWEyN2ZKc0pNRktjZG1ZZmgwcGhUMnYzRm9RejlWeS1vSUVwQ2JOeXdmRjBnVy1KVmxiVzBJVzZwcmlvRA?oc=5"
     },
     {
      "title": "Ablehnung nur von ganz rechts: Das EU-Parlament stimmt dem bilateralen Vertrag mit der Schweiz haushoch zu",
      "source": "NZZ",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlc1Tl9ubHZWY01MQk44ak56MGRYOFBrdmY1NFMwaHFXVFFUeDdMeG9vVFR1SDNKV0xkb0ZpaEpNLWkyZ3N6TXM1dEZFSElEYUZleFdUeS1MU1BSZ1k1eW5rUHh4bEw3UzUxZ2M3eGFsWTRWYmhkTHB1OWdKdzZOZEllMXMta1hrcVY3YjlhWTdQckh2MFFzMThncGc1R0RsWEx0enJYdW1sM3dJYkFNT0g1dEJ0QTBmdW5qWmwzdm1RaG5BZ0FYUFM4ckE1UTJYNEJxOEVTRmoxN3VpN1o2Umxn?oc=5"
+    },
+    {
+     "title": "Neue EU-Verträge: Grenzgänger kosten die Schweiz bis zu 900 Millionen Franken mehr",
+     "source": "NZZ",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVHo4VjM4aVJmOUpfRTJyY0hpcktlSmdKUnJkVEhfTy13UG5RZWlHZElyekMzakt6eGdRcHJiZHd6ZUU0bmE5bG9uanBZOUZ1RThWcUJKMUxPbEozLTVtajdBYy1FbUo1UVdHbGJEWnFnbjE4aG9YMnllZ3BQdVhBa0dtRTVZcE1FN2o1aGxoSEdDQ2p0TUtBd3A0T2w3cnUxelZEUVhSdlY5bVdtNFJOSGJYeWYxM2FHSFhVLTFrZw?oc=5"
     },
     {
      "title": "Bilaterale III: Die EU sagt Ja zu Verträgen mit der Schweiz",
@@ -31,39 +41,29 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa09qYjhxeTh4WHhJWmhFNFVDSkVPVEtkTTV3LWVvSTdpd1pfYmpjaWFXZTU3dldtalI3TTJIZEpLa01xenFQdTY0Y283QUJhcGE5cFp5Z2c4WjhrZDJHNVZVeFBMNnF3aC1YXzNiajAwZzQ0OTZqLWJkRTdheTBBN3FYQ0pMaVJpaGxGZlpoMEdIT0JlR3g4MmxVNGYwdEkxajJyeUNuY1pOandHbXZWejVFOA?oc=5"
     },
     {
-     "title": "10 bis 25 Franken pro Tag: Ökonomen schlagen Abgabe für Neuzugewanderte vor",
-     "source": "20 Minuten",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVJsY2tXc1cweG90OWlPVmxJRTB0XzJ3cXdpN1phQTFCRUI4WVN3SXc3djhScUhmYzZBSk0xdUZGbVZJYjJlQTVZOHlKZUYxcmEzN1RPdm5fWWlHelJIZDhhQkhzeHFfQng4aHdETS1iajVmTllWcWxsekh5b1dKdjlPTlhtSzdBckphQWlCWWVZLW9YYlZTZ3UxU2U?oc=5"
-    },
-    {
      "title": "584 zu 13 Stimmen: EU-Parlament sagt Ja zu den Bilateralen III mit der Schweiz",
      "source": "20 Minuten",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmdkUHFoQ3g4eVV2UGpUaWVENy1ReUtoUjhta1RIdHN2cnRDTjFxMVM5YkhCWnFVMnViN0JUV2h1VkZsSUZRMmFwdzY2R2UwbVhHU3B6QkVYTE01UmlRMzdiOVk3cXNEenc5YTVhRHlrX0FfOHI0cFFnTU53MnVOc19qRThfMm9Oa3RGQVE0bjJJOHBOQm5CYkxQSzVlWUR2TG83dldQT3JnVEVTbDFv?oc=5"
     },
     {
-     "title": "«Ich bin sehr glücklich. Es ist ein historischer Tag», sagt der Franzose nach dem Ja zu den Bilateralen III",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODM0ZGg3V3VfRnZuUHJ4b0hzUEQ2WWdiMGlKWjU5dkJubU55SG41UE1jMmpyaTl0T3E1R3VWMGlrUk4yaTlHQmRZLTZGT2d2YzZONUowcFMyZXJYVW14VDZRallkT2NkOVctd296LVM2NFAtUURpSlJKaERJWGhzcUEyZnB2V2ZNSllHeEEyYW1oc1hNX0FVNQ?oc=5"
+     "title": "10 bis 25 Franken pro Tag: Ökonomen schlagen Abgabe für Neuzugewanderte vor",
+     "source": "20 Minuten",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVJsY2tXc1cweG90OWlPVmxJRTB0XzJ3cXdpN1phQTFCRUI4WVN3SXc3djhScUhmYzZBSk0xdUZGbVZJYjJlQTVZOHlKZUYxcmEzN1RPdm5fWWlHelJIZDhhQkhzeHFfQng4aHdETS1iajVmTllWcWxsekh5b1dKdjlPTlhtSzdBckphQWlCWWVZLW9YYlZTZ3UxU2U?oc=5"
     },
     {
-     "title": "How a 2028 vote could change the fate of the Swiss-EU treaty package",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQblpLb3RrekVsdk9PM0ZGUzZ6VzNlSTYyREZ6bDl2MVZxaVpyMmJra0Q3SVFZOVotalVUcmltem9WdHh4ZFBZYWRWMXhyNzBIOFp4RUdCcnVSaU5BVnYxbGNfb1JkaU5IUU4xRDl0QldPbUpnQ0ZPUjJzbldqWFJjODdlNGtYZ0ZOTERJQ1ZPZGRzRHhmRzJuZmZ4SlJweEltQUZJdm1PNmllY2ROX2NLc3pzZFJnaXk1VnNhRHF0TQ?oc=5"
-    },
-    {
-     "title": "Schweizer stehen neuen Abkommen mit der EU eher positiv gegenüber",
-     "source": "Watson",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnAyTFk2emFCZ3VXQnZySjZWdUFWdFByYVlSUFFvY3VkUl81NDNKY2wydjdkc1ZtT2lfRW02TUpuTGR2ZFA3YnhtdXBNb1E3UlIyX0dGcTNjdEZxN1F1NXZsdGNEUEZXcTdHam43cmVfLTg3eXloMDVwY05jcjlUVWEyN2ZKc0pNRktjZG1ZZmgwcGhUMnYzRm9RejlWeS1vSUVwQ2JOeXdmRjBnVy1KVmxiVzBJVzZwcmlvRA?oc=5"
-    },
-    {
-     "title": "Wie wichtig sind die Bilateralen III für die Schweiz?",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkdFT1Vld2NickVzbVFqRG00UUE2NlhrVHIwN2dLSDVaQjZJQk1BaG9YVUxBejl1VDJ4UjM0ZE8xb0dEMFZVdVJJV1JIVURiRl9RUkVJZUdncWJta1RZSVcybjQ2akEzSnZfam4zbWlMaHlvb2Q1bjNHb1V2Uk5tNjR1OG1FdXdtU0dvOG82MzlqZVZHVDc5b0tCUTNNRmh5bExHZy1B?oc=5"
+     "title": "EU-Parlament stimmt Vertragspaket mit der Schweiz zu",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1g5OXZBMGpkam9PYmxJN1FoeUlTUjUxdHJDOXVvSDBLT1kwQzFzVzhST2JSbWRlVmw5bWZ3MHIwWVRkNzgteFZpekU0cldhUTNIcHVTQmhTOGhsSXd0anFiLXR0cVRJZlA3eVBEYl9XSW9XdzUzS0tXdFl2d1hId2EtQVJrXzk1WklCUFRlUk8xV21NQ0hzTGxzb1ZScEg3MDFQUFl0UQ?oc=5"
     },
     {
      "title": "Zuwanderung treibt die Mieten: Ökonomen beziffern den Effekt",
      "source": "Thurgauer Zeitung",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWsxVXpkVkVUUkpDMTlsS0JuZm1hNUQ5aC0xMmpLdy0ydmtfOXVuN0ROaHA0dmR3QTBPRHM1VC1vN3pyUnpxNWx5eVJuNU5zQ2RVV2FaRTM3NGsza20wLUN3U29lVklRVmJhRFBNOTBReTF1MElNLVJDT2xBUHg4ODM5eE9UOF81NlV3bXNUR00tQmIyNlVkcw?oc=5"
+    },
+    {
+     "title": "Wie wichtig sind die Bilateralen III für die Schweiz?",
+     "source": "SWI swissinfo.ch",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkdFT1Vld2NickVzbVFqRG00UUE2NlhrVHIwN2dLSDVaQjZJQk1BaG9YVUxBejl1VDJ4UjM0ZE8xb0dEMFZVdVJJV1JIVURiRl9RUkVJZUdncWJta1RZSVcybjQ2akEzSnZfam4zbWlMaHlvb2Q1bjNHb1V2Uk5tNjR1OG1FdXdtU0dvOG82MzlqZVZHVDc5b0tCUTNNRmh5bExHZy1B?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
@@ -123,14 +123,9 @@
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-12-01",
-   "news": "Varios medios confirman que Suiza mantendrá sin cambios los contingentes de permisos de trabajo para nacionales de terceros países en 2027. Deloitte, Newland Chase, Fragomen, The Local Switzerland y Nau informan que las cuotas para profesionales de fuera de la UE permanecerán iguales, lo que afecta a quienes no tienen pasaporte comunitario y buscan empleo en Suiza. En materia de asilo, SRF señala que el proyecto piloto en el centro federal de Deitingen ha sido suspendido el 1 de diciembre y que se han realizado los primeros retornos de solicitantes de asilo a Italia el 26 de noviembre, mientras Watson indica que el plan de alojamiento separado para solicitantes renitentes queda en pausa el 1 de diciembre.",
+   "asOf": "2026-12-02",
+   "news": "Varias fuentes especializadas confirman que Suiza mantendrá sin cambios los cupos de permisos de trabajo para nacionales de terceros países en 2027. Newland Chase (26 de noviembre), The Local Switzerland (25 de noviembre), Fragomen (27 de noviembre), Deloitte (30 de noviembre) y Erickson Immigration Group (30 de noviembre) coinciden en que las cuotas actuales para ciudadanos no pertenecientes a la UE/EFTA permanecerán invariadas el próximo año.",
    "sources": [
-    {
-     "title": "Switzerland Maintains Work Permit Quotas for 2027",
-     "source": "Deloitte",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSV9aNHhQWXF5NWpaMlAybldxZW5lZzltLVV4TDJhb2NkenQ0S3lvM29QWmxNWU45Q1RPdGZJVUdFTFliYzRYdjJZcUg5bC02d3F3LUppTy1pbW9WTXN2WG94YzROZmFMZHFhTTJCVjliRWJDd0NZdTdfc3RvYmVtajRRNGZjV2p5bmhfNmVLbFZJbjdfSHVGU0tEVHhYb2lUQ2tyQmowNA?oc=5"
-    },
     {
      "title": "Bundesasylzentrum bei Deitingen SO: Pilotprojekt sistiert",
      "source": "SRF",
@@ -152,14 +147,34 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ19zdk9sRHRCNnpVTFl4cl9VaGhtQ25XUUJ2U1BFUGRWampVMEdDX1R5c0YybnBENkVuWjh5blR5WktQVEVMaHFlRGZDTXV5dUpIcHBhZlBKbi04NEVWei1TU2dnWGhTbm1Odll5Qi1icjJod280bm94cE5sblR2LXJfX0MxTDVWQ3R6c1N6UUcyNmdYbHBtT0pCOTA?oc=5"
     },
     {
+     "title": "Switzerland Maintains Work Permit Quotas for 2027",
+     "source": "Deloitte",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSV9aNHhQWXF5NWpaMlAybldxZW5lZzltLVV4TDJhb2NkenQ0S3lvM29QWmxNWU45Q1RPdGZJVUdFTFliYzRYdjJZcUg5bC02d3F3LUppTy1pbW9WTXN2WG94YzROZmFMZHFhTTJCVjliRWJDd0NZdTdfc3RvYmVtajRRNGZjV2p5bmhfNmVLbFZJbjdfSHVGU0tEVHhYb2lUQ2tyQmowNA?oc=5"
+    },
+    {
      "title": "Switzerland: Unchanged Quotas in 2027",
      "source": "Fragomen",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMVF1elQxckk0bHo2UjgxTzhTZUx0SW5hTE1ONEt0azVuZUpUZ2N6WEFMTDE3ajFLUHBadXVJeXZ6dFpiZXlCXzBVRnl3MEc3ZmpYZ3ROVHhKSTcwY3hMQXQxOFFkNmxyRHp2M1g4RjNqN3ROU1NGUGI0UEd2T3c3Uw?oc=5"
     },
     {
+     "title": "Switzerland Maintains 2027 Third-Country Work Permit Quotas",
+     "source": "Erickson Immigration Group",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY3JJOWV0VVNhRkQ2UkdNSGRfLVBqX2x2MmxINE5DZUl2a0Zla0xpa213ZEV0M3VtYVRvTUFER1U4V045UGJ3LWowSTV4LVRLZkRKMVVTZlg5RUZfb2NHVmQxYXZrR3V0bTM2Q1VhMU9LRWQxU3NqTF9YYjctSUZQS0w5d3lrQQ?oc=5"
+    },
+    {
      "title": "REVEALED: Switzerland's 2027 work permit quotas for non-EU nationals",
      "source": "The Local Switzerland",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkJ3NnlQWnJTQzdsNXc4eXR4QnRDMThiNVExZFBsUERTSlF5TWY3a0U2V3J4MDJ5LVkyZGhTb3V0ZXlyZTgtd2NPTWRpVmdrOTNJSnlTYzhNQzFhalYwNjBmLVRwRjU4UWJYM3NUZ3ZBUUFaN29PX3E5cWltYXN0RExGSjlTQTFnOW9INjFqdFphdHpJWFZlakhLekVMUDdk?oc=5"
+    },
+    {
+     "title": "CONVINUS Global Mobility Alert 44.2026",
+     "source": "Legal 500",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHFQcmlNX1lGWWZWUHZRbFBDZzJ3VXBIOW9NRTJWOVlWVkQ5THladnpCU0FRWHpxOGFZSmhxRkFubUhxUG5pdkpURno5ak1EZDlOb2tOaHdoRHhKOUNYWGgyekZiTXRFbWo0YmhyZlNhQzlWMmhia1F4TkN5X3ZJczFqSmQ5WXZCRjVQaWx2X0p5cHRwMm1KV1Nn?oc=5"
+    },
+    {
+     "title": "Flows Decree Italy: choosing the right hiring route and testing readiness",
+     "source": "Global Advisory Experts",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3RiV0FKVUVKeDJFc2RFQndqeG5kQmlLUUJ3THU4NFdJUVo2QTFwNWU1bWtzUlJwc21LNDFyamljTHhXTXNyZkJENm9MekJndDJQemQ2SU5Pa1VKYl96RUNiZUZaYUhWLUlmZDlRYm1nd09VYXN5T0l5TzlUVGczbVAweFNXVzF6TUtPaGFB?oc=5"
     },
     {
      "title": "Romania: New Unified Work Permit System and Online System Implemented",
@@ -170,21 +185,6 @@
      "title": "Amsterdam to host free Christmas markets, gift swaps and workshops",
      "source": "IamExpat",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlVMLWZoUTB1UzEwLWhpRGp1cmJZSlFpTDNqOFdtWHA0TWNJbURCYUQzSjJ6YVlVV0dKdVJjVkxMSUY4c215M1hzZU9BSks0Skl1cFRWcFU4YXVFSDVnbkQwd2lHQVNZWEFkMS1wY1ZKOFc2cjljb2l1SjJ4MHBRbnVVTm52U3JMMU1zMDhEd2tDdF9XX1NzeDZJV2FzOFpKRllWM09BMGNqOFRVSW94cA?oc=5"
-    },
-    {
-     "title": "Six big news stories from Switzerland you need to catch up on this week",
-     "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU04NlhKSW5kUV9tWTFMcGM5R2JFWExsM0xuYnJPeEZsTmN6eEU4a2prTVhncHJYbWJHTl9wcU5oTGc0Z09FYXJ0NGVDSWpfR1Fsc2FLX0dYYnB4Znc3ZXktUnVhd1lGNHZNRU52clA5TXRmcF9ST3N4RWxrZEFMdnBrLXVScElucktlU0ZIVlduR1l6dUEyajZ6UG1pV0I3UkNvZjNuZHJObGM?oc=5"
-    },
-    {
-     "title": "Romania Unveils 372-Occupation Shortage List in Major Work Permit Reform",
-     "source": "ProPakistani",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWQmRXekN1LWRuYjJacGlqSHk1UUNKcHlLOS1SVE82VUhOYVcyNnlOaVZ5bHM2V3lHZ05HUy1pbzktZzc1UUpOamR3VmM4Mm80NWxwRnlFSUlEdFNxNUJWNVVSbE02U3lvNDJhc3V2bzVBQmJWYS02dTR0b0E4SzR5WThkUVltRVROWnpQRkY4RThSUHlXU1JObWlkaC1PWFg5dDYwX1c2YnlM0gGyAUFVX3lxTE9DR29WVFhtTmdTQVRjVXdZSjdMRm9fTWcxejN1c0ZYLThvSGdjM0x5WWdORlpYeFhVb0RTRDhDOFB1QXBpZU5NZm0xNkdrSDdmSnhoY2hDSDBQTThvNDdsc2dEQTRNekZ2dVNxcU95VlhhT1VyTFB6OHVuNnVqd3JLblh6UjYyYmNWZm0zWnBZRjFWa0d4OEpTLWd1UFkzU0VaUDIzZ0FsMUtUUmFFT2RhbHc?oc=5"
-    },
-    {
-     "title": "Kontingente für Fachleute aus Drittstaaten bleiben 2027 unverändert",
-     "source": "Nau",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG4xY0NZT0lhdlV3NU1WdFhnQ2Z0MDJhZ0dwYWlfRkhtZDFnME5mbWNtMU5hZkV3VUR4anQ2dExGYUZudmpBQ3Y0TktxYkZuVGhjRVFtblVXLVNTUUNVczVmWEpSNjZoTnMwWWRHNG8tSWlMQVJqTllBaVdqNllLbWM5Sk8xOWN0SkhaMzVxS3VYOFJydGstOHhoRkFpZHZBbTRnQkxTRzlZYk5I?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
@@ -244,5 +244,5 @@
   }
  },
  "asOf": "2026-12-01",
- "generatedAt": "2026-12-02T07:00:02.215643+00:00"
+ "generatedAt": "2026-12-03T06:00:02.389425+00:00"
 }
