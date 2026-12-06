@@ -2,8 +2,8 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-04",
-   "news": "Según SRF, el 1 de diciembre se publicaron preguntas y respuestas sobre el acuerdo marco con la UE, mientras Watson informó que los suizos ven positivamente los nuevos acuerdos. El Parlamento Europeo aprobó el paquete de los Bilaterales III con 584 votos a favor y 13 en contra, según 20 Minuten y SRF, y Blick confirmó el visto bueno de la UE. La NZZ advirtió que los trabajadores fronterizos podrían costar hasta 900 millones de francos adicionales. Además, 20 Minuten reportó una propuesta de economistas de cobrar entre 10 y 25 francos diarios a los recién llegados, y la Luzerner Zeitung señaló que la inmigración impulsa los alquileres. SWI swissinfo.ch destacó que una votación en 2028 podría cambiar el destino del tratado. Estos avances afectan a los titulares de pasaporte UE interesados en residir en Suiza.",
+   "asOf": "2026-12-05",
+   "news": "SRF publicó un análisis con preguntas y respuestas sobre el acuerdo marco con la UE, mientras que Watson informó que la población suiza ve con buenos ojos nuevos acuerdos con el bloque comunitario. Blick confirmó que la UE dio luz verde a los tratados de los Bilaterales III con Suiza. En paralelo, 20 Minuten recogió una propuesta de economistas que sugiere una tasa diaria de 10 a 25 francos para personas que se trasladen a vivir al país, y el Tages-Anzeiger señaló que los partidarios de los Bilaterales III han lanzado una campaña a favor. La Aargauer Zeitung añadió que, en la votación popular, el requisito del Ständemehr seguirá rigiendo según el principio de «redlich währt am längsten».",
    "sources": [
     {
      "title": "Vier spannende Fragen und Antworten zum EU-Rahmenvertrag",
@@ -16,16 +16,6 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnAyTFk2emFCZ3VXQnZySjZWdUFWdFByYVlSUFFvY3VkUl81NDNKY2wydjdkc1ZtT2lfRW02TUpuTGR2ZFA3YnhtdXBNb1E3UlIyX0dGcTNjdEZxN1F1NXZsdGNEUEZXcTdHam43cmVfLTg3eXloMDVwY05jcjlUVWEyN2ZKc0pNRktjZG1ZZmgwcGhUMnYzRm9RejlWeS1vSUVwQ2JOeXdmRjBnVy1KVmxiVzBJVzZwcmlvRA?oc=5"
     },
     {
-     "title": "Neue EU-Verträge: Grenzgänger kosten die Schweiz bis zu 900 Millionen Franken mehr",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVHo4VjM4aVJmOUpfRTJyY0hpcktlSmdKUnJkVEhfTy13UG5RZWlHZElyekMzakt6eGdRcHJiZHd6ZUU0bmE5bG9uanBZOUZ1RThWcUJKMUxPbEozLTVtajdBYy1FbUo1UVdHbGJEWnFnbjE4aG9YMnllZ3BQdVhBa0dtRTVZcE1FN2o1aGxoSEdDQ2p0TUtBd3A0T2w3cnUxelZEUVhSdlY5bVdtNFJOSGJYeWYxM2FHSFhVLTFrZw?oc=5"
-    },
-    {
-     "title": "584 zu 13 Stimmen: EU-Parlament sagt Ja zu den Bilateralen III mit der Schweiz",
-     "source": "20 Minuten",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmdkUHFoQ3g4eVV2UGpUaWVENy1ReUtoUjhta1RIdHN2cnRDTjFxMVM5YkhCWnFVMnViN0JUV2h1VkZsSUZRMmFwdzY2R2UwbVhHU3B6QkVYTE01UmlRMzdiOVk3cXNEenc5YTVhRHlrX0FfOHI0cFFnTU53MnVOc19qRThfMm9Oa3RGQVE0bjJJOHBOQm5CYkxQSzVlWUR2TG83dldQT3JnVEVTbDFv?oc=5"
-    },
-    {
      "title": "Bilaterale III: Die EU sagt Ja zu Verträgen mit der Schweiz",
      "source": "Blick",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2E1NjBjMGxfa18tVGE4NXBOUmFyd0Q4UXp4ODVBdFdERUNjdF9oY1ZGdlU1dVJQOTJHblJOZnlyLVJIN09wRTJZelZOTEZ2ZE5pNVB0b0N2Ykw0TEhNZ3hCZzlIdHZHdWVvcjNnUVBNSHpEa2kyUS1za3N1czBqaFdlRlJZMTBoblo1aFVTX25DaklFcjBUMUh0Yw?oc=5"
@@ -36,41 +26,51 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVJsY2tXc1cweG90OWlPVmxJRTB0XzJ3cXdpN1phQTFCRUI4WVN3SXc3djhScUhmYzZBSk0xdUZGbVZJYjJlQTVZOHlKZUYxcmEzN1RPdm5fWWlHelJIZDhhQkhzeHFfQng4aHdETS1iajVmTllWcWxsekh5b1dKdjlPTlhtSzdBckphQWlCWWVZLW9YYlZTZ3UxU2U?oc=5"
     },
     {
-     "title": "Zuwanderung treibt die Mieten: Ökonomen beziffern den Effekt",
-     "source": "Luzerner Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcU1KdG1Ua1RSRnUwU2dTQnBEVGtBcUIxV2FGVUxRMzFJRnBNYS1adGxTVGtwd0JuWndfdTB1RXpRb1hRLXNXb3dvM0dNQVBmNG9rT0Z6Vy1qSEdGQWZGcFJyUm5IazdSZXRzQmIwWDdKZHNxeDEzUXByVFVPY1VCaUE4RldpVWNHZEUxejJhUVVYTjFsY3kzbw?oc=5"
-    },
-    {
-     "title": "EU-Parlament stimmt Vertragspaket mit der Schweiz zu",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1g5OXZBMGpkam9PYmxJN1FoeUlTUjUxdHJDOXVvSDBLT1kwQzFzVzhST2JSbWRlVmw5bWZ3MHIwWVRkNzgteFZpekU0cldhUTNIcHVTQmhTOGhsSXd0anFiLXR0cVRJZlA3eVBEYl9XSW9XdzUzS0tXdFl2d1hId2EtQVJrXzk1WklCUFRlUk8xV21NQ0hzTGxzb1ZScEg3MDFQUFl0UQ?oc=5"
-    },
-    {
-     "title": "How a 2028 vote could change the fate of the Swiss-EU treaty package",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQblpLb3RrekVsdk9PM0ZGUzZ6VzNlSTYyREZ6bDl2MVZxaVpyMmJra0Q3SVFZOVotalVUcmltem9WdHh4ZFBZYWRWMXhyNzBIOFp4RUdCcnVSaU5BVnYxbGNfb1JkaU5IUU4xRDl0QldPbUpnQ0ZPUjJzbldqWFJjODdlNGtYZ0ZOTERJQ1ZPZGRzRHhmRzJuZmZ4SlJweEltQUZJdm1PNmllY2ROX2NLc3pzZFJnaXk1VnNhRHF0TQ?oc=5"
-    },
-    {
-     "title": "«Ich bin sehr glücklich. Es ist ein historischer Tag», sagt der Franzose nach dem Ja zu den Bilateralen III",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODM0ZGg3V3VfRnZuUHJ4b0hzUEQ2WWdiMGlKWjU5dkJubU55SG41UE1jMmpyaTl0T3E1R3VWMGlrUk4yaTlHQmRZLTZGT2d2YzZONUowcFMyZXJYVW14VDZRallkT2NkOVctd296LVM2NFAtUURpSlJKaERJWGhzcUEyZnB2V2ZNSllHeEEyYW1oc1hNX0FVNQ?oc=5"
-    },
-    {
-     "title": "Darum sind die neuen Verträge der Schweiz mit der EU gut",
-     "source": "Aargauer Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEhBMFZQRXl6MnM0bXFHbW8xQ09pOEh5QmY2eTZDOVRYLURFZkkyNFRjMnlmcTJrUC14dkdXTUxVXzBaSTI3SVFiT1ZTd2V4dVdIOEtrMXpHaHhXa0dQWXZYVGhYbnlzRzBqaTVPRnJnUWJObldhT3dKOFVqeTRGNXM5UTVjdGRRVDFyMFFHazRlZnZRY25iUWNxNHFoWDRaSE1teDBJRlVKcTh6RWc0MU10bVc?oc=5"
-    },
-    {
      "title": "«Unendlich viele Argumente für die Bilateralen III»: Befürworter starten mit Kampagne",
      "source": "Tages-Anzeiger",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUxQb1drbTkwOWdVYVZ3cHFCUV91NF9VMjlaT1RZSnJoc1dJVk44bEYxWWpteVNBYXIxMldBZEpVb3lwU1BXR2FSX1loV3BjY2hxMzVPQm55elFiZ3JCTFl4T3J1S1FOR21PaUNjRUlxSUdMLXVaMnkzUllVSXV0QkstSnZqTXZfMDQwTWRMNHlkWHZMVWVhSnNxb0JzT2RLSDktRg?oc=5"
+    },
+    {
+     "title": "Zuwanderung treibt die Mieten: Ökonomen beziffern den Effekt",
+     "source": "Aargauer Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzBFbXdwdldsQno0UmZweDduSTFvNHZnVlZ4SFdGWWVTZ1d2aTZoQVlJMWxTX1hiSmh3QmVhaUpBV1JKMm9qVzNMTXZKc25VQmFZZzBwS1FpcXNvYjFNUnBQWk9ta0FSUjFxU2YzNUMwLTRxRWYxSHlXN2FodUFMTDUyV054Uzh0ejVSWDFUN1d6Z0ZjZldNbA?oc=5"
+    },
+    {
+     "title": "Linke EU-Politikerin mit Schweizer Pass: Darum lehnt Sibylle Berg die Bilateralen III ab",
+     "source": "20 Minuten",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRmNTWE8tNFVsNGNDbGdNQzZVZXFzQ01vY0Ezdnl1ZHA2MXhHYVMwWWZrcXJ3UWRFOHd1dG5VUTBHcDBHUXlOR1dLcHlMeUZQb3JzSkk1b1NWbjlCZjNFUURNQXZvM2lDdE9ZdXl1Xzd4eHR3YTB5REVVSlBFb2FpdHZoU25IbE1wVmU2VWwtQnpVQ1ktaVlWQ01HXzhCamEwZ3kxNG1paUM3aFJnZHJhRjN3U3RZOFlyX3Nha0xTeWdtZw?oc=5"
+    },
+    {
+     "title": "Bilaterale III: Beim Ständemehr gilt «redlich währt am längsten»",
+     "source": "Aargauer Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLU1DdEw0LU5nSzZQOVRJOVE2ZWYxNTBoZ0YtdlFqVWVHQUdTWUVjdE9aSmd4aEZpWWFfSC0wUDVJTmVUcTF5eER4RUhuOUY0SnhEMGRyQmZYWWREa0w5ZFdHUzA2MlBzUF9XOGNfZXFvZkQ5d2g0VFJRSUFId2lGMUtHbkFrdVRQTFNhUDJYSmgwQkF0cVZtNGdUblQ1SEowZmNaZ1pPTEJoY1VvY19RWGJnSHE?oc=5"
+    },
+    {
+     "title": "Das Brexit-Desaster sollte uns die Augen öffnen",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkNqSmVDNFg4dFZFRV9ibVFjU3g0U3BnbnY2V3dTX0VESWNkeDBnUEFzVzRnT0tyZ3RoM1doYXhVWGpiZmlWT191Yy1wSENidEJUWFJkTW1CY3E0Qy16QlliTEliWnUzVlljQXpxaFNaS1RFTEk0Z0lDUFFDRE5mUVY3NzBRcHUwZ0M0bUFtN2I1ZXI5bnhlUjVjekFJcU5kMDlBQ1RJai1sdFBSYm1R?oc=5"
+    },
+    {
+     "title": "One-way ticket to Kigali: how European countries want to get rid of rejected asylum seekers",
+     "source": "Le Temps",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0hWUnlQVi1yYUVJcVU2VjFnbnU5Y0JUYy14NlhVSTVsaF96V29kY1pKZzkzSzJOMjZLemZLclNWZXp6dVdKVDd6TWVvR1NRVTdacGI1aF9NMzYyMU9oQVk3NnFCNk94dkpqMDhYd1RCMEZma0VjYjczWFhKTkRMcWxPWjRwV19KdDhvcnFZUkZnT2N1a05ScFc5bzJJVVFxRjlJc3JROGRvd2F6T2NiUUh0T0tUakpYUjh1dlMwWQ?oc=5"
+    },
+    {
+     "title": "Druck von Trump: So wollen die Experten um Pierre Alain Schnegg Pharmabranche retten",
+     "source": "NZZ",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMEhjMmRRZkZ3RmQwN2N2MmRUWHdkeWd1LXdUM3Fob3B4dDZRSWJBRVlqX1JCTVhheTY2ZUNpQl9RWENNYldxQTVDUk5yblRCVGNCQ2owc2RxRURsRDRHMG11WVdtN2hGR2EtMGg5bXhISVRtSW10d0xsWEk5dHhtVnA1NENWNjlDeldRTkFIRFl2NUtSencyS05aZWJDSF8wOWJjNmcwZWRjclpCeUs1aG80QXNlZnVnMUNrZA?oc=5"
+    },
+    {
+     "title": "Magdalena Martullo-Blocher: «Sich gegen das eigene Volk auf die Seite Brüssels zu stellen, ist für mich Verrat",
+     "source": "Le Temps",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHBQbzVxQ2NHdFJUZFIwSmtKY0RWSkpIR0M2TU1nQ3ZaQmNEbmZPNG5jUTBsWGFTRXlUdXJSRTJTQkQ1djY4cVM3a3ZsWHNvRDBoU0kxUExSQ0lvVE1vbl84ZlVuQXlqdUVGcVUwcjVaeDJUVl9Wb0JZams4Y1ZKTU93SVJzNEJ0Tm1UMEx6WFplR01lMll3aUtFOUJTdnFJOTM2WVQwMUJfZ0wtV1JjYTJGM2JMeE1IMzVienZIZ1kxZndMUU9IOE0xaGRqQUR2aWhQaXFwLTk?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -79,14 +79,19 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUt4cENUV3JQNzJTYTJIdUs0ejdsYWFYdF9JLTI2Q1pkMGpZRk0xUnM5aFExcUFqbFVOOGZnNTdmUklWZXdhSnhtRV9uZ09TWUhYcDVqcUNxUElpd21tdTlrSkFTd2Y3aVVsTDR5Y19NNHZvb09QdU15UUN1a2IwR3FoY29wU3BsajJVN2FhOWpzYWdvUWNaUXhDd0hhNW5aNklDSlZsQk0zSklNSDh1RjROVzVSb2ZsZWpPVFNza2JRcWs2cDJCVDVENllobExjcnYyQ2F3?oc=5"
     },
     {
+     "title": "China extends visa-free policy to end-2028",
+     "source": "ET TravelWorld",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkNxbDU0SnZvcnhuOVhTTklWak42eEJxSXBudl9ZOGp0dU9xZlN4VHU4Vmx0WXBraldfMklSU093QmZaN0Z6bTVzYmhXdGt1SFNjQWtpUDh4Y3VSN3hTTjhJNk11WXZoVGxIQUZSb21zVHRBckJrekRTU0t2Yk52RmlZa19oOHlWZ0JNdVNjMm0tNklyTVllVWg2YnFmZlZtQVE0QjNkNUhqbWRyQ1dMSFR4dkc0NFZmZ2hEMXNn0gHDAUFVX3lxTFAzNk10NFEydEE3MGJTVUtWVzB0cjZVbktwbHNCQ0tTYWZUY0NoRkJLaUhyQW9YN2xTRG9naERNOGVOWENmdVU1dVJ5OXVqTVZkdVk2bUxIampWcUVfZi1JUGJGc1dUR2RqalB4dVJqSUtwNElBWlVfRW5lczNaSUNmOHJ5cF9UMWZfRDB0RnU1TU1vc3AtdHlYcEhlOUhCZllxQ0Z3RW9BdHExa0d4eXZpRmZxSWRNdGhSYzdkSEZBZnpMTQ?oc=5"
+    },
+    {
      "title": "China Visa-Free Travel - A Complete Guide",
      "source": "China Briefing",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5"
     },
     {
-     "title": "Australia faces challenging 2027 as early international student figures emerge",
+     "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
      "source": "The PIE News",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzNpbkR5MkxTTXBQSC1sOTNnTUE4UzZqSW9mWG5xb1ZoRVAxbTB0cm01T2JFMU1abGlaWmlKdGdLdXBlc1hZdC03REpiRk94QlAxYUc2SFE5U2o0UWVkQncxcGtESUs1N1RJNHlBdjRINy1tMHUtTnJpbjFOWXRpQjd2WkRCZEdrVm1fQ25FOEQtbVBYTTdUUnJNTHhJWFAtdjBvNw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
     },
     {
      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
@@ -94,9 +99,14 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTR5SmJOUXpTNFVaTUJLaHhLTWtPNi11bVpaRzJiOXZpQ21LQ1FwUm9XdmVsbS1LMUJWSmQ3QkxuUWdqbnYwSUhpR256Y29ZNnVVRXlwWVotMV9ZeUNVVXdESDktek01VjllSWNFajNfQnJyV3FabzJOSzBTbVdDNDJkMnJYaXBEUW1KVjhRRS0zbkNpOG90eFJVZGZQYS02M1EyLVVFM2JYR1U3UWpEQjRxY1oydw?oc=5"
     },
     {
-     "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+     "title": "Switzerland Considers Tightening Visa Rules for Russian Citizens",
+     "source": "Caspian Post",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT0hxTU91TDQtMGdrU2ZEcWFzT3pwNmVXd1VzSDk3WFVlTllUZllnSlN1Nm5rOHBBR0l5X3c1cm55U0FscWZsdWI4MWVPVEFjOUE0bDkyLWVad3YxUlQ4MTVoV1E2S3MwdUhMaHZ5dEFRd2plZTlwb0xJVXZuMjhnQl8xbVUyVlBRY2RrZGlFWm1zcjhOR2JZQmJqTU4?oc=5"
+    },
+    {
+     "title": "Australia faces challenging 2027 as early international student figures emerge",
      "source": "The PIE News",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzNpbkR5MkxTTXBQSC1sOTNnTUE4UzZqSW9mWG5xb1ZoRVAxbTB0cm01T2JFMU1abGlaWmlKdGdLdXBlc1hZdC03REpiRk94QlAxYUc2SFE5U2o0UWVkQncxcGtESUs1N1RJNHlBdjRINy1tMHUtTnJpbjFOWXRpQjd2WkRCZEdrVm1fQ25FOEQtbVBYTTdUUnJNTHhJWFAtdjBvNw?oc=5"
     },
     {
      "title": "Luxembourg passport climbs to second in global ranking",
@@ -109,47 +119,62 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTlZiYWVsOHdKTG9Ka0xSbmhCTlVjdnBsMkcxOUM1YmE1a2t1YkZIRllGZ0VxTTVlOGlYM24taWJxVmtQQXVpQjdJUjN6a3IyZTZBSEtJc2FkaGZXckowVGhHWjlFVGVQLXhLZlFWNTZFamdqVW93NWFiWWU4UGdwOERJcGRKb2E2TWVZSjlnMENJUmtoUUhZVmtEYw?oc=5"
     },
     {
-     "title": "China extends visa-free policy to end-2028",
-     "source": "The Straits Times",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVlQ1ZyM0kxZnZqRHlNUTBzeUZmM3pFQ0xUb2hQU1dlVTlnOFJkVXJrVGxuODh6LTBzT3FzVkFxRmFSTk1rdmtxQlctWjZNWFpZM1lpVms3eHYyQV9TYXV5MXFVM0NrRmVndU1wWWZLZWgzZURXT1ZMZFJNb3Z1SENOeGtxNGgtYmlJU2R3MA?oc=5"
+     "title": "Miriam Baumann-Blocher Net Worth: $3.4 billion (December 2026)",
+     "source": "CEOWORLD magazine",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HLVRrZnNBQXpaN3ZlV3pTNXh6SzMtVmxGdDl0MFViZlhWNnJKeWk4b3poTmRTSjctLTI0LXIzM0dBZldWak02YWZNa0d2SzFRMU02OGQwbHRMWFVtQS0zUjNxRXhFZjJnb3Y4Wg?oc=5"
     },
     {
-     "title": "Uzbekistan and Montenegro waive visa requirements for diplomatic passport holders",
-     "source": "Kun.uz",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHVoWTN4M3NNMk9wQWp0MTdNRDZBemNWelNrNm5FRzZqQS1RaTJqalFvQWN4Q2Z3djZiWkdSaGdtX3djN1N4cmZ2VWcyaktVcWJrX3cxc09oX21UVHRmeDNqY3pvUDRyVlBVd3dWSURGaERZdXh2bm96aWVSTW84NVNmN0xvaTBTTGhsbFUwMWkzNjNxa2d5Uk01Vi1OamZDQy1Zem9TN3hBbUFyaXNxYzBUMnktOE5pRTdZcV9n?oc=5"
+     "title": "Top Fully Funded Scholarships to Study Abroad in 2027",
+     "source": "Shiksha.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDNaRUFucWpoQkp0MFM3SkRULTltRjRtTE9MUkxCTG1KVjVFQjBDLU1GMmpLVUdxWlk2YnBhdGthcHN5cUplajJmU1pqaFRjVHR3LXJvUFFsYllrbTBPZklKWkVwSVRQcDU3ZTl2ZEZLUGhvZjZaaUdjLXV3cXdBN3hmSjlBdElaR2ZjVzJOV2tRVzlPLUVfdVVJSm5UQTNmbmMwT19LUmdrd2RjOWllTXhLVEctM2NsUm5RZA?oc=5"
     },
     {
      "title": "Global billionaire count crosses 3,300 as their wealth hits nearly $20 trn",
      "source": "Business Standard",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2djMEJ4ZHFnQjdvUVJiRDRrOGFUV1ppbFlob2F1MHp2WGlnUkJleUFpQ2EzQWdHTmJ5cmI5X2RYOUxqeVF5U1MxNlV4aHZ3VGczMmZyZ1pkbTBIWW01ZXJTTVhsaTFlTXBvZmVtbnFDRVRJV3JjbkJHMzRGZG9QbEhDUEthR0dRUjlZS2c0SHpOdVJqdWhfV0ozNEpmY2E1UXl1a082Tk5OcV9zM3gwLXEycUZUaG9KS3pxbHpENjBCMTZwZnRVMW9Xd0hPUTg5bWI2V0dGNTlHd9IB2gFBVV95cUxNT2djMEJ4ZHFnQjdvUVJiRDRrOGFUV1ppbFlob2F1MHp2WGlnUkJleUFpQ2EzQWdHTmJ5cmI5X2RYOUxqeVF5U1MxNlV4aHZ3VGczMmZyZ1pkbTBIWW01ZXJTTVhsaTFlTXBvZmVtbnFDRVRJV3JjbkJHMzRGZG9QbEhDUEthR0dRUjlZS2c0SHpOdVJqdWhfV0ozNEpmY2E1UXl1a082Tk5OcV9zM3gwLXEycUZUaG9KS3pxbHpENjBCMTZwZnRVMW9Xd0hPUTg5bWI2V0dGNTlHdw?oc=5"
-    },
-    {
-     "title": "Swiss Embassy Invites Russian Figure Skaters to European Championships",
-     "source": "The Eastern Herald",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVktZMWNmUmE1ZE5Qb2Z0U2pkQWNpYUpZaUdXeEx6QU9vaDAwYThpQmxtZU81cmM5c0pkSDQyLW0wOVFqRTNQdE8tUXlJdl9WNUZBeGlKNUx2SUNIeWdTaVVEYWJid2VEZDBTc0l6c2o0Ul9MSnB5NlQ1NzdVT1RGR1BWMGl1Q1N2S0RoQnVsdnJqRnN5?oc=5"
-    },
-    {
-     "title": "10 countries attracting the super-rich... and 10 that risk losing them | lovemoney.com",
-     "source": "lovemoney.com",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVZFUUtpamVzbmE2MGMxVGpiV1BsbHJ0WEhNSjkyT2U5RXF4aURqV3NpSjRDMWxzaDVNN25OdEIzRjhTcDQ1RUVTS016MFNHSzlzODJ0ZDVNb3h3SURNQXY4RGxwV1JFaXhYNnRzV2lLYXNxdHVCU09iZm9wSi1qUUF6d0lhX0thWk1VeFd3RmFlemxtNG50dnRMeFpWYU1OVzlIeHpXRmFhY1JyT3FyR9IBswFBVV95cUxOVkdrZm5NRVVyd25sZmE1N0djODd6em96ZjhrNUVJU1hiTmtzbmkyS1lfRXJtT1U3YXdMemJWcFZyQnZMRmlLb0U1TEtnajhnQkRYNVRiTmtRWVJ5dUZidDE3RUUzVHFBWE1BNkdrOUxFRjlnbFVUbTZDMVFobWYyRUVnUXN0WnVRLTluTXpFSW81YkRUdWJ6YXBCNjF4WkFSUDF6SkxWWlo3S09wNDZwMXZLQQ?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-12-04",
-   "news": "Según Newland Chase (26 de noviembre) y Fragomen (27 de noviembre), Suiza mantendrá sin cambios los contingentes actuales para nacionales de terceros países en 2027. The Local Switzerland (25 de noviembre) reveló los detalles de las cuotas de permisos de trabajo para ciudadanos no comunitarios, mientras que Legit.ng (3 de diciembre) confirmó el anuncio de 8.500 plazas para extranjeros el próximo año. Las informaciones concuerdan en que los límites para trabajadores de fuera de la UE/EFTA permanecerán estables, sin modificaciones respecto a los niveles vigentes.",
+   "asOf": "2026-12-05",
+   "news": "Según Newland Chase, Deloitte y Erickson Immigration Group, Suiza mantendrá los cupos actuales para nacionales de terceros países en 2027, lo que afecta a quienes no poseen pasaporte de la UE y buscan permisos de trabajo.",
    "sources": [
+    {
+     "title": "Bundesasylzentrum bei Deitingen SO: Pilotprojekt sistiert",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGVmSGozajljelREbklPWi1Cb25EbjhTNUxNQlUtZ2RvcFprLVZPZEJ4NXZpTnNMclNvTWQyTVBTcFdSLUwydWlxMVgzOVVDUi1yV1Y5SllHc0t6em9PUUZYZlF4NTduVVlTY0s5YWhBUXozcHlZbGJ0eWlwMldiRjkyQTNNZ3UxYnE3ZzFxcUE5dk1pS3QwY0Vfcnd0TENucnNMaHpsM2l6TFZVenJGNWt4TGtBcHFSbW4tSm5WclRBRHRr?oc=5"
+    },
+    {
+     "title": "Separate Unterbringung renitenter Asylsuchender: Bund legt Projekt auf Eis",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0hkVF85NWFZZm9ObU15cjJsdmZNTUNBc3d5Z2dXVkYzR3dkWGZTTTZELW9ZUkFjZ01vX1Y1ajZ4S3BLTEpLSXRTNGVxUGIxeXd5NDVkTDJ3N1c4Tm1KMG9wZVJNUWF4Q0pfY2JBWUZvN3dLeTFCLXFyZTRxMUJBLVRMTWFfWnAzVGdfeHEwWU1veDFTUFNEUmNCdVJlZUticWUxMTVJUTBKM3NNenBWdlhqbWtONEFFVmJF?oc=5"
+    },
+    {
+     "title": "Schweiz führt erste Asylsuchende nach Italien zurück",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR19qMGtKdmtoYU1ZMlRtLThaYVlEcWV2UDcwY2JYdnFvc19UdE4wbUtKUXJZU1hZdGduOFR5WUxJQkRpa1hmQVJ6ZTZlSHoyVHdqNnEzTWRLNVExVFpHaF90V1V4WG1UdWo4Vk1zMFctSW9pMTVrbjQ5MnFvQUpVMlF5YkpfZk8tVHhGb1ljVXY1c1VRNU9LbGZLMDRHUGpwWUZ5TG9OY1A5cTZHOHR2cTZPdEE?oc=5"
+    },
+    {
+     "title": "Italien will wieder Dublin-Flüchtlinge von der Schweiz aufnehmen",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVJBYWtlV1c1UVEtNGZ4OGEzdV91ekhBSVVQY1Atc3EtN0Q0RHljaWYwT2lhREd1SmM2MjNLU1N0bXBaSnJWLTNTSXA1aVVZMUh0aGdJRks3RXJvcE5VS3Z2dzNxUnBoaXRTaWd2V01xSk0tN2pRZHRsWEJWdkcyY2ZzV1dGaTBzdVNlUHdwaDV4YjEzYlluc3d0X05oSW1wRFlmTmZ0ZnhvSE14OVd3amplVEkwT0N0?oc=5"
+    },
     {
      "title": "Switzerland to Keep Current Quotas for Third-Country Nationals in 2027",
      "source": "Newland Chase",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ19zdk9sRHRCNnpVTFl4cl9VaGhtQ25XUUJ2U1BFUGRWampVMEdDX1R5c0YybnBENkVuWjh5blR5WktQVEVMaHFlRGZDTXV5dUpIcHBhZlBKbi04NEVWei1TU2dnWGhTbm1Odll5Qi1icjJod280bm94cE5sblR2LXJfX0MxTDVWQ3R6c1N6UUcyNmdYbHBtT0pCOTA?oc=5"
     },
     {
-     "title": "Switzerland: Unchanged Quotas in 2027",
-     "source": "Fragomen",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMVF1elQxckk0bHo2UjgxTzhTZUx0SW5hTE1ONEt0azVuZUpUZ2N6WEFMTDE3ajFLUHBadXVJeXZ6dFpiZXlCXzBVRnl3MEc3ZmpYZ3ROVHhKSTcwY3hMQXQxOFFkNmxyRHp2M1g4RjNqN3ROU1NGUGI0UEd2T3c3Uw?oc=5"
+     "title": "Switzerland Maintains Work Permit Quotas for 2027",
+     "source": "Deloitte",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSV9aNHhQWXF5NWpaMlAybldxZW5lZzltLVV4TDJhb2NkenQ0S3lvM29QWmxNWU45Q1RPdGZJVUdFTFliYzRYdjJZcUg5bC02d3F3LUppTy1pbW9WTXN2WG94YzROZmFMZHFhTTJCVjliRWJDd0NZdTdfc3RvYmVtajRRNGZjV2p5bmhfNmVLbFZJbjdfSHVGU0tEVHhYb2lUQ2tyQmowNA?oc=5"
+    },
+    {
+     "title": "Switzerland Maintains 2027 Third-Country Work Permit Quotas",
+     "source": "Erickson Immigration Group",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY3JJOWV0VVNhRkQ2UkdNSGRfLVBqX2x2MmxINE5DZUl2a0Zla0xpa213ZEV0M3VtYVRvTUFER1U4V045UGJ3LWowSTV4LVRLZkRKMVVTZlg5RUZfb2NHVmQxYXZrR3V0bTM2Q1VhMU9LRWQxU3NqTF9YYjctSUZQS0w5d3lrQQ?oc=5"
     },
     {
      "title": "Flows Decree Italy: choosing the right hiring route and testing readiness",
@@ -157,9 +182,9 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3RiV0FKVUVKeDJFc2RFQndqeG5kQmlLUUJ3THU4NFdJUVo2QTFwNWU1bWtzUlJwc21LNDFyamljTHhXTXNyZkJENm9MekJndDJQemQ2SU5Pa1VKYl96RUNiZUZaYUhWLUlmZDlRYm1nd09VYXN5T0l5TzlUVGczbVAweFNXVzF6TUtPaGFB?oc=5"
     },
     {
-     "title": "REVEALED: Switzerland's 2027 work permit quotas for non-EU nationals",
+     "title": "Six big news stories from Switzerland you need to catch up on this week",
      "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkJ3NnlQWnJTQzdsNXc4eXR4QnRDMThiNVExZFBsUERTSlF5TWY3a0U2V3J4MDJ5LVkyZGhTb3V0ZXlyZTgtd2NPTWRpVmdrOTNJSnlTYzhNQzFhalYwNjBmLVRwRjU4UWJYM3NUZ3ZBUUFaN29PX3E5cWltYXN0RExGSjlTQTFnOW9INjFqdFphdHpJWFZlakhLekVMUDdk?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU04NlhKSW5kUV9tWTFMcGM5R2JFWExsM0xuYnJPeEZsTmN6eEU4a2prTVhncHJYbWJHTl9wcU5oTGc0Z09FYXJ0NGVDSWpfR1Fsc2FLX0dYYnB4Znc3ZXktUnVhd1lGNHZNRU52clA5TXRmcF9ST3N4RWxrZEFMdnBrLXVScElucktlU0ZIVlduR1l6dUEyajZ6UG1pV0I3UkNvZjNuZHJObGM?oc=5"
     },
     {
      "title": "Amsterdam to host free Christmas markets, gift swaps and workshops",
@@ -167,46 +192,21 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlVMLWZoUTB1UzEwLWhpRGp1cmJZSlFpTDNqOFdtWHA0TWNJbURCYUQzSjJ6YVlVV0dKdVJjVkxMSUY4c215M1hzZU9BSks0Skl1cFRWcFU4YXVFSDVnbkQwd2lHQVNZWEFkMS1wY1ZKOFc2cjljb2l1SjJ4MHBRbnVVTm52U3JMMU1zMDhEd2tDdF9XX1NzeDZJV2FzOFpKRllWM09BMGNqOFRVSW94cA?oc=5"
     },
     {
-     "title": "Six big news stories from Switzerland you need to catch up on this week",
-     "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU04NlhKSW5kUV9tWTFMcGM5R2JFWExsM0xuYnJPeEZsTmN6eEU4a2prTVhncHJYbWJHTl9wcU5oTGc0Z09FYXJ0NGVDSWpfR1Fsc2FLX0dYYnB4Znc3ZXktUnVhd1lGNHZNRU52clA5TXRmcF9ST3N4RWxrZEFMdnBrLXVScElucktlU0ZIVlduR1l6dUEyajZ6UG1pV0I3UkNvZjNuZHJObGM?oc=5"
+     "title": "The work visas you can use to move to Italy in 2027",
+     "source": "The Local Italy",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0N1QUFaeWpCRjhvelMxOWExRHhTMnUtZ2w5Q195dTRMTmhSWkJwMm9zaGVCeEEyVHc1bnRkR3puYUQ4QWFRVXZZckNKZHFTU3BLXzhfenFrMG01aFp4QjhneGx2NFF2NUdnNnFrMllEMVFCWl9waUxNeHotcUhwTlBhU1l1NENzVzNsdA?oc=5"
     },
     {
      "title": "Minimum Salary Changes Announced",
      "source": "Fragomen",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5"
-    },
-    {
-     "title": "Today in Switzerland: A roundup of the latest news on Friday",
-     "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb1dzdVhOU0h3czgtT2c2QlRqREJYSldpMi1JX2hTUU9rQkVsazM2SFlWQ3NldVRYWXFJbU5KTllKdmROZk5mN2xVSk55TzFrclNJX0NjTGVGZllHUWJvS3hGeTVUZnpVOTFERHl0WmdacnJDWnNfblFfVG9HOVB3YzZzQkI0RmtmcmVjT1ZrYjNhZzJ0NXRKcVJBRy0?oc=5"
-    },
-    {
-     "title": "OUTLOOK: What you should expect from the Swiss property market in 2027?",
-     "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZWlTMTlpR1NwYzJueVQwY2ZyQkhMQ3VOTWlXQU10TFJNcXBzN1luUUFIOFJUaDZzblZEOHVjcmtteEozTUMycTN6c1Jrck16TzFGR29ZSlhHSU1hRnpRVVJ1MFphTXVKeWxBcXNXRlpMUXh6WlJuLXZzbXB4VnVnQzdUZ0VSTTdyYnpRV1FvWHV2aWxidXh2MGsybFNqMGFKUm9PcQ?oc=5"
-    },
-    {
-     "title": "Switzerland Announces 8,500 Work Permit Slots for Foreigners in 2027",
-     "source": "Legit.ng",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy11UVRNR21QVmNzY2s3dXdmR0xGMldmZzkzUkRHT3c2bldaSGxBRzdfRzVRMnhZV3FyUFlCY3liOFN3Q2hNeFI2d0N5YnNITEtIeHVKdVl0UTh0MmJubE5XR0tUNFNyY01Rd0RNQ3ZYSXF0dmdLb3JvN01iRVhHaWQ5dTYySkhRMFhudWJqMVpOdkhIbEFlZV9OV0o?oc=5"
-    },
-    {
-     "title": "Die Grenzen der Personalsuche",
-     "source": "htr.ch",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDd2VUpieGl5a3YydlRSOThZT0NDSUxIak9zcW5TaG5Oa2V5Z29hSmVtU2FqYk84V21idkVuc2gtQjVVM2dTemJ2ZnlrZUctVTh0NlVhX2lEaUd5NUpEZVMzSmZLbnAwVEU4eGp1SFRiRkJybThpY2NBU3htaWtXSlFvNzNuUQ?oc=5"
-    },
-    {
-     "title": "Erntehelfer in der Schweizer Landwirtschaft: Saisonarbeit vor allem mit EU/EFTA-Kräften – und welche Prüfungen trotzdem nötig sind",
-     "source": "PresseBox",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdXZxNjN3MGtVSUQyWUdYWTlNaFhaaUhYWjJMZHJRUk16aVVpREJqU3pzbnJLdXRBODBvOFNteS1sb0JEZzJFUjRiRkRzRXIxSFpyWC0wYmpwOVdBYWh5ZmJpbjZJbkVWbUhYQVRacFVFU0tnNHllWFNRUWpwcmU1MjVsekRMY3U2dHk1ekR1emE3Qll6NGJXMExGcmdEakk2RFpaWmMwOGp4LWZhOWtTYTJkZUVkTE1QSkltaE1HN0xscE92LUdHcS1oM3lqYWNoMGRzcnQxQ0pXM1NTZXlyWDUyT0xNeXZ6NkRyRUFUV09BY1hiUy1hdTZMcFNiVDc3SFlfdXpBamZlOVM0NE5TUGJmMjJNZnVTSDVaQg?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -225,19 +225,14 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR19qMGtKdmtoYU1ZMlRtLThaYVlEcWV2UDcwY2JYdnFvc19UdE4wbUtKUXJZU1hZdGduOFR5WUxJQkRpa1hmQVJ6ZTZlSHoyVHdqNnEzTWRLNVExVFpHaF90V1V4WG1UdWo4Vk1zMFctSW9pMTVrbjQ5MnFvQUpVMlF5YkpfZk8tVHhGb1ljVXY1c1VRNU9LbGZLMDRHUGpwWUZ5TG9OY1A5cTZHOHR2cTZPdEE?oc=5"
     },
     {
-     "title": "Wie voll ist das Bundesasylzentrum Brugg tatsächlich?",
-     "source": "Aargauer Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN3RSMzRSTmRqZ2FtdTIwTi1fYkpOOW9zc05CVlVENGp6Y1otVUVGRThZUG1zX0dDUVNKT2FwUFNseVpXNkpFdm1VblpSQ2stNlIzY0FuVmhhV0NBNVpKVDZBeHBfcThhOVJtWUFORzVNQmlnTk1lZEZMU0N1SXdyUG04UGhPc0w3RjBjckNVUXBOS2UwS0lva2xsYUNUZWZzaUlKNE1rWTAtLUxTMjNXbG5wRmo?oc=5"
-    },
-    {
-     "title": "Völkermordes in Ruanda: Bundesrat räumt Versäumnisse im Fall Kabuga ein",
-     "source": "Watson",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW9adDhBR2p1dC1Lb2xySklzbWVrVXM3SHNQZ1hqX2pMM0Q4YUtLVmJzVl9fUXRDTVFfdUdrbVJJRG5uTTREY21FMzVzaDNpSFh3QXlreGZUSWlUN0EtNHNTTUZVZ1FtSDBKeXhiTmloUWhhajhsbV9sU1h5SW5SQmVLcWVWWTJhb25lZkFqX0o3d1RqRi1PcVBvdXRhVENTS3FhaVVKeDlPOU42OVVhYmZrdFFwbjIxZDB2X3Q0eHVoR2M?oc=5"
-    },
-    {
      "title": "Italien will wieder Dublin-Flüchtlinge von der Schweiz aufnehmen",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVJBYWtlV1c1UVEtNGZ4OGEzdV91ekhBSVVQY1Atc3EtN0Q0RHljaWYwT2lhREd1SmM2MjNLU1N0bXBaSnJWLTNTSXA1aVVZMUh0aGdJRks3RXJvcE5VS3Z2dzNxUnBoaXRTaWd2V01xSk0tN2pRZHRsWEJWdkcyY2ZzV1dGaTBzdVNlUHdwaDV4YjEzYlluc3d0X05oSW1wRFlmTmZ0ZnhvSE14OVd3amplVEkwT0N0?oc=5"
+    },
+    {
+     "title": "Portugal D7 (Retirement) Visa 2026: Check Your Eligibility",
+     "source": "Get Golden Visa",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwWGlpejR1SG9pV2pSNk52d0ZtSzgzdXNVNmRPNlRMcl83RUxaM0tKZXVXMHNGTlMxRm5pMXV5OUZLRVlIbTJ4SXdYZ1ZkaEdSd0lQbg?oc=5"
     },
     {
      "title": "Unbekannte beschmieren SEM und Migrationsdienst mit Farbe",
@@ -255,9 +250,9 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnNYVnhPZUw4UVZfdTJFMzdqLVd0c2I4U3lZcTdfVG9KdUtDQ0s2SGp4Nlo4dW01U21RdDhORE93YXphaFY0aTFKclFZblJLWXQ1SERzVEVVMHBfenBkdm5rd3lvbXltOVRQWnVnSnZISjJOLU1tWUZRbjl5WTN4cXhfcnduUUU5YXNBMFc1YmY?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 9 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 8 Google News headlines"
   }
  },
- "asOf": "2026-12-04",
- "generatedAt": "2026-12-05T07:00:02.443652+00:00"
+ "asOf": "2026-12-05",
+ "generatedAt": "2026-12-06T06:00:02.520896+00:00"
 }
