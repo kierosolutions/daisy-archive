@@ -206,13 +206,13 @@
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
-     "title": "Bundesasylzentrum bei Deitingen SO: Pilotprojekt sistiert",
+     "title": "Asylchef setzt auf Abschreckung und rasche Rückführungen",
      "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGVmSGozajljelREbklPWi1Cb25EbjhTNUxNQlUtZ2RvcFprLVZPZEJ4NXZpTnNMclNvTWQyTVBTcFdSLUwydWlxMVgzOVVDUi1yV1Y5SllHc0t6em9PUUZYZlF4NTduVVlTY0s5YWhBUXozcHlZbGJ0eWlwMldiRjkyQTNNZ3UxYnE3ZzFxcUE5dk1pS3QwY0Vfcnd0TENucnNMaHpsM2l6TFZVenJGNWt4TGtBcHFSbW4tSm5WclRBRHRr?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWVIZ3JyNzhaZEhiLU4tOUxwRDJVWndabDQtN0RiMGhxc0Vqb296T1hJcHZUcXNZS3dmTDBwbGU4NzhrTHdMNVpPVGw0V0t4MGpzb05GWkZLZXdtZ0gwaEFnbFJfLUpWZ2tZZU5GLUNoZTQ2Q1dZZWFlc0RRNzBpQy1Ca1dPUUhVem1pUEoyb3k4ZXlZelg2MlJSb19PbWkta1M3V0Y3eWU5b05kdkE?oc=5"
     },
     {
      "title": "Separate Unterbringung renitenter Asylsuchender: Bund legt Projekt auf Eis",
@@ -223,11 +223,6 @@
      "title": "Migration: Schweiz unterzeichnet Rückführungs­abkommen mit Marokko",
      "source": "Tages-Anzeiger",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWhfYmVGaGk3VGFlMlZZamQtOFFqZ0lyOExrNmk0RnMyLVp5aC10NzVIc09HMElZNGJQbkNNQ1d1eVF4SVR6Q19yOGk3N1JzWnZzQVBsUkFPc0RYU294U1JQekxRQnhoN1BqZUI5UkFoZFQwSk13Y2xTaHJib3RCU0JuSnlNUjdVMFpyZW1XRWZBZldUQUhZYm1pN0k1MEVI?oc=5"
-    },
-    {
-     "title": "Asylchef setzt auf Abschreckung und rasche Rückführungen",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWVIZ3JyNzhaZEhiLU4tOUxwRDJVWndabDQtN0RiMGhxc0Vqb296T1hJcHZUcXNZS3dmTDBwbGU4NzhrTHdMNVpPVGw0V0t4MGpzb05GWkZLZXdtZ0gwaEFnbFJfLUpWZ2tZZU5GLUNoZTQ2Q1dZZWFlc0RRNzBpQy1Ca1dPUUhVem1pUEoyb3k4ZXlZelg2MlJSb19PbWkta1M3V0Y3eWU5b05kdkE?oc=5"
     },
     {
      "title": "Rund 30 Polizisten rücken zum Asylzentrum Glaubenberg aus – zwei Personen leicht verletzt",
@@ -250,19 +245,24 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0ZPZmozUXdsTWQ3MWZzLTNMaXZlOVhxT3BWTnhOYkRpYmtaQVNGRGhIMkhLYmMtWmtrNl9tS1k3ZFcyVGZHeU9oUlZZd1FENEhyZUhZSTN6TEcyZTNzSUxyYjJicXlfSlNpVjI2RVFmdHFmUkNiTWVqRW5KQzZPME1uM0tJdHRSZXZJRmNvMXBhdWJWcE5wSjlETGZLRHRMeHJEM1BwRU8?oc=5"
     },
     {
+     "title": "Unbekannte beschmieren SEM und Migrationsdienst mit Farbe",
+     "source": "Berner Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmYyLUtpQldpcTljLS1qZTIzZDlIemN2UVFlV3BPY2JtSDloOWNlcXpLWk0ta0RkV1B3dmFLQWhOLTF0anhWN0V0d1RHdW5qWlB2U2pBdTlXaU5PNWNJM0NyQ200eVd0eDdsQWppdEdjdld0bndBaUFNaFFCZDJ2b05WTzlnUld3SG1UNDN0OTdQeTBTSmpyRw?oc=5"
+    },
+    {
      "title": "Schweizer Football: SEM präzisiert Arbeitsbewilligungen",
      "source": "football-austria.com",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnNYVnhPZUw4UVZfdTJFMzdqLVd0c2I4U3lZcTdfVG9KdUtDQ0s2SGp4Nlo4dW01U21RdDhORE93YXphaFY0aTFKclFZblJLWXQ1SERzVEVVMHBfenBkdm5rd3lvbXltOVRQWnVnSnZISjJOLU1tWUZRbjl5WTN4cXhfcnduUUU5YXNBMFc1YmY?oc=5"
     },
     {
-     "title": "Wie die Schweiz ihr Asylsystem umbauen und straffällige Personen schneller ausschaffen will",
-     "source": "imTicker",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2RxSHZQUXNxNktxTXJaVTlySVI3eVY4QllSa0FVZXBFLU9uNmNkQnFMSGUzb0g2YnluQk81aHlhejJJNlRDdlhtVmJHSVJ3ZkduR1FiYk9pY3Q3Mmtycmgyd0VvaGRvbFByeXlQLXhUdlFxYkRzRE94NzNFdXNrbGNRN1VYRlBuZmJsZk9WdFJDTVlaaElnaWluZkl0VjZXdnI4ZGdUTHJ0T0EySWFYcERDZw?oc=5"
+     "title": "Bundesrat will Asylverfahren mit umstrittenem Mittel straffen",
+     "source": "Radio BeO",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDI0QTlRcXAxd3VXMFM3UnhFWGprZ3NyWkdoZGdQb2ZkMmhRS2Q1XzBJY05ZRDZTVFZ5LTY2ZU5LSHFmVEI3M2VXZE92UHgwNjBBaDlNcU5RdGdPTlNkV0xkOWl1dDJRMzhhSHRva2ozNm1ZMzJGaDVUS181a1p4ckZZZEJONFh3RnF6QU5Cdw?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 10 Google News headlines"
   }
  },
- "asOf": "2026-12-09",
- "generatedAt": "2026-12-11T06:00:02.478921+00:00"
+ "asOf": "2026-12-10",
+ "generatedAt": "2026-12-11T07:00:02.835988+00:00"
 }
