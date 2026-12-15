@@ -2,18 +2,23 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-12",
-   "news": "El Consejo Nacional (Nationalrat) inició el 7 de diciembre una maratónica discusión de seis días sobre el paquete de tratados Bilaterales III entre Suiza y la UE, según informan SRF, SWI swissinfo.ch, Nau y Watson; el debate, calificado de “bajo alta tensión” por Le Temps y seguido en directo por Tages-Anzeiger, abarca la adopción de derecho comunitario —algo que Suiza ya ha hecho más de 2.000 veces sin nuevos acuerdos, señala Luzerner Zeitung— y la posición de los distintos grupos parlamentarios, detallada por SRF. Expertos y la Europäische Bewegung Schweiz consideran que el referéndum será el “obstáculo final” para la entrada en vigor (AOL.co.uk, Le Temps), mientras voces como la de Jean Tschopp vinculan la defensa del empleo con el respaldo a los nuevos acuerdos (Le Temps).",
+   "asOf": "2026-12-14",
+   "news": "Hoy martes, el Nationalrat suizo continúa su debate de seis días sobre el paquete de tratados Bilaterales III con la UE, según informan Der Bund, NZZ, SRF, SWI swissinfo.ch y Le Temps. El pleno decide además sobre cuestiones de inmigración, y ayer corrigió el rumbo marcado por el Consejo de Estados en materia de libre circulación de personas, destaca SRF. El paquete, que afecta directamente a los titulares de pasaportes de la UE, incluye la actualización de los acuerdos bilaterales y, según un experto citado por AOL.co.uk, un referéndum será el último obstáculo para su entrada en vigor. La discusión parlamentaria comenzó el 7 de diciembre y las fuerzas políticas han ido desgranando sus posiciones, apunta SRF.",
    "sources": [
+    {
+     "title": "EU-Diskussion im Liveticker: Nationalrat entscheidet über Zuwanderung",
+     "source": "Der Bund",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN2s4TGw5aEtfcndSOWFsNS1jc0pKSU50dWU3cFBFYV9rSnFrTUZPandvbkx1UUw3OTBEcm52Q1RKSWRjdHRvdnVIYzhWcVV6QVhSWXZZbjUyVXR2YVdMUU5DRWJxZ2lwbUdwT0VIOHVlN21PdzYzZjQtWUVJQTR2R2VrSDVNOXZuQ3JROVJjamNXV25VM3VHSTJ3ZXVucVVTMFJWSW9SZVpjWWszRWpYOA?oc=5"
+    },
+    {
+     "title": "Verträge Schweiz - EU im Parlament: das Wichtigste zu den Bilateralen III",
+     "source": "NZZ",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZk9YT1Q1SUt6cEYwQ0pFdzZMOFlmX3cwUm5UV2hUYVA0ZF9MaTZ0ZGpkWTdsNTAtb1h0RXRwRnkyTTJPYzNuaGtha1ZCaHZ3TkFEbzdaUjhwTmdlVWR1eGFfLVNOdjc2NmQ3V3hFVm9uSGpQTU1HeEZNN0l2Slp6dzYyUW84N3M0V1EzT0JzM21BR3lHS0ktc2dmTDVCNi10S1UzbzVubHdXRmlYb3YtNVpnVDltT1JqV2NBallDSXBCeXh6?oc=5"
+    },
     {
      "title": "Bilaterale III: Das Wichtigste zum Vertragspaket Schweiz–EU",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaURHREhrcXpaaU1yY2FHeWFIOWtUYk9Qd0VBcW5HS0VRRzlxREZPWHc2ZnlEVTAtWnB4aE5kdEdKMURNRzFHTkpnZzBMNlVRUW5jMFBBQ25RNkhSUmFDdmdoN3FUMXJNdTlmRUU0dWJnblhlTUswWm56SnRjRlp2MDUwTEhGck5sWXdIVmVIa0xSc2FxTWFJUE1qZHZaYy1iOW02NzBLeDNzSGczbjBBRDJlZ0wtdTMxTlFUd0FKcVAtSVI0NGc?oc=5"
-    },
-    {
-     "title": "Schon 2000 Mal hat die Schweiz EU-Recht übernommen – auch ohne neue Verträge",
-     "source": "Luzerner Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzBaQWtBSjRzUjZBY255UmxxZS1menpleUN5dDJrRjVKdFJNM1Juczdjd3RhZktyVXViNkxUWC1YSzZsejVkckpMbU8yOW5KUjh5dFRYNG1XMWRlb0Z5VjVsWkhTVE9ock8xNEw2akVYRUxGRHp0OWU5ZlNYVl9jY28tT2ZNc3dSREJYVThLQWY2dWdkbFVMZlB1OENHekxPejkweDkxOA?oc=5"
     },
     {
      "title": "A referendum will be the 'final hurdle' for EU-Switzerland agreement, says expert",
@@ -26,9 +31,19 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPSjZUMm5xS2dUT1FiU3M1amNiaEE2V2cwZ3VYQ01pOVozd2tnZnpZRHJSMGlVWl9MSXlxc0sxSk50YjVIajM4a2FCMS1TVFA5M2RJSmRsOUVKb0V2LVBPRVhpdGdPMDZHa2ZYcXpQMA?oc=5"
     },
     {
+     "title": "Debatte bis tief in die Nacht - Personenfreizügigkeit: Nationalrat korrigiert Kurs des Ständerats",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGRXb2djZkRtNUFVVXVuOHJGelZtQnNrLVpyTEM3UmgybElwby1uaUx4aVpHN1VXMkdFMldoRXdYV01saVhNSE5qV1ctbm8xbXFLYk9hWWVXbmQ2UmJHRl8zQUZFRk9yS1Z4YlpDMmZ2cGRpTWlPMGtodVdoU2F5SG5FXzl6UUZDWkc0RC03NkdyNEQ3M3daSkYwVE1GbnE3QVhzWUNvX2hqMk81OXI1dFN4cHliM0hKYVJTanl5Yl9rbUZOOFh3?oc=5"
+    },
+    {
      "title": "Nationalrat tritt auf EU-Vertragspaket ein – die Parteistimmen",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ01WbDFJV2lWUVdhV0xfVDZxWU8wUU1RSVN5b1VwelFXeXBtQTdhMVJ5UmR6UXVOcURfNURyUEdKVEtVVS1ISzB5MU9VaGhDRWFLSGlFVFRTZ0RlamZtMHBZSktfX29CS2dJWnRNdWlqY09ZT3JyazZPQ1ZGdzlzQ3NTRUh3bTZ6c2ZFYWFfVnE0UlhFazU0WFFwNk9SRExNTU1tWEx6ai1uUzBucVE?oc=5"
+    },
+    {
+     "title": "Das Brexit-Desaster sollte uns die Augen öffnen",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkNqSmVDNFg4dFZFRV9ibVFjU3g0U3BnbnY2V3dTX0VESWNkeDBnUEFzVzRnT0tyZ3RoM1doYXhVWGpiZmlWT191Yy1wSENidEJUWFJkTW1CY3E0Qy16QlliTEliWnUzVlljQXpxaFNaS1RFTEk0Z0lDUFFDRE5mUVY3NzBRcHUwZ0M0bUFtN2I1ZXI5bnhlUjVjekFJcU5kMDlBQ1RJai1sdFBSYm1R?oc=5"
     },
     {
      "title": "Swiss House of Representatives begins six-day debate on EU treaty package",
@@ -36,41 +51,26 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObER1OVpoRGtIS21jSENLQ2loMm9wS0JVYWdWSU15STBSdll3TVpld1pnSEtMYmNYNzQtSEx0ZGN5UmlXcEJWTVZfX1RQMFhTdnRzTEh0YUJtUjV1Z3RsZFNvdXZZdFBPLTRNVFg1R1pMSmZsaWt2cTBSZHkweUtINlZBaUxSeUJsa0p1ejAwNEFmMS1PYm1OaFVxS2RKd0x0b2p5ejdtT1hscXJIZmdfT2lPcldvUkZmWEx0MUFQN28zV1gtU0doS09KNVdDTFM5RWxz?oc=5"
     },
     {
-     "title": "EU-Diskussion im Liveticker: Die Monsterdebatte über die Bilateralen III läuft im Nationalrat",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXzg2VzZJMFFyNXowcUxHelUzT2psbzAwYUdVR1hEMlhZUkFkTzBfS29MRnlnR3F5bmlIamJTSFZqelFDS3NiZ3NSSEM0QXBjU2xiSnV4ZHdRWEc5OWVHek52YUY3MUkyR2s0U1ZfZkZ0MWpHbDB2aVd4bjN2Y29lNnRxMUVKYnltaHRLUG80TzhlYTdNbGxFOUphcGhJRFN4VTNmaW81bzAwdUlqUHc1c0FNQWtBa1g1?oc=5"
-    },
-    {
      "title": "Bilaterale III: Im Nationalrat beginnt eine Debatte unter Hochspannung",
      "source": "Le Temps",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVzJ6YjZCYjBQREpHeUxFeUNGTjBSYXVHdTdLY2R6Mi1EcjlURlUzbUtrYTVHYXJmNDlnaFU5TW9kZGxDTU9tOUlLTXdUcVBQUHo2LUlvekNKS2N0a3FMZ0pvaXpyV3hoRjVWSnY4ai1uaG12N1JuZ1lvRzdKRDRZNjQ3YjVLMUY1cmZuc2tidTBTelIySGpWQXF6UU1IVzJxWS1COWZR?oc=5"
     },
     {
-     "title": "Nationalrat nimmt Marathondebatte über Bilaterale III auf",
-     "source": "Nau",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkJ2dzlKVVFNZUIzalFBb2ZHVE1pWVRNSm81eUI3NC1SV0xoX0FTR0I3OTZuOFBncktqNFR5Z1Byd3RPbzJMV1R6SGxiSldVZER4RHhjWUFfLXk0eFN1VERDWUhVWmZLVWV2N0lyLUdWSHU4Q2FMTms4N3dYY2RnRjRRbGZIa09FVHI5NkVWYks5TzVvczdkUTgwRElYdnV4RUFGbUROTQ?oc=5"
+     "title": "India's trade push: major deals sealed under Modi",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVA1clNuQzNFdFZVc3FDU1AzTUdEZ2RFbTM0bTN6ck1KQ2MzaUNaclBvYV9RS1puMDBSQkNITWxpaE9vdXJYQnlsQVg2ckR0emV4Y3F1U0FHWUcxejRVX3VsYUxnUWdhSGhsek9MRVhhNEJKVDUzWmdrc281bGlsMnNJRHcyV3hBUW05MHpRWG5BX1locXRfQWZ4TQ?oc=5"
     },
     {
-     "title": "Jean Tschopp: \"If you defend jobs, you defend the Bilaterals III\"",
-     "source": "Le Temps",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2dhamJQelFaOTB5OGpMTzd3Yy1ETEZlZkFGd3ctdmE4T0pmUDhDd1pZbWd1SGg1WUpYN0REX2lSR0FoQVZRUkF3aXZMZVR6dExTVy0yc2k1N0lDak1qUENCYTJOTFJFdHU1WHBDci1ZS19Ca0ZxTVVOVTRCWk9wM05XbTRWc3ZxRXcwNEJDc0ZxVDBheDk4LW4tZzlEU285?oc=5"
-    },
-    {
-     "title": "Nationalrat berät über sechs Tage das umstrittene EU-Vertragspaket",
-     "source": "Watson",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcXJ4T1dzbGoxb0xxcTRMNl9va2F0cTcybjJjU29MSnNYeEV5Qzd4Vzg1VHFRb1NNMWdGWUs4YzAwa2ZrVkxqRERKMEZxUXJ5eGpDYWQ0X2RLb2JyVVJEY0JsQmNJNWg0enBRbTY3dzVxU2lVS3F0T3IzVnp4anlhaGlTQ2htT2hoaHRGaVVNd1hLc1ljRzNhcDdjQng5MGRjb1B6SDdidE9mZll2Ni1GT2hieGI?oc=5"
-    },
-    {
-     "title": "Nationalrat will neue Verträge mit EU im Detail beraten",
-     "source": "Nau",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1B3cjVMNDhtQk9YRWpOMDV6MU5Qa3FZVXdWN0F6c2FBeVI4b1JWeTNxZXhfVmJha1VxUVFXWU5aQjlKbzZqWHpWRHlyWDdYNmVfdkdha2lOVzVtbm5VeEo1c2hZQnNQTDFfWGpfQ1RaSy15LUdkdkJOX1hsSjQxYjg2aGN2ZDNaMFlPNV8zbllINkVsbmVBRXp5SUV3dXRQZE8xOQ?oc=5"
+     "title": "165 Franken für EU-Botschaft – SVP-Nationalrat empört",
+     "source": "Blick",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVY3OXBoNlJUZXplcG1IeUFEWm5hTml1LV9Bc2drdkQtX1JSYkdHdHJ2bndqYktNLTgtQ3BlWmM4bE1jRUhXcVEzLVpJVFVUbnQzY1JqanpOQ1d2STlOSHk1cFo5Sk5UU18zaHVUbGxVZ3RYZnpZMVZOeXhOckc3cWRKS29Sc3Y2LWVnM1FSVmVYZU9MOUE?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-14",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -89,16 +89,6 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeU85X2UwQjRXeU1tTTVtaFZGVlNuLV91MTZMNnpkTmZYazFiOVJmVmk5SGVqM3JuMC1JUE4xTjlJMjlPV1R2NUdvRTlpOGtKT0dfOEFPMDdod2h3Z3p0SWtidGxKME5icUtDVkVDc2tNMlFTR05Hb1Y0ZUJCczEydmlXQUhUOHlNU21VZF9nNGlqaHpQcDFTcWJCNm5odV8wVVFZSDJpb1lJSWxpUjBST2NUTWJEYmY1VGxxbU0xYkpSSGxR?oc=5"
     },
     {
-     "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men’s worlds",
-     "source": "KELO-AM",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTBab0hLdjhzeXFDREN0cWsxdmVDal9jTG9pUFBsUmkzaGZUY25mYW1DZEtFd2V5QmN2b3lwa3J1RmJSdGJ6RkNVODVQUEZLVW04dGt4dHkyY3RPVWFJVWlwZldMSWZmcGw3ZFFrWkxwVk1rbWlOLTB4V3BCaGtPZU9vd2dvVldIbHd6al9MU2hKV2JIeUhYbk5weHlSSHoxaDFMRWMybw?oc=5"
-    },
-    {
-     "title": "Study abroad on a budget: 10 countries with relatively low tuition fees",
-     "source": "Prothom Alo English",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iWFNMV3FKLXhpQ084WGFReWdkSmNROWxUelo0bG5OY1lrY19nWXVFZWItejBnaHB1SHFINzFYajdwTi1VUmVCQmR4U0tvR2VUQTZzVmpVLXZjRTA1V3ZwR05n0gFvQVVfeXFMTW9VWFdHb2dULWViMzZIam5EOGpvZjF2SHZGbnA5MGhOY1BtclJOUms4Sk41ZmkxeV8ybTlrOWUyYzk1YmFIdFpFd292NUMyYVU5czFuR2JTOWc3REFFYlJMa1hCZHdtZ3YtWm9aaGhr?oc=5"
-    },
-    {
      "title": "Otto Happel Net Worth: $3.8 billion (December 2026)",
      "source": "CEOWORLD magazine",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNV1hXMDF5ZXI1UGpkck9OWnVuenI2UjN6MExnMXRKVkFrcjlKSlAtVUg0Rl96SFJYNkJfZl9lVm51ZFB0UjFnaEhHT0xkZUEtVGZpbEJqMUI1NjAxWmc?oc=5"
@@ -109,63 +99,18 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5"
     },
     {
-     "title": "Switzerland Announces 8,500 Work Permit Slots for Foreigners in 2027",
-     "source": "Legit.ng",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy11UVRNR21QVmNzY2s3dXdmR0xGMldmZzkzUkRHT3c2bldaSGxBRzdfRzVRMnhZV3FyUFlCY3liOFN3Q2hNeFI2d0N5YnNITEtIeHVKdVl0UTh0MmJubE5XR0tUNFNyY01Rd0RNQ3ZYSXF0dmdLb3JvN01iRVhHaWQ5dTYySkhRMFhudWJqMVpOdkhIbEFlZV9OV0o?oc=5"
+     "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds Featured Image Set featured image",
+     "source": "FASTBREAK.com.ph",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2wxaVQ0aFdxMmNZeUJJTkROOURxSWN0NUVTVkJZck85Q0Z1c2NiTnFZR3p3NmVnTUZhSGIxUldnckZhTzRLZ2dzMlB0NWhQbWUxMGNhdFUxa3RSVWluRmUyY19TblcxVjh2bjQyN2IwUmh4a0VjQy1BQXZGR3h4S3NMYURuZzFKU1NOVVdpa0RiTDdvRzF3Qm8tQ0huVkJZQWNHUVg1ak9DUk5NY1l3bW0yOEZVUQ?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 8 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 6 Google News headlines"
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-12-12",
-   "news": "Tages-Anzeiger informó el 9 de diciembre que Suiza suscribió un acuerdo de readmisión con Marruecos. Clark Hill publicó el 8 de diciembre sus actualizaciones de inmigración EMEA correspondientes a noviembre de 2026. Fragomen anunció el 9 de diciembre cambios en los salarios mínimos. IMI Daily difundió el 10 de diciembre un artículo sobre lo que exigen ocho países europeos a los jubilados extranjeros.",
+   "asOf": "2026-12-14",
+   "news": "Tuko News informó el 5 de diciembre que Suiza ha fijado 8.500 plazas para ciudadanos de terceros países en 2027 y explica cómo presentar la solicitud. Por otra parte, htr.ch publicó el 14 de diciembre que las nuevas realidades laborales están siendo examinadas en el país.",
    "sources": [
-    {
-     "title": "Asylchef setzt auf Abschreckung und rasche Rückführungen",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWVIZ3JyNzhaZEhiLU4tOUxwRDJVWndabDQtN0RiMGhxc0Vqb296T1hJcHZUcXNZS3dmTDBwbGU4NzhrTHdMNVpPVGw0V0t4MGpzb05GWkZLZXdtZ0gwaEFnbFJfLUpWZ2tZZU5GLUNoZTQ2Q1dZZWFlc0RRNzBpQy1Ca1dPUUhVem1pUEoyb3k4ZXlZelg2MlJSb19PbWkta1M3V0Y3eWU5b05kdkE?oc=5"
-    },
-    {
-     "title": "Asylpolitik: Was Aeschi oder Chiesa als Bundesrat rasch durchdrücken könnte",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcG5VNXh3QWczekNibmR1Q21zRTFyS2hpSWp4eHZyay1xaEk4Y2xxcFJObkZjb0tZSkQ1bHp1N1I5WXdvR1NoSXJ3Vjl3Y3Z1YURoSTN0S3VzWDZfbHdmLXpIcmFXQ24tOS10bG04Qm1COTF3T0NvZnF2cDhOR0RLem1Qc0pRdlJmb19EZWlTYUw5dDd0T3pLdHE3OFBWTlJDU2RkNzFKY2VsTzJpaUY5RHo2VjVNNlZoOWlValJLUFI5LXlHdFVVODJieFFoQ2hJRUNQY1Q2SGw2YTdETjlidEk4ZmJkZU1xUkJXaXU3SmV0aUlld2owd3ZOeWs3TDA?oc=5"
-    },
-    {
-     "title": "Migration: Schweiz unterzeichnet Rückführungs­abkommen mit Marokko",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWhfYmVGaGk3VGFlMlZZamQtOFFqZ0lyOExrNmk0RnMyLVp5aC10NzVIc09HMElZNGJQbkNNQ1d1eVF4SVR6Q19yOGk3N1JzWnZzQVBsUkFPc0RYU294U1JQekxRQnhoN1BqZUI5UkFoZFQwSk13Y2xTaHJib3RCU0JuSnlNUjdVMFpyZW1XRWZBZldUQUhZYm1pN0k1MEVI?oc=5"
-    },
-    {
-     "title": "Bund darf verurteiltem IS-Anhänger die Schweizer Staatsbürgerschaft entziehen",
-     "source": "Watson",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2owV0Nfc3lMSXhjd0xPMHdLS2lPaXRQaEZvMVdfM1VZbDNVaGphVUE5VWlPdENCd04wakdNdHZROG9NNFRTdEo5RFNXV051blNURUxBX29QNjlmUXVsZDhLVmJBbHhGQnBNV0tmY3NIdDlSUmFKTGEwNnFRMi1LRHpPZ09QQ1dMMGtZM0JHYTNkUDhmUjV1TUptZnEzYjlzNGJYSzFzSVRVTF8xYUE?oc=5"
-    },
-    {
-     "title": "Rund 30 Polizisten rücken zum Asylzentrum Glaubenberg aus – zwei Personen leicht verletzt",
-     "source": "20 Minuten",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEFwNXV2S0h5QVF6clZIZ3ZycXB6d2h6MUxJeG5fSGZMazdMTUNRd2xfNDhhVHFVZ0pNTTBhZEZEV0E5OUJtUFNOQTFHTDBvRzJRNklEQl9PZ0hrX0pjS0RfeVBKUlJpOEdqaVVzWVQ2M3Zmd0hQZzhjYnBWbXRZRXNYMlBLZllZV25hVnVxYlVwWWdpcFZYTDlZd2E5RmJHclRBYnRLQTJsYmNKeVNWMERBR3d2TUdEMlE?oc=5"
-    },
-    {
-     "title": "Abklärungsgespräch und Sprachkurse: Jans stellt seine lange erwartete Asylstrategie vor",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYWxJOW1RX0hET1h5WnRHMFhvQU5RTFRSRWU3b0paNWJZMHoxVXRqbVNHZTVvTENQT2JRV3F1S3lnaTV6X0k4eUVaMWFKRlowbU1UaUFlYWJMNGxZelFSQzlnZWVCYldZcUpzcTF0LVk4Rm5KWHFnVS1uQldxSWd0cjhIODJwbDBnbURmNkttOHloZFE2QXlKdEtmeHU0TV8xVGx4R29idUtwOS1xZktyMERUYmZDVmlrdm15RmhOcG83TDlfR2N5T2psUGxBOTJhUGRnQlRHNmxRX1hLeHdCYy1jSnRuY3VzTDRn?oc=5"
-    },
-    {
-     "title": "BAZ Glaubenberg: Grosseinsatz der Polizei wegen Auseinandersetzung im Bundesasylzentrum",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURWMDVvZGhWMHF0c19EZkRvd0JaOUdLMDQ3UUthbndTUTkwbE9CTE1rR2JIczVrZHVzdm5sSVhCSDFnUXZ2SDRvcWsxaC1BbWY4QlJIN0RYNEdmZUw1clo1VVd1Zy1waUg0YjAxNkt5di0yUHpvNVZtLTkwN0VKMDJTbHJ3bEZ2emNDVllJNmVBdkE?oc=5"
-    },
-    {
-     "title": "Die Schweiz will Syrer ausschaffen – doch ein Gericht pfeift den Bund zurück",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWwxVFRPNzJBWFNYZTRTV1ExY21haDJKUWdVbS03bjhsUE1MbmJQQ0dNa2VwcmtuZDZmb0Zxc0ZJaWdvZnVlUTVjSUdULVNrMk5DZ2Q5ajhBUjNuYzExOFZsZ0JwZXF1eFJwc25fWl83SzJyUUQ4MEFETW56YUpWeElKVjlrMXdBQzZYdDFsOWg2MERIQXhSNzNoeXBmdXctVk1hZjZnX0JkelpnUktRSndmZVY?oc=5"
-    },
-    {
-     "title": "EMEA Immigration Updates: November 2026",
-     "source": "Clark Hill",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmFqWFkycXRva1JZbGpqV21ndUR6MWxMYnRQQUVpeVN3T1ZKSnJhbFNaaGVBaVlKZk5tN2RMdGY5S2d4bGk4MHBjcHlzZ2FEa0JfSTl0bHJ6cjNFV2xreFJZRUNiNmR4ZFc3X0h6OWVOTmhTa0RoMWxNVTk4eFJVRFZ0U3dyWVpwMmd2bHFpVVZsem5NeDBCTWNVT3Y5VDUycC04NHZGMTRKbTBuVHc?oc=5"
-    },
     {
      "title": "Minimum Salary Changes Announced",
      "source": "Fragomen",
@@ -177,16 +122,26 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYVlWWk5hUnpqbGt1eWRjbkZjTGRBaEYxbnNicDRKQ0oxTndiV2Y2SUg5OFg3WWNUMGIybUtZTDdLbE1ENGhpbHB2cWw0LWFzYzRPQXBiTTA1bW5kc1VxR1FTWVpqbWNkM1VyTE00eXhoUTBCbTFYZXJ3?oc=5"
     },
     {
-     "title": "Today in Switzerland: A roundup of the latest news on Friday",
-     "source": "The Local Switzerland",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb1dzdVhOU0h3czgtT2c2QlRqREJYSldpMi1JX2hTUU9rQkVsazM2SFlWQ3NldVRYWXFJbU5KTllKdmROZk5mN2xVSk55TzFrclNJX0NjTGVGZllHUWJvS3hGeTVUZnpVOTFERHl0WmdacnJDWnNfblFfVG9HOVB3YzZzQkI0RmtmcmVjT1ZrYjNhZzJ0NXRKcVJBRy0?oc=5"
+     "title": "Americans Moving to Europe Hit a Record in 2025: Where They Went and Why",
+     "source": "IMI Daily",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1ZaTlV3V1JHRjN6NjBNUTFZdHhKV0ZqTGZ4RlRET3YtZGdUbTBaQ2tkOWNVOWJydTFLX1lhZi1qYU9fcEZSSFZFaE02V3Zlc2dfcWhJcVd5dVNVUERwVDN5Z0FESGhJM2w0d0k2U3dwNFFnRG14SGIzRFQ0NTJ1NEpGS0pWeDJW?oc=5"
+    },
+    {
+     "title": "In 2027: Switzerland sets 8,500 slots for 3rd-country citizens, how to apply",
+     "source": "Tuko News",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXBtS0hieXVuSGhvc3k1eUVRc1Q2elk2Ni1ncmk0X3l5ajNKaVIzNGpxdTBTXzFqRGdFNTdoTXB6YXllUTg3alVEZHpnRmxPSzd1N0ZxQ0o2dExpdUR1dnIxWWNwMkVTRnpDWE9GdUc3bDBkc3ZTaTkxWEd0djNxMFE5NXRZa1lWWjl5bXRfNFhFaUllb2UtS1I5TlYxakx0MDRSbVNuTmt2YklQTXJaQ0FwYVBiSDQ5?oc=5"
+    },
+    {
+     "title": "Neue Arbeitswelten auf dem Prüfstand",
+     "source": "htr.ch",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGdhMDVwcEFsd2o1eDVwN0VCSHl4cFppSU9oSEdYcTYyRktqZGlJamM2VVozS2lIMmRDWERtVmRtQ0FmR1dmeHZkazA3SnptdkdGSk91ZFVGTFVkY0Z1cGxsLXdYMVg0NG1EeXV1bENMN3ZtMU9ZOWRDN3NEYkhxQjZoU1ZiRUU4MmdzVDdoSXk?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 5 Google News headlines"
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-14",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -205,24 +160,9 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWhfYmVGaGk3VGFlMlZZamQtOFFqZ0lyOExrNmk0RnMyLVp5aC10NzVIc09HMElZNGJQbkNNQ1d1eVF4SVR6Q19yOGk3N1JzWnZzQVBsUkFPc0RYU294U1JQekxRQnhoN1BqZUI5UkFoZFQwSk13Y2xTaHJib3RCU0JuSnlNUjdVMFpyZW1XRWZBZldUQUhZYm1pN0k1MEVI?oc=5"
     },
     {
-     "title": "Bund darf verurteiltem IS-Anhänger die Schweizer Staatsbürgerschaft entziehen",
-     "source": "Watson",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2owV0Nfc3lMSXhjd0xPMHdLS2lPaXRQaEZvMVdfM1VZbDNVaGphVUE5VWlPdENCd04wakdNdHZROG9NNFRTdEo5RFNXV051blNURUxBX29QNjlmUXVsZDhLVmJBbHhGQnBNV0tmY3NIdDlSUmFKTGEwNnFRMi1LRHpPZ09QQ1dMMGtZM0JHYTNkUDhmUjV1TUptZnEzYjlzNGJYSzFzSVRVTF8xYUE?oc=5"
-    },
-    {
      "title": "Rund 30 Polizisten rücken zum Asylzentrum Glaubenberg aus – zwei Personen leicht verletzt",
      "source": "20 Minuten",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEFwNXV2S0h5QVF6clZIZ3ZycXB6d2h6MUxJeG5fSGZMazdMTUNRd2xfNDhhVHFVZ0pNTTBhZEZEV0E5OUJtUFNOQTFHTDBvRzJRNklEQl9PZ0hrX0pjS0RfeVBKUlJpOEdqaVVzWVQ2M3Zmd0hQZzhjYnBWbXRZRXNYMlBLZllZV25hVnVxYlVwWWdpcFZYTDlZd2E5RmJHclRBYnRLQTJsYmNKeVNWMERBR3d2TUdEMlE?oc=5"
-    },
-    {
-     "title": "Abklärungsgespräch und Sprachkurse: Jans stellt seine lange erwartete Asylstrategie vor",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYWxJOW1RX0hET1h5WnRHMFhvQU5RTFRSRWU3b0paNWJZMHoxVXRqbVNHZTVvTENQT2JRV3F1S3lnaTV6X0k4eUVaMWFKRlowbU1UaUFlYWJMNGxZelFSQzlnZWVCYldZcUpzcTF0LVk4Rm5KWHFnVS1uQldxSWd0cjhIODJwbDBnbURmNkttOHloZFE2QXlKdEtmeHU0TV8xVGx4R29idUtwOS1xZktyMERUYmZDVmlrdm15RmhOcG83TDlfR2N5T2psUGxBOTJhUGRnQlRHNmxRX1hLeHdCYy1jSnRuY3VzTDRn?oc=5"
-    },
-    {
-     "title": "BAZ Glaubenberg: Grosseinsatz der Polizei wegen Auseinandersetzung im Bundesasylzentrum",
-     "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURWMDVvZGhWMHF0c19EZkRvd0JaOUdLMDQ3UUthbndTUTkwbE9CTE1rR2JIczVrZHVzdm5sSVhCSDFnUXZ2SDRvcWsxaC1BbWY4QlJIN0RYNEdmZUw1clo1VVd1Zy1waUg0YjAxNkt5di0yUHpvNVZtLTkwN0VKMDJTbHJ3bEZ2emNDVllJNmVBdkE?oc=5"
     },
     {
      "title": "Die Schweiz will Syrer ausschaffen – doch ein Gericht pfeift den Bund zurück",
@@ -230,29 +170,29 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWwxVFRPNzJBWFNYZTRTV1ExY21haDJKUWdVbS03bjhsUE1MbmJQQ0dNa2VwcmtuZDZmb0Zxc0ZJaWdvZnVlUTVjSUdULVNrMk5DZ2Q5ajhBUjNuYzExOFZsZ0JwZXF1eFJwc25fWl83SzJyUUQ4MEFETW56YUpWeElKVjlrMXdBQzZYdDFsOWg2MERIQXhSNzNoeXBmdXctVk1hZjZnX0JkelpnUktRSndmZVY?oc=5"
     },
     {
+     "title": "BAZ Glaubenberg: Grosseinsatz der Polizei wegen Auseinandersetzung im Bundesasylzentrum",
+     "source": "Tages-Anzeiger",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURWMDVvZGhWMHF0c19EZkRvd0JaOUdLMDQ3UUthbndTUTkwbE9CTE1rR2JIczVrZHVzdm5sSVhCSDFnUXZ2SDRvcWsxaC1BbWY4QlJIN0RYNEdmZUw1clo1VVd1Zy1waUg0YjAxNkt5di0yUHpvNVZtLTkwN0VKMDJTbHJ3bEZ2emNDVllJNmVBdkE?oc=5"
+    },
+    {
      "title": "Neues Abkommen soll Rückführungen nach Marokko erleichtern",
      "source": "Nau",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0ZPZmozUXdsTWQ3MWZzLTNMaXZlOVhxT3BWTnhOYkRpYmtaQVNGRGhIMkhLYmMtWmtrNl9tS1k3ZFcyVGZHeU9oUlZZd1FENEhyZUhZSTN6TEcyZTNzSUxyYjJicXlfSlNpVjI2RVFmdHFmUkNiTWVqRW5KQzZPME1uM0tJdHRSZXZJRmNvMXBhdWJWcE5wSjlETGZLRHRMeHJEM1BwRU8?oc=5"
     },
     {
+     "title": "Wechsel im Asylzentrum Kreuzlingen: ORS übernimmt von AOZ",
+     "source": "Thurgauer Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVB3QUgySVNLNlZ2Sk00UWJnNmtsdHYyc1ZHRVBTOWZObGVZV3NocWNGQzE5NzBxVjlLVVh1UExqaDdzQTh2c3FBblpjNm9VSG1keE5jRmhZNkwxbmhDa1BvcWk0UmxwdWtCWW1zU0FBUkVVWFFFQlBSQllRTEZLWDR5WG4zS2J2N0w2bk4tZ1NQX0xCSWZWQlVyUG1QWXc0aHg3cHk1LVRJbktzd2s4SDFKSkRubXZETXlrRkpzV19qRUtFSzVNUFg4OXNaNmFSTGdBb0N6YXh5QQ?oc=5"
+    },
+    {
      "title": "«Herr Egger, es wird gehandelt»: Was Bundesrat Jans zum Asylstreit in Altstätten sagt",
      "source": "St. Galler Tagblatt",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHJfemx0WVp3UUxfTlpfQjdNUUZqMnduQnl0NV9LbjZNRGFyMTlPdkhJUkpfdjVGM256SnhWU0xFcmZwYXdDTmJ6cVZwTkRsUng3cU1zUHBtallNYUs1N3NCcHZHS2pfYXJublBTUnptcGdPY3lZcGJVNzV1dzJkRzNGb0ZoTXFUTWU3VklVY2ZlY3E2SUVFVjdyM2VLUnl5Vm1qbmpzbk93cHk2c19uNERMQ3BDUHM5X1UwT3U0Y0Y4Vk1PYjNqN0Zid090ZzhraUhDZg?oc=5"
-    },
-    {
-     "title": "Schnellere Rückführungen nach Marokko",
-     "source": "zentralplus",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXR1VFBZT3FJVHRiYWJhTWtsWXRlZWM3ekJ2NXBhNnNqUV9icnRHa0ZrQXJmc0pneFA4SUEzZGRpMmNmdTJKZDAySURnRm9lR0N4endiZF9sT2QyZ0pCWmw2TTlEYmV0UFE4QzFUaDhpS1FERFZwaEw1TTdsSUhob3hPNUFBd2RxZ1E?oc=5"
-    },
-    {
-     "title": "Bundesrat Jans will bei Asylverfahren härter vorgehen",
-     "source": "Nau",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSTNOVHZKUktfR0J0YmtUd1ZTaDJ4X28wOXF0VVFoSXZaUFdPNmNuaWw5TzVVd3Q1QXpxb0xxSG5YODJhZC1rdFB4a2JwQmhxR2c0Y0NWckR6VElVcjItMUh2UU91QkxzM3M0aHNxYzFuYjVfb3JjemxLaG9rWDdCSXdqWFI1SXh4Wk45amNNbklFcG1Fb1ktM0NURUNYNWpCZGc?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 9 Google News headlines"
   }
  },
- "asOf": "2026-12-12",
- "generatedAt": "2026-12-13T07:00:03.340295+00:00"
+ "asOf": "2026-12-14",
+ "generatedAt": "2026-12-15T06:00:00.969125+00:00"
 }
