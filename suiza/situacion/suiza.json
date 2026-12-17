@@ -2,8 +2,8 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-15",
-   "news": "El Parlamento suizo avanza en el examen del paquete Bilaterales III con la UE. Según NZZ y SRF, el Nationalrat ha entrado a debatir el contenido del acuerdo y, en sesiones de mediados de diciembre, corrigió el rumbo marcado por el Ständerat en materia de libre circulación de personas, según SWI swissinfo.ch y SRF. Al mismo tiempo, la cámara baja rechazó la introducción de una nueva tasa sobre la inmigración procedente de la UE, informan Aargauer Zeitung, blue News y Le Temps, que añade que el Nationalrat prefiere tomarse más tiempo en ese punto. SWI swissinfo.ch señaló a principios de mes que el Parlamento aprobó discutir los detalles del convenio bilateral, mientras que AOL.co.uk recuerda que un referéndum será el último obstáculo para su entrada en vigor. Las decisiones afectan directamente a los titulares de pasaportes de la UE residentes o interesados en vivir en Suiza.",
+   "asOf": "2026-12-16",
+   "news": "El Consejo Nacional (Nationalrat) ha debatido intensamente la libre circulación de personas (Personenfreizügigkeit) y el paquete de tratados Bilaterales III con la UE. Según SRF, la discusión sobre la libre circulación duró unas seis horas el 15 de diciembre. El Nationalrat se opuso a una nueva tasa sobre inmigrantes procedentes de la UE, según Luzerner Zeitung, y corrigió el rumbo del Consejo de Estados en materia de circulación de personas, informa SWI swissinfo.ch. Además, el Nationalrat decidió que la aprobación del paquete de tratados con la UE requiera únicamente mayoría popular, sin mayoría de cantones (Ständemehr), según SRF (16 de diciembre) y Blick (17 de diciembre). Los debates forman parte de la sesión de seis días sobre los acuerdos Bilaterales III iniciada el 7 de diciembre, según SWI swissinfo.ch y NZZ.",
    "sources": [
     {
      "title": "Verträge Schweiz - EU im Parlament: das Wichtigste zu den Bilateralen III",
@@ -11,14 +11,9 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZk9YT1Q1SUt6cEYwQ0pFdzZMOFlmX3cwUm5UV2hUYVA0ZF9MaTZ0ZGpkWTdsNTAtb1h0RXRwRnkyTTJPYzNuaGtha1ZCaHZ3TkFEbzdaUjhwTmdlVWR1eGFfLVNOdjc2NmQ3V3hFVm9uSGpQTU1HeEZNN0l2Slp6dzYyUW84N3M0V1EzT0JzM21BR3lHS0ktc2dmTDVCNi10S1UzbzVubHdXRmlYb3YtNVpnVDltT1JqV2NBallDSXBCeXh6?oc=5"
     },
     {
-     "title": "Bilaterale III: Das Wichtigste zum Vertragspaket Schweiz–EU",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaURHREhrcXpaaU1yY2FHeWFIOWtUYk9Qd0VBcW5HS0VRRzlxREZPWHc2ZnlEVTAtWnB4aE5kdEdKMURNRzFHTkpnZzBMNlVRUW5jMFBBQ25RNkhSUmFDdmdoN3FUMXJNdTlmRUU0dWJnblhlTUswWm56SnRjRlp2MDUwTEhGck5sWXdIVmVIa0xSc2FxTWFJUE1qZHZaYy1iOW02NzBLeDNzSGczbjBBRDJlZ0wtdTMxTlFUd0FKcVAtSVI0NGc?oc=5"
-    },
-    {
      "title": "Nationalrat gegen neue Abgabe auf Zuwanderer aus der EU",
-     "source": "Aargauer Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDFiRU43Z0VybUJWM1VBV1hGaWhVYTB0MXZ0WWdfOGprNEl0Vmw1QlFhZ20zVHNsVE1pdnVyNTBFdm9aN0JYTTdRTVBpZ0YxV3lHR2t5bUs1ejBmb1Q5eHBGQVBRQXBhek1VZ0V6WnphQmdSVDExOW5iUE5NblBvX1lhUWp3T29qbUN2M0dveWJXME9TYnl2dnlLTGtwaDZSdWU0?oc=5"
+     "source": "Luzerner Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZE9rZC1UUU5UM2hQRUZRa2tMb01hbk5uZGJLNlg1ZEVTc08xdkdES2ZoNXg1cVltdzBnY2QyUU5xelNkUkZZQWN0Y0pNNHVWRDJqY2wtTjV3N3p3SXl3cFVmeGY4Qm00YzVmWEFKWTl4SXE0N2JGb19pd2E0THBLSlZySFp2ZFdOcVhVa3FrUUVvYnlnS0cxRnI3SHpDdzE4Ny1J?oc=5"
     },
     {
      "title": "Nationalrat korrigiert bei Personenverkehr den Kurs des Ständerates",
@@ -26,12 +21,12 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmQ5ZEdCWXdCM3FKRUFHVkdncFd5LVRITFVuSjlsTzBfUnRSQXMtVnRobXlhdzJ0YlRqYUFXdzd4WFZSWnlLRU5KRG45UnZtdUQ1TWZRaC13N1ZOYmRZaFJCZXdPVEhWRG5kUDJJV2pyR2l6dUs4cWFuYXY4Qjk4eWdCeS1OMFpPbno4cFB5SFBJQTVUeC1nWnZtbklhckRsNUZGNGFwYjBCUWYyaGhn?oc=5"
     },
     {
-     "title": "A referendum will be the 'final hurdle' for EU-Switzerland agreement, says expert",
-     "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDB0UkF4U0t3b2hacWllSXRuQnFadzN5cTY5MXRCams5ajRKZlUxVjRRYXcycjRiQXVULVliaGRDMURpaDBnLXRYLXVSYm9tR0pSaHZGNnVGVkI3QlRvbjVaQ3hMY3NPSWhQamEwVkNVcmk3X1Z4RW5obTFOejd0ald0ODhUdlFXQ1oxbQ?oc=5"
+     "title": "Zwei Siege, ein Ziel: die Bilateralen III",
+     "source": "Europäische Bewegung Schweiz",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPSjZUMm5xS2dUT1FiU3M1amNiaEE2V2cwZ3VYQ01pOVozd2tnZnpZRHJSMGlVWl9MSXlxc0sxSk50YjVIajM4a2FCMS1TVFA5M2RJSmRsOUVKb0V2LVBPRVhpdGdPMDZHa2ZYcXpQMA?oc=5"
     },
     {
-     "title": "Debatte bis tief in die Nacht - Personenfreizügigkeit: Nationalrat korrigiert Kurs des Ständerats",
+     "title": "Personenfreizügigkeit: Nationalrat-Debatte dauerte rund 6 Stunden",
      "source": "SRF",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGRXb2djZkRtNUFVVXVuOHJGelZtQnNrLVpyTEM3UmgybElwby1uaUx4aVpHN1VXMkdFMldoRXdYV01saVhNSE5qV1ctbm8xbXFLYk9hWWVXbmQ2UmJHRl8zQUZFRk9yS1Z4YlpDMmZ2cGRpTWlPMGtodVdoU2F5SG5FXzl6UUZDWkc0RC03NkdyNEQ3M3daSkYwVE1GbnE3QVhzWUNvX2hqMk81OXI1dFN4cHliM0hKYVJTanl5Yl9rbUZOOFh3?oc=5"
     },
@@ -41,19 +36,14 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ01WbDFJV2lWUVdhV0xfVDZxWU8wUU1RSVN5b1VwelFXeXBtQTdhMVJ5UmR6UXVOcURfNURyUEdKVEtVVS1ISzB5MU9VaGhDRWFLSGlFVFRTZ0RlamZtMHBZSktfX29CS2dJWnRNdWlqY09ZT3JyazZPQ1ZGdzlzQ3NTRUh3bTZ6c2ZFYWFfVnE0UlhFazU0WFFwNk9SRExNTU1tWEx6ai1uUzBucVE?oc=5"
     },
     {
-     "title": "Zwei Siege, ein Ziel: die Bilateralen III",
-     "source": "Europäische Bewegung Schweiz",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPSjZUMm5xS2dUT1FiU3M1amNiaEE2V2cwZ3VYQ01pOVozd2tnZnpZRHJSMGlVWl9MSXlxc0sxSk50YjVIajM4a2FCMS1TVFA5M2RJSmRsOUVKb0V2LVBPRVhpdGdPMDZHa2ZYcXpQMA?oc=5"
+     "title": "UK signs upgraded free trade agreement with Switzerland",
+     "source": "POLITICO.eu",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmtjZjNuWEVYeGx4OF9UQmt1SFhua21CbzkzNW44cW1WT0ZWSk0zQUNwXzFiYTZWOFRMYnNLRkxxZzUwQXBadk9lcDJDZ0lEcWM1NUhBaFZzdFJlOElpbnZ1SnIyVUZ1Y3R0Y0VQaDY2T3l2S0xJS2FDWFRpWG5ibzhJWnhRZTUwQ2hFOWJIOFc1dw?oc=5"
     },
     {
-     "title": "Nationalrat lehnt Zuwanderungsabgabe für EU-Bürger ab",
-     "source": "blue News",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXNjWUU5VE81N1VMVkFaczlCWXk1a29oRUZFSkxNUU9XRncyak9Cd2RHaXN0dTBORGtJMmp3ampSZlJRSEdIT0puckM5OUJ5UGlDVTlrVmt0cmp0RDRCUW5fX25rNkFZeFFCWEtfcENmSXlEVFYxMGhaS3J4T2RVZXk5TTZMQWJSWlJQbk9adVFmekhwaVNud0tBRW42cTUyRUh4YUpiLU5KNHBiSTM1VG5kRDJjWlFTNGc?oc=5"
-    },
-    {
-     "title": "Swiss parliament approves debate on details of EU bilateral deal",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTRiSlVvcER0MC1DTzU0LWN2NzN5T2JIYTFJTDFUaDQ1T0lMM1R0dXJqa0pteDJIVFcwQ3NRdjJXTmwzVjFKWUZRV1I3Z2RXVzlGdW5POFNYdnYzMlMxRDdCdVpmdFhPRFE5MXJQRmZZOWk1dXNVOURQOXEzdDZLZVluVHBlS2cySnBQaDliQl8wQ1BjdVpmaWZ1aEphNTVjX2ZrQTMtemVLS3B3d2o3WXpnOGpNTGV0dGYwVHhQTHQwbUZy?oc=5"
+     "title": "Nationalrat lässt sich bei der neuen Zuwanderungsabgabe Zeit",
+     "source": "Le Temps",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXVWcFVUNGtWemwtaHBqTFcwdF84Y0x2UzRuR1IzekVPQzRoSEdqaFNHYUFhbnVXYVZjeU1PazY3aTFLVFRNOE1LNDRpS0ZBVlVBbEdHRHdWQnZaUnNucnROQVVBQ0ZwZm1kU2tPNXVacFE1V0ZJNGJsYmFTSy1WdXI0VkFvMUdXM3lLWjJTRmxhc2hzeFVVVnhn?oc=5"
     },
     {
      "title": "Das Brexit-Desaster sollte uns die Augen öffnen",
@@ -61,18 +51,33 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkNqSmVDNFg4dFZFRV9ibVFjU3g0U3BnbnY2V3dTX0VESWNkeDBnUEFzVzRnT0tyZ3RoM1doYXhVWGpiZmlWT191Yy1wSENidEJUWFJkTW1CY3E0Qy16QlliTEliWnUzVlljQXpxaFNaS1RFTEk0Z0lDUFFDRE5mUVY3NzBRcHUwZ0M0bUFtN2I1ZXI5bnhlUjVjekFJcU5kMDlBQ1RJai1sdFBSYm1R?oc=5"
     },
     {
-     "title": "Nationalrat lässt sich bei der neuen Zuwanderungsabgabe Zeit",
-     "source": "Le Temps",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXVWcFVUNGtWemwtaHBqTFcwdF84Y0x2UzRuR1IzekVPQzRoSEdqaFNHYUFhbnVXYVZjeU1PazY3aTFLVFRNOE1LNDRpS0ZBVlVBbEdHRHdWQnZaUnNucnROQVVBQ0ZwZm1kU2tPNXVacFE1V0ZJNGJsYmFTSy1WdXI0VkFvMUdXM3lLWjJTRmxhc2hzeFVVVnhn?oc=5"
+     "title": "Nationalrat will ausschliesslich Volksmehr für EU-Vertragspaket",
+     "source": "SRF",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBZSnFjc1ozaWRfTEszajk0RnBHZktoRzh2OEt6WVBZWUg5R05OUWpJR3BqQU9RVjZvZVpBdElRaFJsc2Nna3RndUJ4NGRiR2VHOTBWOHE5Q0lQckx1NF9namtHSGY0anhpaVN0bFFKcTZGdGtfM054VWhvbEtPbU9FM3paSVdNWVJJTnhDRU84eWtoUzZTSzYwcDFxVWVsQUM4aXZoVThhSDVoNmhORnNuYw?oc=5"
+    },
+    {
+     "title": "Swiss House of Representatives begins six-day debate on EU treaty package",
+     "source": "SWI swissinfo.ch",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObER1OVpoRGtIS21jSENLQ2loMm9wS0JVYWdWSU15STBSdll3TVpld1pnSEtMYmNYNzQtSEx0ZGN5UmlXcEJWTVZfX1RQMFhTdnRzTEh0YUJtUjV1Z3RsZFNvdXZZdFBPLTRNVFg1R1pMSmZsaWt2cTBSZHkweUtINlZBaUxSeUJsa0p1ejAwNEFmMS1PYm1OaFVxS2RKd0x0b2p5ejdtT1hscXJIZmdfT2lPcldvUkZmWEx0MUFQN28zV1gtU0doS09KNVdDTFM5RWxz?oc=5"
+    },
+    {
+     "title": "Nationalrat will kein Ständemehr bei EU-Verträgen",
+     "source": "Blick",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXlrZmZSWk9LUGFFZ2JRSThnQVhkR1pEUlFLeXUtVUlTUE9QcVRhNDE3OFVuaE5RTzJjaWtWa3BIbmVVcHJablZwUzZzTGRxUXFoX2FYYk1EYXRZaVBGMzktV0NublZQd1I2RXd4UWhHdEVSTkgyM2V2MWZnLUNiV1VVVE5PckZGb0w3SDZXUDhhdw?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
+    {
+     "title": "Studieren in der Schweiz: Wenn der Pass über Studienplatz entscheidet",
+     "source": "MiGAZIN",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzBrTUc2RDIzRERjdElRS1NJcWlUZm9tREZQdEZGLWc5dmd3M3pocl9HTU5hWlhCQl9udzNOd2hPbHJyY2xzczg3djNsNWhzaVlvMUVNTlpCNXd0bnB0b1FjOVJ6c1ROYTBUeXNuOThyT0FoQlNrUmptSGJ4OEZ2TUNGSG5SSzNyUURJblNfSXp3SV9Z?oc=5"
+    },
     {
      "title": "Passports of World Leaders, Bill Gates, OpenAI CEO Exposed Through Nigeria's, 5 Others’ Immigration Systems",
      "source": "FIJ NG",
@@ -84,9 +89,29 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwV0FBbGNMUjFSbnhMa21vWUFhQUVNVGNWa0lrMlFENC1BZUt4ODdHNnBYXzllX2wtVTd4bHlLcGhPQ3hnNEJ1alZJZ0E1X0tZLUNQX2FCTE9icGkyWUdrdUV1N3g?oc=5"
     },
     {
+     "title": "Thomas Straumann Net Worth: $5.6 billion (December 2026)",
+     "source": "CEOWORLD magazine",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfVWYwcVV6YlRfb2toM0xFTGNRNy1HUi1XR21KS0FBRWU3M1BVMUtZNkFUeEVJVnFrRHRqSlV6Xy1xckE5Z0hvdjhURlROVktxMEdjRVBBd25xc2VNeE1XWWd0U0E?oc=5"
+    },
+    {
+     "title": "Canada to Introduce 14-Day Fast-Track Business Visa in 2027! Check Your Eligibility!",
+     "source": "Y-Axis Overseas Careers",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaE1NZEJuaHVneVNRQlFNeUNLRFFJRXkxa2xmUGRlYmYybDBOVU9qTnhiSG1LYzlQV1lreWFDMll5X3loenFUR0hxcG9jRFhqY01aYV9iMkJMRWRLTjMxdzM4LU9ScG9Lb1lSY0ppQlJWaTFNT2dIT2w1d0pGTnU2UDBpTW8wOFpsREIwb2Jfaw?oc=5"
+    },
+    {
+     "title": "Studying in South Korea: Tuition fees are rising, international students are protesting.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUoyMWlrMEpxdUxyWDBNdmJtNTF6cWlnLXJva21uOVBPc2ZYdVRnMGNidnVOb1dsZXplVThCelFPQ29maDJxeHFoQWFDTE5wSExFR1AwODNXM0lyQnZTTHpRN2JpY3E3MzkyXzFwRUQzUVJfZHFhVFhwUHhBYXRNdUlWV3lLOWYxdXB0VkVn?oc=5"
+    },
+    {
      "title": "Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend",
      "source": "Global South Opportunities",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5"
+    },
+    {
+     "title": "United Nations Graduate Study Programme 2027 in Geneva, Switzerland: Applications Open for the 65th Edition, Participation is Free",
+     "source": "Global South Opportunities",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxMnJXTmZhRHVxTjc3aXhMd2R5aFBKRjRWY1dhbjkwaUtvS3RtSUZDM1pwazRaOUU2T0VGNmxhZXJCV1pvYlM2S1hDeGdDNWN2RW5ZYThOXzJUQ2hlM3Z2Z2JrVDRzakhxR2xXYTJvR3Fkdw?oc=5"
     },
     {
      "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds Featured Image Set featured image",
@@ -99,7 +124,7 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamFKcmRHSGY1VE9lbFZZaVpBTEZDNXJuN3BCb2RwRTZxS0lrd2ttc3VTQ0ZYd1RXNERiQ1FpbXBYTGZSaUhIMDVOVXhwX0F0T2ZEay1HY3ZkaU15NzNjd2diWlhCMnFBa3duYnJ1WkNlSm00THJ0ekhWajh4d2Y2SGJWREU1OXZKN3RRQTRIVDN4Q3hFSE1vSEhKZ1ZEbmZzTXVWaE5nbmE2OE40bkhRdA?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 5 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 10 Google News headlines"
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
@@ -229,5 +254,5 @@
   }
  },
  "asOf": "2026-12-15",
- "generatedAt": "2026-12-16T07:00:02.795108+00:00"
+ "generatedAt": "2026-12-17T06:00:03.317743+00:00"
 }
