@@ -128,8 +128,8 @@
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-12-15",
-   "news": "WR Immigration anunció las cuotas de permisos de trabajo para 2027, mientras que Fragomen comunicó cambios en los salarios mínimos aplicables a permisos de residencia. Clark Hill publicó sus actualizaciones de inmigración EMEA correspondientes a noviembre de 2026. IMI Daily señaló que la mudanza de estadounidenses a Europa alcanzó un récord en 2025, y htr.ch analiza las nuevas realidades laborales. En materia de asilo, SRF informó que el jefe de asilo apuesta por la disuasión y retornos rápidos, y NZZ describió posibles cambios en la política de asilo. Tages-Anzeiger y Nau reportaron la firma de un acuerdo de readmisión con Marruecos.",
+   "asOf": "2026-12-16",
+   "news": "Según WR Immigration, Suiza ha publicado los cupos de permisos de trabajo para 2027, información relevante para nacionales de terceros países que buscan empleo en el país. Por otra parte, Tages-Anzeiger reporta que el gobierno suizo firmó un acuerdo de readmisión con Marruecos, y Nau añade que un nuevo convenio busca agilizar las devoluciones hacia ese país. Estas medidas forman parte de la política migratoria actual y afectan a personas sin pasaporte de la UE que tramitan permisos o están en procedimientos de retorno.",
    "sources": [
     {
      "title": "Asylchef setzt auf Abschreckung und rasche Rückführungen",
@@ -144,12 +144,12 @@
     {
      "title": "Migration: Schweiz unterzeichnet Rückführungs­abkommen mit Marokko",
      "source": "Tages-Anzeiger",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWhfYmVGaGk3VGFlMlZZamQtOFFqZ0lyOExrNmk0RnMyLVp5aC10NzVIc09HMElZNGJQbkNNQ1d1eVF4SVR6Q19yOGk3N1JzWnZzQVBsUkFPc0RYU294U1JQekxRQnhoN1BqZUI5UkFoZFQwSk13Y2xTaHJib3RCU0JuSnlNUjdVMFpyZW1XRWZBZldUQUhZYm1pN0k1MEVI?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFZua3RETGZXSU8tRmFLbDR1SF9qbEl3NGkzQ1Nrd3ZBelN1MmFCMnFVTmMxNDB2elBDaFFrSVdiQlU0emtibGlGQlM3U2YtNzR1SUR6a3dZWlhZazJUbzJhakZqMjJZTXRtdUNrM2ctMm9YaWpvcE4yaWhWTzdLU3V0QkVkRE9HSUFqMWJXWlMxSGdMVVIwTEtOd2ZadTd0b2c?oc=5"
     },
     {
-     "title": "Die Schweiz will Syrer ausschaffen – doch ein Gericht pfeift den Bund zurück",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWwxVFRPNzJBWFNYZTRTV1ExY21haDJKUWdVbS03bjhsUE1MbmJQQ0dNa2VwcmtuZDZmb0Zxc0ZJaWdvZnVlUTVjSUdULVNrMk5DZ2Q5ajhBUjNuYzExOFZsZ0JwZXF1eFJwc25fWl83SzJyUUQ4MEFETW56YUpWeElKVjlrMXdBQzZYdDFsOWg2MERIQXhSNzNoeXBmdXctVk1hZjZnX0JkelpnUktRSndmZVY?oc=5"
+     "title": "Rund 30 Polizisten rücken zum Asylzentrum Glaubenberg aus – zwei Personen leicht verletzt",
+     "source": "20 Minuten",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEFwNXV2S0h5QVF6clZIZ3ZycXB6d2h6MUxJeG5fSGZMazdMTUNRd2xfNDhhVHFVZ0pNTTBhZEZEV0E5OUJtUFNOQTFHTDBvRzJRNklEQl9PZ0hrX0pjS0RfeVBKUlJpOEdqaVVzWVQ2M3Zmd0hQZzhjYnBWbXRZRXNYMlBLZllZV25hVnVxYlVwWWdpcFZYTDlZd2E5RmJHclRBYnRLQTJsYmNKeVNWMERBR3d2TUdEMlE?oc=5"
     },
     {
      "title": "BAZ Glaubenberg: Grosseinsatz der Polizei wegen Auseinandersetzung im Bundesasylzentrum",
@@ -162,19 +162,14 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BcEdrQlVQNm43cVNqQUtWNVh3Wlo1U1J4UU9xa01UVmxObkh1V3FwaVhhbHRiQUllbUVkUThYS3ozZWUyeDkxVFFHUmMzVFNaLWpmeHhCelJTdENVZVcyUFpsNUdweGYwc0QyTG9TeTB4WXFmamZpXzI4NU0?oc=5"
     },
     {
-     "title": "EMEA Immigration Updates: November 2026",
-     "source": "Clark Hill",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmFqWFkycXRva1JZbGpqV21ndUR6MWxMYnRQQUVpeVN3T1ZKSnJhbFNaaGVBaVlKZk5tN2RMdGY5S2d4bGk4MHBjcHlzZ2FEa0JfSTl0bHJ6cjNFV2xreFJZRUNiNmR4ZFc3X0h6OWVOTmhTa0RoMWxNVTk4eFJVRFZ0U3dyWVpwMmd2bHFpVVZsem5NeDBCTWNVT3Y5VDUycC04NHZGMTRKbTBuVHc?oc=5"
+     "title": "D1 Work Visa Portugal 2027: Job Offer Requirements, Simplified",
+     "source": "Portugalist",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xX0Itb1JldmRVRWxxbTU3MFgyV0tVUHVqMmV3S3hXdXpibWZ2aWRIampOcFRBLUcxUVlQQllBM2M0MHl6TU1obGtiUXU?oc=5"
     },
     {
-     "title": "Minimum Salary Changes Announced",
-     "source": "Fragomen",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5"
-    },
-    {
-     "title": "Americans Moving to Europe Hit a Record in 2025: Where They Went and Why",
-     "source": "IMI Daily",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1ZaTlV3V1JHRjN6NjBNUTFZdHhKV0ZqTGZ4RlRET3YtZGdUbTBaQ2tkOWNVOWJydTFLX1lhZi1qYU9fcEZSSFZFaE02V3Zlc2dfcWhJcVd5dVNVUERwVDN5Z0FESGhJM2w0d0k2U3dwNFFnRG14SGIzRFQ0NTJ1NEpGS0pWeDJW?oc=5"
+     "title": "Canada vs UK for Teachers: Salary, Visa & PR Compared",
+     "source": "Y-Axis Overseas Careers",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwbmZTOE1XQW92cFl1Nm9PWml0djU1TEdCdUdoOEF4S0pXcTVnaDZZNVc2dERGX25GWUdmaG9ySk5YMzVoUTE5T1B5QUN3aWVOT1NzaEVBUlRvMlhCaFViaVBKRl9vMGo0UTUyd0FpUnE?oc=5"
     },
     {
      "title": "Neues Abkommen soll Rückführungen nach Marokko erleichtern",
@@ -190,6 +185,11 @@
      "title": "Die vierte Rüge",
      "source": "Republik Magazin",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LTVBTUUVjeFE0XzRpbk12bXJ2TGdMU0d4MDlSdTloVUN0RHZYYVp4Z214UFNUSXp3MWp5WlRSSWxKM2c5c19kNUVLd29GMW8wdnpnNFVBRm91MGFCMW1CNWtkR3o4WUNEaWtBQ2t0TQ?oc=5"
+    },
+    {
+     "title": "Wechsel im Asylzentrum Kreuzlingen: ORS übernimmt von AOZ",
+     "source": "Thurgauer Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVB3QUgySVNLNlZ2Sk00UWJnNmtsdHYyc1ZHRVBTOWZObGVZV3NocWNGQzE5NzBxVjlLVVh1UExqaDdzQTh2c3FBblpjNm9VSG1keE5jRmhZNkwxbmhDa1BvcWk0UmxwdWtCWW1zU0FBUkVVWFFFQlBSQllRTEZLWDR5WG4zS2J2N0w2bk4tZ1NQX0xCSWZWQlVyUG1QWXc0aHg3cHk1LVRJbktzd2s4SDFKSkRubXZETXlrRkpzV19qRUtFSzVNUFg4OXNaNmFSTGdBb0N6YXh5QQ?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 12 Google News headlines"
@@ -254,5 +254,5 @@
   }
  },
  "asOf": "2026-12-15",
- "generatedAt": "2026-12-17T06:00:03.317743+00:00"
+ "generatedAt": "2026-12-17T07:00:02.743499+00:00"
 }
