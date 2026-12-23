@@ -206,7 +206,7 @@
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-22",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -215,19 +215,14 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjYWttcTl0ekdlbjJPd0VmSVBFTm0tdTRDZjZlOXpTaHBhelMwVkpONktkQWV1OWFVcW9ZX3NLTnpfUlV6cFhRUE1lODgxOXlTLTJEWmZn?oc=5"
     },
     {
-     "title": "Asylchef setzt auf Abschreckung und rasche Rückführungen",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWVIZ3JyNzhaZEhiLU4tOUxwRDJVWndabDQtN0RiMGhxc0Vqb296T1hJcHZUcXNZS3dmTDBwbGU4NzhrTHdMNVpPVGw0V0t4MGpzb05GWkZLZXdtZ0gwaEFnbFJfLUpWZ2tZZU5GLUNoZTQ2Q1dZZWFlc0RRNzBpQy1Ca1dPUUhVem1pUEoyb3k4ZXlZelg2MlJSb19PbWkta1M3V0Y3eWU5b05kdkE?oc=5"
-    },
-    {
      "title": "Migration: Schweiz unterzeichnet Rückführungs­abkommen mit Marokko",
      "source": "Tages-Anzeiger",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFZua3RETGZXSU8tRmFLbDR1SF9qbEl3NGkzQ1Nrd3ZBelN1MmFCMnFVTmMxNDB2elBDaFFrSVdiQlU0emtibGlGQlM3U2YtNzR1SUR6a3dZWlhZazJUbzJhakZqMjJZTXRtdUNrM2ctMm9YaWpvcE4yaWhWTzdLU3V0QkVkRE9HSUFqMWJXWlMxSGdMVVIwTEtOd2ZadTd0b2c?oc=5"
     },
     {
-     "title": "Neues Abkommen soll Rückführungen nach Marokko erleichtern",
-     "source": "Nau.ch",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0ZPZmozUXdsTWQ3MWZzLTNMaXZlOVhxT3BWTnhOYkRpYmtaQVNGRGhIMkhLYmMtWmtrNl9tS1k3ZFcyVGZHeU9oUlZZd1FENEhyZUhZSTN6TEcyZTNzSUxyYjJicXlfSlNpVjI2RVFmdHFmUkNiTWVqRW5KQzZPME1uM0tJdHRSZXZJRmNvMXBhdWJWcE5wSjlETGZLRHRMeHJEM1BwRU8?oc=5"
+     "title": "Schweizer Staatsbürgerschaft wegen Anschlagsplänen entzogen",
+     "source": "Watson",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbElacHlNSEhFTGtGWllheEhnTWdSUko5SnhPT2NnZVloUUtfdzdNSk1nVmdhaExLc2ZvS1VoZUFsSUdsVThpNHowei1hVHRFeHNoMUhtVF85dV9yN3QxT2pCQUxqMUplQWo0XzhiSG5fYnpJekh1NFBBQUo0b0hQd1BJX3ZKaXg2bUExWXl2d0EwN29LblNkZnA0TjVhX252LTJDWUZWZkxJYTYw?oc=5"
     },
     {
      "title": "Die vierte Rüge",
@@ -235,24 +230,39 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LTVBTUUVjeFE0XzRpbk12bXJ2TGdMU0d4MDlSdTloVUN0RHZYYVp4Z214UFNUSXp3MWp5WlRSSWxKM2c5c19kNUVLd29GMW8wdnpnNFVBRm91MGFCMW1CNWtkR3o4WUNEaWtBQ2t0TQ?oc=5"
     },
     {
+     "title": "HotellerieSuisse zieht positive Bilanz der Wintersession",
+     "source": "htr.ch",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlZjeDV2MkwxOFNiNVVUYnFURXI0RzFGaV95c2p0T093V1BmUFd3NE9pQ2ZEd0ZGc1hXYzFtc01pdnpWT0ZrVDJkVmtaQ2ZDOVVOZWFrZFJrNExqT2M3SnJNMF9mcFZrMVR2QjdnM3Zyc0JCczBSdzZIT0VhR1RFNXBhWlUyUVhsRV8zWWQ3aHdvWldvUjVUUVJ6Z1RDZFk?oc=5"
+    },
+    {
+     "title": "Stoppt die Ausschaffung von Dilan Pınar: Schutz und Aufenthaltsrecht statt Lebensgefahr!",
+     "source": "ACT by Campax",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnpXdkZvMDVBeVBYUmJ6d2pFNGhudWZjV2xtN3RhcjZoamhXRUwyY2J2UXk0aktFWHFaTk5TWkxQbDlvcW5ZN0hpNlBoZVpaWEl6VlhpVjBTc1p2MTFhanBUR1hONXQ3bTNmaUxyc3hnNEhXMzlSejJRLUFteXhFNjR4WHJQMG9XQXFfeHpvbTNwRWF3cnhEYTNCWVRhSE1Sb09VbVIydWRGcHhQajJuMGg4akhGTi1oYW9n?oc=5"
+    },
+    {
      "title": "Wechsel im Asylzentrum Kreuzlingen: ORS übernimmt von AOZ",
      "source": "Thurgauer Zeitung",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVB3QUgySVNLNlZ2Sk00UWJnNmtsdHYyc1ZHRVBTOWZObGVZV3NocWNGQzE5NzBxVjlLVVh1UExqaDdzQTh2c3FBblpjNm9VSG1keE5jRmhZNkwxbmhDa1BvcWk0UmxwdWtCWW1zU0FBUkVVWFFFQlBSQllRTEZLWDR5WG4zS2J2N0w2bk4tZ1NQX0xCSWZWQlVyUG1QWXc0aHg3cHk1LVRJbktzd2s4SDFKSkRubXZETXlrRkpzV19qRUtFSzVNUFg4OXNaNmFSTGdBb0N6YXh5QQ?oc=5"
     },
     {
-     "title": "Glaubenberg: Bundesrat erhöht Sicherheitsdispositiv nach Massenschlägerei",
-     "source": "Obwaldner Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGlFOHQ1THpnUzhhSlJvajBFTnRHR0ZmR2lKR3NYZnlzcUtSZ1hMcEEwa1V4enI0X3BSa3dBSmRvTXZTb2hlMHZtb2xSZ21iMFJmNmVIRVZrQm5oeXVORFZBaVVsQXplQ3AteGdZMmtsX3Jlb3M1WE9ERGdZelBOUjM4dHJranhuZWRiWjh5bXk3d0wxT1BJYWpySG9pTmwtM1RZalFMLWlKUnNRZmUyRHdYQWctb1hic3pucDhvRXk2Tks2aDlNVVFlTEFQODNMZHhscQ?oc=5"
+     "title": "Iranerin in Küssnacht: «Manchmal denke ich, niemand hört uns»",
+     "source": "www.bote.ch",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb1RrS25zOEd0WmM5MU9HOWxEUEd5N1hxT2lfYmEzWWtUMFQtV1RxaHFpNFczLTlOSFZCYUo2X2hXeUVrWE95aXJqOUxnTUxaQVBFWDYxQ2xiWXBFV19Jd1d5OGhJR2FSTFAwNDY0UUx1ODRNMHJlOWl3VEZ3LW5pX3dlY2RyMjNlNTdDWmdHZG1zSHI1WTU2MWtrNm9rUXdUN3d0V1AzU05tZUJvOXdF?oc=5"
     },
     {
-     "title": "«Herr Egger, es wird gehandelt»: Was Bundesrat Jans zum Asylstreit in Altstätten sagt",
-     "source": "Appenzeller Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX3V2N2FkbXZCaUtrZ1V1dHN6WFFxZ3ZmTGJxRGw0RnY0U2NnVk45aDBBOWdpTXZpRnpWWEdjZVkwZURNeHpLZ0dudmdpQkZ3bThKdURkR1FNb0c3V2o4VjJOZUZET1NPZGV5M2tSZElLcjhrVDcxVzdEelZIMm1lYzdwVWh6RFNmM3VZMDRSZExJU1FBU09FR3hvYzd0dnAxYXJacVhKbkN0YkhBeThicWxBV3Nqb2VCWThYQ2d2R1JraDB4STk0Q0NOcmt6aW1ROGpyRkhydm1neUQtR2RSdjRR?oc=5"
+     "title": "Arrêtons l'expulsion de Dilan Pınar / Dilan Pınar: Schutz statt Haft!",
+     "source": "ACT by Campax",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGhGMDBvbEtGbl9PYjFzSklnbUg4YTJQVU1xcTFaT2xKTHlQa3hYVENPTElRakNJbkgxdmJrLXM4ejV6QUxZTXJadjF4cFk3dmt5aWtEREhFOVNYdVJOMXd0MUlCd3VRS0RDMlRvN2Rsa1k1QTZGMGc2RG04RjlhUWxlX1N3bUIxU3JDeWwySnpWMkkzZGlxNXJIQjRtSlJ2ZmdHMW1yd2YxZnVESnpGX2FwSm9RVHhCUVlqM1VrOU8?oc=5"
+    },
+    {
+     "title": "Nach Massenschlägerei: Auf dem Glaubenberg wird das Sicherheitsdispositiv erhöht",
+     "source": "www.bote.ch",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmtkS1RCcWJOTXZTdWsxLUNFVi01aXBySjJBbDVCQzdsNWJaRmRqcjBFWGplUDlyN1pJU1I1RlJqdGU3NWd2ZS1rb1A3WE95TDlBV0ZfaThBSTZoQkN4UkhhNHlOam50Z1BtVlZGM01XdFNGRlZId1ZiVGJ6NG9mbzdRbEdnQjFYeVpjcjlWejRjSFA5R2swbDJZRGJ0cHk5cVJEQjBNcFAwMTNHdHNJOTJyQXppQlhsZ1dLcHV1SURDVGxTQ1lWV01B?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 8 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3-ultra-550b-a55b + 10 Google News headlines"
   }
  },
  "asOf": "2026-12-17",
- "generatedAt": "2026-12-18T07:00:02.464537+00:00"
+ "generatedAt": "2026-12-23T07:00:02.290508+00:00"
 }
