@@ -2,8 +2,8 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-30",
-   "news": "Varios medios suizos han informado sobre el debate en torno a los tratados con la Unión Europea. SWI swissinfo.ch publicó un análisis sobre el extenso debate suizo y la votación próxima, mientras que SRF explicó por qué la discusión sobre los acuerdos bilaterales ya se calienta. Tages-Anzeiger reportó que secciones de la FDP de Suiza occidental critican a la directiva del partido por la disputa sobre Bilaterale III, y 20 Minutos cubrió declaraciones de políticos sobre los tratados con la UE. TVO también incluyó Bilaterale III en su resumen anual. Estos temas afectan a las personas con pasaporte de la UE en relación con la libre circulación de personas y la inmigración de ciudadanos de la Unión Europea en Suiza.",
+   "asOf": "2026-12-31",
+   "news": "Varios medios suizos han informado sobre el debate en torno a los tratados entre la UE y Suiza. SWI swissinfo.ch publicó un análisis sobre el extenso debate suizo respecto a la UE y la votación que se avecina. SRF señaló que la discusión sobre los acuerdos bilaterales ya se calienta. Tages-Anzeiger informó sobre tensiones dentro del FDP de Suiza occidental vinculadas a Bilaterale III y su dirección partidaria. 20 Minutos recogió declaraciones del presidente del GLP, Grossen, sobre los tratados con la UE. TVO incluyó Bilaterale III entre los temas de su programa anual. Estos informes son relevantes para personas con pasaporte de la UE por su conexión con la libre circulación de personas y la inmigración de ciudadanos de la UE.",
    "sources": [
     {
      "title": "What Switzerland’s marathon EU debate tells us about the vote ahead",
@@ -41,11 +41,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzBnNkgxekp4c3RRa3V4azVxbW55YXNVUEJTb1p5YVBmMWZKdjAxRUlBYktRUmFnWFRNTUxWUXVaVkJDV2xRRUlwdkREN3YzX19qQ2V0dE9paUxhX216TV91T19qeEt5dWFpY2NQSVVUXzlZVnNBY2lVSEVFZnAxY1lnTTg5SWxLb0lab2RJbnJiU24tN1RRdjBQOUg3bjM3QkxoSTZsTQ?oc=5"
     },
     {
-     "title": "«Man will Sie knebeln»: Alice Weidel warnt die Schweiz vor den EU-Verträgen",
-     "source": "20 Minuten",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1JaMzNsTkZ0c3A2dVJFb1V2aDg4UXRSY1VtVkswa2R2YV91UTd2MVQ2cUlveGx4VlZhUEVMWnlMNVo3amRTZW5KdFVKX01YUnRWNUFWcW1lc1BjeDhfOGFtM3d4dW1rRzdka3A1bGRJcmRGTnZERFctbmUxSFNSZmRNMHhIaEo4QXllaUpvcVUxNVJWYlhKWU9KelpsalhNNHc?oc=5"
-    },
-    {
      "title": "Switzerland - Alpine, Multicultural, Neutrality",
      "source": "Britannica",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XMDNUVXBUUlh4VzNscUhxVF9QNHpYbUY0MlpPQ25xM3p4eTlqaG5OWGtXTU9VV2xxaTIyWmJHVTFVNWZYS0o2aDk0cm8tcnZwNHBEdXgtSlQ0RFN3REVjSTNlTjRZVHpxQ1c2SldmTHEwUQ?oc=5"
@@ -56,22 +51,27 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjVHJyV2N2OVJhV09zaW5lbGt4ZXRGaWdRMzhoYjBFdXltN2hhVW1oUzJqeUdQY0oyQWFXNnNaRWpUQXVzbTZLREJWNUZlTUs0WnkxSVlCZXhwamd4UzJOclg3Vks?oc=5"
     },
     {
+     "title": "Schengen Agreement | Facts, History, & Schengen Area",
+     "source": "Britannica",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tUGtCenpOdzVrODR1NlZrVjdOaWlOQVBZZll6V3M4MTloVU8wNTd4ZENlUWZTTmNHZFBUOVhXVHQ3VnFldlk0Z2dsZFQ1eWxOZzZ2MVY2R2Q4b09rT0xsUQ?oc=5"
+    },
+    {
      "title": "Jahres-SonnTalk: Bilaterale III, Historischer Hitzesommer 2026 und Bundesratswahlen",
      "source": "TVO",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51QkJGeHF0cXV5UGxJZ2JyeTJsb2FlTzFBdklBT3ZMSU5vVWs0U3liWlp0NTF2ZE5FMXFEVW9rMElxNnVMcUd1dzhMYTJfWXJXX1lGMnBDNGRpYmpocEpBY3o3bFdpMzBza3Bn?oc=5"
     },
     {
-     "title": "Switzerland - Neutrality, Alps, Banking",
-     "source": "Britannica",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vYnRBeGNZSGFMaExyaEdyNlkzSmR5ak5JeEhXMkd2RzEwSjdiY3BvZWdMNVZCNDNTeFdDbV9vV0JTTWRtdndZRk45ZllscVhOaDN3LWp2eUtLck00SlcyeVpna2h6eEEzS0MzUzhVVmw?oc=5"
+     "title": "Switzerland confident that $100 bn investment under EFTA pact will come ahead of 15-year timeline: Goyal",
+     "source": "ET Manufacturing",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNV9iN29nOXZDOHN1U3l3UWhuemdKcXE1T0dJUHptRldjeUNuN3lrWFBLeE5EcV9zYUYzU3VNN3NfcGN0Y3JfLTNxWEFFU0duc2EtbV8wLWx6MUs2T2ZESDlzcHBFTFJ1NTE5M2llem1EY1lwVGpTdFdnZFNTLS15X1hwOVp2RE9SQXd4eGpkb2NpRnJvcURtTjNBeTY3OWdETWs2cFlaS0VBRGREVWUzd2x2Mi1OYnhPanBMSDgzeU5yaVZ5WllKSlR5Y1pGdkhHQWhMMVNoSTZMVEQtXzZoWFZRRHNEV1lNb1IzVTZXQVQ1NkdBM0JyV2U4N1BvR1ppMDdiSDRKalHSAY4CQVVfeXFMUE1uTjZTVmpya3lqOTVTRm5Ua0dkWGhtWV9EUEE1UVhiZHZ0V1puYW1Kb1lDOWtHTXlaSDVtS2JuWTVwS3VRbnNhM2p5MW1jMjU2VTlMVFRtdGI3cUJzMS1ZSU9md2NPRE53TndUWGFBV2JWaF9kZDZVZnhxYWhycXVzNG5RMmp4WmpaVTZhYk9KdnMtaDVRRmdweGU2VUsyQXFxdFk3VXp6Q3dMNkxFeWdTU1Vrb3pCSzU1MWFUUVI0ZDNLclJaV0hCVG5QbVBJYXdoMG1nN3dRZ1ZpQ0NEdThmU241VkJQWXQ1RlVGcmpRRnp2SzdZUlpNRmswRy1UdFB6WXdnTDFPeWlZSm9n?oc=5"
     }
    ],
    "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 12 Google News headlines"
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
-   "asOf": "2026-12-30",
-   "news": "Global South Opportunities informó el 31 de diciembre de 2026 que las aplicaciones están abiertas para la 65.ª edición del Programa de Estudios de Graduados de las Naciones Unidas en Ginebra, Suiza, y que la participación es gratuita. El mismo medio publicó el 27 de diciembre de 2026 que el Programa de Estudios de Graduados de la ONU en Ginebra 2027 ofrece un seminario de verano gratuito de dos semanas en Suiza. TheRadar informó el 30 de diciembre de 2026 sobre un viaje pagado a Suiza para estudiantes de maestría y doctorado. Global South Opportunities también publicó el 30 de diciembre de 2026 sobre la Beca de Investigación de Verano de ETH Zurich 2027 en Suiza, con un estipendio de 4.000 francos suizos. Estas oportunidades aplican a estudiantes interesados en estudiar en Suiza.",
+   "asOf": "2026-12-31",
+   "news": "Global South Opportunities informó sobre la beca de investigación de verano de ETH Zurich 2027 en Suiza, con un estipendio de 4.000 francos suizos. El mismo medio publicó que el Programa de Estudios de Posgrado de la ONU en Ginebra ofrece un seminario de verano gratuito de dos semanas en Suiza.",
    "sources": [
     {
      "title": "Denmark Ranks No. 1 in Globevisa’s Updated 2027 Passport Ranking",
@@ -89,11 +89,6 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5"
     },
     {
-     "title": "Year-in-Review: Switzerland Tops as Report Shows 5 Most Immigrant-Friendly Countries in 2026",
-     "source": "Legit.ng",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGo0Y1VwLTZxRTk2WDN3Qm56RllpUEkyemZOU2c0dzd3aE5vVEZicGdnTFd5UE1heUtGTHg2bDl5N2NOVlZWLWRVRVdiQlZtMlNiaEx2WTZTVlJ6N1dXY20xRkdQMGc0NlkxYVlpOEhCNE1XRlAxSlhVYUR5RGsyNjk0OUNibkZ5S0xFZURncjROYU5KN1d0aHVzOGcyN3ptYWJvemhOVmpmM3dUWWFuVE9xMA?oc=5"
-    },
-    {
      "title": "Top 20 Golden Visa Countries 2027 : Best & Most Popular",
      "source": "Get Golden Visa",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNXZQMFBwcWxPSnlPb3luSkJGZVY4NFpqeHRjUGtQYkZidFVYcUFBdzcwRXA1dU53bGFOc0VOOWpHMmR6OGhxblNJZEtON2VoVHFsVlNSci1ONEk?oc=5"
@@ -109,14 +104,9 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHBZM3JwalRTRF93ZHJKb3QwNmtpejZQRnNoOVE5ZEJQT0dKRDQ2Q1A3Q2RJVHBXV3pCS3cyRzg1dHNwbl9KUm9GOVlfLV9Oc2oxOVJ2dFN1UUZQMUFzeVVIX2FRcnhCVkFsc19GWFF6cjhLNWV1c0w3cW1GS3dYQWprSGwwMTQ2MHFza3M2TTlwV3BfNnk5WjNRUVU3Zw?oc=5"
     },
     {
-     "title": "Studiengebühren in Österreich 2026",
-     "source": "Studium.at",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWmNhSnFrMHNJZjdJUWpsYjVYektLLTRKWnNmUGFlb0FWZ1RUZ3dZTDdnVTlCVHJLSG5GWXVSRDFuV2l3Q04zcGxSWkxlOVJtelcwdDR2NjA5YTFkdTlMRWF4R2twYjZTN0E?oc=5"
-    },
-    {
-     "title": "United Nations Graduate Study Programme 2027 in Geneva, Switzerland: Applications Open for the 65th Edition, Participation is Free",
-     "source": "Global South Opportunities",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxMnJXTmZhRHVxTjc3aXhMd2R5aFBKRjRWY1dhbjkwaUtvS3RtSUZDM1pwazRaOUU2T0VGNmxhZXJCV1pvYlM2S1hDeGdDNWN2RW5ZYThOXzJUQ2hlM3Z2Z2JrVDRzakhxR2xXYTJvR3Fkdw?oc=5"
+     "title": "Kazakhstan ranks 69th in global passport index, leads Central Asia",
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43TFdEcTNqc2czWldqR3NCUFU4TnJJb0d5OFpsc2VFajl5Q3BIUmpmTjNRczlCazVjWmJtMzRrUmZkZ0tVZWpOdi1ZSElINkhGeHAtWnJuWTJWMUhjU1REOU51cmtHcENsR2JEYTZRYVhVbEE?oc=5"
     },
     {
      "title": "Tycoon Kabuga, accused genocide funder, moved $5.5m from UBS",
@@ -124,23 +114,23 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdENsY3NYU1JObVA0cmRVMS1MLWU4bzM4TXdjSzZBblZVTVJnYU0tSEpCNkVhdEJoZk5sNzJrZk44QnJnZkxEVFVTVFZNMGxWZV9kZ2JrMTRvaHJ6QklVU3RPSzhIT2JpRTBPNGozMmg1Z095SkMtektvWFhvR3dFRV83bHdnMUNLRm9HUGkxNlNiRmdtdXAzSkZkMWNYSkZJczQ3bEtiTzliRThjc005OS1ZMF9jS3Q3ZS1KZGJJOWlJQk9DYlFSMC1KSG9MbjU5RzNn?oc=5"
     },
     {
-     "title": "Paid Switzerland trip for master's and PhD students",
-     "source": "TheRadar",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDRfbFJUbEN0RWh3LWZ5eGE4bUZUajgwUldEM292NUZPSjhiSnYwQ05BOE01NEttY2E4S0tIWks3b3l1MG54TUt4Z21oVWhGdEs2MmlrRWl3RWxnU1Noc3A2SjJmWTd1MDJKbFlwVnozNjlROGN4VjRUMDdCVnI0VDhaR0NncDYtX1NzZFE4eGtVZGlUS2RhdkdjTk1meUR5RGhYR0tiWXp1bkVQWkJRUWc1ZllqR2c3?oc=5"
+     "title": "Studiengebühren in Österreich 2026",
+     "source": "Studium.at",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWmNhSnFrMHNJZjdJUWpsYjVYektLLTRKWnNmUGFlb0FWZ1RUZ3dZTDdnVTlCVHJLSG5GWXVSRDFuV2l3Q04zcGxSWkxlOVJtelcwdDR2NjA5YTFkdTlMRWF4R2twYjZTN0E?oc=5"
+    },
+    {
+     "title": "SZABIST Larkana students present 30 projects at Tech Traversal 2.0 expo",
+     "source": "UrduPoint",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTRYSWJHdEZsbk5aMExfc2JhRVBOYmc4Qnd5NHUwLUQ4ejUtVU1oU0x3YlpSZ2hWTzdmOEZNRHQteDVxYWc2SFl0WkpPall2VVQyRy1OM2RTWFFoei13eDVpem5VWGhHMmZoRk5zd2VVc1VmTFo4RmdpMkJMU1QtSExvZnRtSDhndjJtdWFqMm1BTjViazlUTnowTVpfdw?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 11 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 10 Google News headlines"
   },
   "noeu": {
    "label": "No tengo pasaporte de la UE",
-   "asOf": "2026-12-30",
-   "news": "Varios medios informaron que Suiza mantiene 8.500 cupos de permisos de trabajo para profesionales extranjeros en 2027, según Yen News, Legit.ng, stupidDOPE, 3News y Tuko News. stupidDOPE también detalló cifras para nacionales de terceros países, el Reino Unido y proveedores de servicios de la UE, mientras que Yen News anunció un permiso de trabajo de un año para una categoría de extranjeros.",
+   "asOf": "2026-12-31",
+   "news": "Varios medios informaron que Suiza mantiene 8.500 cupos de permisos de trabajo para profesionales extranjeros en 2027, según Yen News, 3News y Tuko News. stupidDOPE publicó detalles sobre los cupos para ciudadanos de terceros países, el Reino Unido y proveedores de servicios de la UE, mientras que Yen News anunció un permiso de trabajo de un año para una categoría de extranjeros. Estas noticias aplican a personas sin pasaporte de la UE.",
    "sources": [
-    {
-     "title": "Asyl in der Schweiz: Iranischer Professor wartet seit fast vier Jahren auf Entscheid",
-     "source": "Aargauer Zeitung",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTRJdVpkZ0hneW9tQ0QtNTh4a0RVOXhRQ29ESWRGcXlmMjRKV0k3Y2E2QVBXc1ktTmFFXzVxWUpLTnRfOXd2MGpCVlNPY1JlY0w3czcwNldYcVVPcXBybk5fem50VkdtX3VxTmd5SDhTMkttc2FiZjNyQTVkdXRxYk5Zb0JoTVBwN2QwR0dKbWJBeDltN3hqc3l5ZExNbE5WcVlWcDdfd3RiajhDQ1V2bUJNeXdKSVI2RHBHUQ?oc=5"
-    },
     {
      "title": "Minimum Salary Changes Announced",
      "source": "Fragomen",
@@ -150,11 +140,6 @@
      "title": "Switzerland Retains 8,500 Work Permit Quota for Foreign Professionals in 2027",
      "source": "Yen News",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZXkyV3JYRTdyNHY4aUowU05zdmJHaFEyRzRCbWNQSmN3NlZDNVVRVnJYTEFsMzVyNWVoa0JDQldIQWhrS0tUY2FWUjgyaXBqcWg3Vm5jcEtZQW5oeUV3eUJZZm5rTHZEQkttTVZyQlBUcUVSRFlpTTZKZFBKUXFhLWtKQWM1aDNuU3daV0t4dEx6RXlYVXM3SEEzcjNhVno2NkRvVA?oc=5"
-    },
-    {
-     "title": "Switzerland Opens 8,500 Work Permit Slots for Foreigners in 2027, Shares Categories",
-     "source": "Legit.ng",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGN6bVg1QUFTZmlnM2tQMGYyZjI3dWMtMnYzdFVwaXRzUGFhdlhqblY0NkFwa1g2ekRSTlhhRXJJdWQ0aGMxaWd6TTNzeGVkeHRCbHJBNV85elE1MVRSLUtCRzhucDZ2NDQwSmU1ckZsTkFhTzBIeldtXzBFd2ptYTU5NW5keVNmS2drV0VyYWh4RTZfdF9XOTV0X1VhaWFtcDBqUkN5UjN6TTQ?oc=5"
     },
     {
      "title": "Switzerland Work Permit Quotas 2027: Third-Country, UK and EU Service Provider Numbers",
@@ -167,24 +152,34 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT3hIdkFBcTFrcVc0LWxHWGVrQ0k4Wi1Jcm5XUS1lbGdrT1dMZk04d0tjcGxvYjZodHYxWl9QTS1rZ3BsVkJZRTRkT040M3E5dHFFQjZzVWVKSlh4U0cxYWxjRWc0anVid3p0V2d0UzZ0STBPZDFoZzBad1RFaXN6UHF3?oc=5"
     },
     {
+     "title": "Switzerland Opens 8,500 Work Permit Slots for Foreigners in 2027, Shares Categories",
+     "source": "Legit.ng",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGN6bVg1QUFTZmlnM2tQMGYyZjI3dWMtMnYzdFVwaXRzUGFhdlhqblY0NkFwa1g2ekRSTlhhRXJJdWQ0aGMxaWd6TTNzeGVkeHRCbHJBNV85elE1MVRSLUtCRzhucDZ2NDQwSmU1ckZsTkFhTzBIeldtXzBFd2ptYTU5NW5keVNmS2drV0VyYWh4RTZfdF9XOTV0X1VhaWFtcDBqUkN5UjN6TTQ?oc=5"
+    },
+    {
      "title": "Switzerland Opens 1-Year Work Permit For 1 Category Of Foreigners",
      "source": "Yen News",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXRkUWZ2LUNyQS1DN01VS1AxX1BNNVUydEozSjBGM2hELUxBSG9MNkpwU3RuV2dVQmo4MHNRSG9tQWNnUFlnNTNvaEgzdzBORmdyWlRCVEI3RGZOdDE2UmlHUC1NWjk0TkpxcUxINkF2d290VVoyYks4Z3ZKQjczYnFDbGZ1azg3cG05blBmSDJJVjFhTHI5bGRrNnRqT0k?oc=5"
     },
     {
-     "title": "Ghana left off US list of 79 countries for 64,716 extra seasonal work visas",
-     "source": "3News",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51aUpyQ0RUQV8wRmxIVldwb3RtcUFjNGRaTzgyRGJ1bFNSenltX1ZjdEpLMlVYcVdrUnEtV1FVa2Zub1lMSWVZTGRRNnRrWjl1bFZuMzNXNkNnU1pYOVJCTS0xMnRMdzNZWjFnRlRtVzAyTVk?oc=5"
+     "title": "Italy Job Outlook: Skill Shortages, Salaries & Job Trends for Indian Professionals",
+     "source": "Y-Axis Overseas Careers",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nRUJDOFQ5dmsyVEU0OWdvY3E5R3E3QkpvUlBlM1JzaE8tVkpWUk9zRzhVT0o2TmlGbkhpbm9iTFNBblpEdDhXZzQ2RjhpbHl5ZEZr?oc=5"
     },
     {
-     "title": "Hungary Introduces New Restrictions on Foreign Workers, Caps 2027 Permits at 10,000",
+     "title": "Estonia Exempts 3 Categories of Foreigners From Its Temporary Residence Permit Quota",
      "source": "Yen News",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTU1WOWhuQ0RUT0pCS2laTVlHSFkzY3ZHV1lQVmZJVElkaDc4NzF3MWYtcnE0WG43WmduaGtSQW14bTJBMWtaYnc5dzZZMzRHYlNDX3ViWjItR1J3czhiVl9zcjdzTXlMZXBnTlAxZ3B4Mi16dzhTdWxWU29PVElHcjNCc2UwOVVNVU5rSTRpdll5NWZqVDNYQ1M5VDk5dC13LWFXWGs3bw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSV9YUFpVdUsyMjd6dmQ2dTZFMml5Znd0dEJhbmF5eDFpVGlleS0wUEVBdEN4UVVfSzhaRlJGdXVYNFp3Q0JRaTRhbVNRUTczUjFjaDJVQnlMVUJiZldWenpGeGFxWWIwNnhnV0dzTUQ4VTljVTBLUUVGUDFJdkhlRm5lMmIxbXlEVTRoaURzQ29ZTVMwb3Bja3k0LS12RktrUk4wSmhB?oc=5"
     },
     {
      "title": "Estonia Work Permit Changes 2027: Shortage Sectors, Quota and Salary Test",
      "source": "stupidDOPE",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZU5pZGk1Ujk5TnZDYjk2X2h2Z2d0NFZ4d3oyR2FLczlYOVhSck5uVXFSY2lzWWZtUzlhMGdnbE5oR0tTU3d1Rk9WSHU5aExuY1BzQVVkOUI1eVk2OFpBRTBKbzhFeVFhMGtkZlBwM1NyZ2N6Z2RUWlVFZG1nQkNSY19ydkxnU21mSVpOYi1Ub0JQcFlYdkQ3bWNnT1BBdnRnRWxmdGxlcGVxVG1xX1lDQmJ1RjBDdw?oc=5"
+    },
+    {
+     "title": "Hungary Introduces New Restrictions on Foreign Workers, Caps 2027 Permits at 10,000",
+     "source": "Yen News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTU1WOWhuQ0RUT0pCS2laTVlHSFkzY3ZHV1lQVmZJVElkaDc4NzF3MWYtcnE0WG43WmduaGtSQW14bTJBMWtaYnc5dzZZMzRHYlNDX3ViWjItR1J3czhiVl9zcjdzTXlMZXBnTlAxZ3B4Mi16dzhTdWxWU29PVElHcjNCc2UwOVVNVU5rSTRpdll5NWZqVDNYQ1M5VDk5dC13LWFXWGs3bw?oc=5"
     },
     {
      "title": "France Residence Permit 2027: A2 and B1 French Levels, the Civic Exam and Accepted Tests",
@@ -201,7 +196,7 @@
   },
   "married": {
    "label": "Estoy casado/a con un/a suizo/a y vivimos fuera de Suiza",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "news": "No hay novedades relevantes para este caso en los últimos días.",
    "sources": [
     {
@@ -228,6 +223,6 @@
    "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 4 Google News headlines"
   }
  },
- "asOf": "2026-12-30",
- "generatedAt": "2026-12-31T07:00:02.481610+00:00"
+ "asOf": "2026-12-31",
+ "generatedAt": "2027-01-01T06:00:01.942905+00:00"
 }
