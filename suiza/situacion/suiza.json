@@ -2,23 +2,28 @@
  "cases": {
   "eu": {
    "label": "Tengo un pasaporte de la UE",
-   "asOf": "2026-12-31",
-   "news": "Varios medios suizos han informado sobre el debate en torno a los tratados entre la UE y Suiza. SWI swissinfo.ch publicó un análisis sobre el extenso debate suizo respecto a la UE y la votación que se avecina. SRF señaló que la discusión sobre los acuerdos bilaterales ya se calienta. Tages-Anzeiger informó sobre tensiones dentro del FDP de Suiza occidental vinculadas a Bilaterale III y su dirección partidaria. 20 Minutos recogió declaraciones del presidente del GLP, Grossen, sobre los tratados con la UE. TVO incluyó Bilaterale III entre los temas de su programa anual. Estos informes son relevantes para personas con pasaporte de la UE por su conexión con la libre circulación de personas y la inmigración de ciudadanos de la UE.",
+   "asOf": "2027-01-01",
+   "news": "Varios medios suizos informan sobre los nuevos tratados con la Unión Europea conocidos como Bilaterales III. La Asociación Suiza en Europa publicó un resumen el 30 de diciembre de 2026, mientras que SWI swissinfo.ch analizó el debate parlamentario previo a la votación el 23 de diciembre de 2026. El 20 Minutos abordó el impacto salarial el 1 de enero de 2027 y las consecuencias de un rechazo el 2 de enero de 2027. Tages-Anzeiger reportó tensiones dentro del FDP de Suiza occidental el 27 de diciembre de 2026, y 20 Minutos trató el doble mayoría el 26 de diciembre de 2026. TVO incluyó el tema en su repaso anual el 27 de diciembre de 2026, y Plattform J lo mencionó en su balance político de 2026 el 31 de diciembre de 2026. La información es relevante para personas con pasaporte de la UE en el contexto de la libre circulación de personas.",
    "sources": [
+    {
+     "title": "Die Bilateralen III in Kürze",
+     "source": "Vereinigung die Schweiz in Europa",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MNlpvdEwyYTFiR0Zxb29DZVdPTWctR1EwQ1ZlZG1qb1c3a1dEUmdMdFV0dlBKbDZYeDladTRnVmZZd1VHN00xUUdfSXVrRlI4QTVsUGZSX2VvSXVmUFZHRm8tTQ?oc=5"
+    },
     {
      "title": "What Switzerland’s marathon EU debate tells us about the vote ahead",
      "source": "SWI swissinfo.ch",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDdtQ1lwY1NKbkZyUDhISWhjZmJnNFhYYzFURFRmMDIyVlVBZTM4SlpjR3dzS2RUdkVIWE05ajJKNHdFRnFPNURIQnc4aFJpTlR0WTYtWXdYT1B3MGkybDVhZ2FfTlFyM2o4REYwN2d1S29yeTdNY1pxMXZERTJ3a0lhempDVExpLVVCQTlvQ3hrcklLQWN5MWVHS0EtY3RfSXdMNWRvc0kyS0NEUFZnOFRRbFRwVTQtdmtB?oc=5"
     },
     {
-     "title": "Warum die Debatte über die EU-Verträge jetzt schon heiss läuft",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUdmVEpUZkJJeFZERkJTVDllR2hzUkJ5QVlzeFFHQTNDR1dObF8yMmxBUWlMcXNXRkVrdFFEZFIzVnhiemxjbC1jUGFOdjFZbE4xYkFNWGZPT01MeU5jWUt6SlFTXzJ1NjBzQTJiYWlxd1ZNcFBoUmRpdmRubFhJdzBILVkyUGROMHdIRXRLWmpKMmdUcnpkdXl0S1pmZ3hDcTdUbVZUVkNxY3ROV0JLWnRKaWFUMUFfNGhPMVBFTWVoZw?oc=5"
+     "title": "Ignazio Cassis And Ticino: Much Commitment, Little Thanks",
+     "source": "MenaFN",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkh6Z3AwNWlPcDIzbW1SeDdkdm9kS2tZTXpjMFZwQXFoWTI1WlE2aXdCZkFiTDl1Z3VnVnVpaVpQMDBBZC1uNHFVN0hQX0FSWk1hTVZMeUY1MzBCSmU1OWpGVmZiUGxzbXNJdXBKV2FaN3gwQjRTaU43YzdKR2h2VXdTM0lRdlJwcW1nNVpB?oc=5"
     },
     {
-     "title": "Bundesrat Cassis spricht über die EU, Nordkorea und das Fehlen eines Regierungschefs in der Schweiz",
-     "source": "NZZ",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTWpENWV4eVRpZFNpNzBEZU9rX1ZIT3lWZUpyZ3JyT0FDdmI1VDVGTERYeTZLTDZ4dEVNdkpLanFodUdJeHI3RUN6Z25TWlo5dHFEZnJhVW5pam1lVW5xQWwxV3F4c1dPRi0wYWNZMmVhZjdnQUpMeERRcGRKenpNYXNPdFp3TEF4akNEWjNIODlaVnM1T0tHdUpaeGtfQm8wMEI0eGcycnBJb2NKMXQtR2FGOHNIcjRGNWxVMFpqcmNEMlpfMldvdzNabjBjTEwtM25DLUU2ZWdjd1FUdERXZVFVQVBpakJBamw1cEdEVQ?oc=5"
+     "title": "Bilaterale III: Verdienst du mit den neuen EU-Verträgen mehr oder weniger Lohn?",
+     "source": "20 Minuten",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmFJb19sVmh6SUVYMTIwdnRrWXBMQk1PU2VqODV2NnJFQnZ5MFJGM1Bpdlh3WkRHcTJ0U1ducFJSNFVuRlJJVHV0Ujh0SkV6MkhWWENjOHN3TWd1d0NBdDlBMkhzcUVBV282OFNCV1pDREhQeGpNMndGelRpTWN1WHA5aVliVEFXMmdYZm1ZNzAwX29yazU5ZjV5QzM3cUExdVV0MlE1OS1MZ3lHRmc2WTZvMkNQZ055bUUyUlRMOXc?oc=5"
     },
     {
      "title": "Streit um Bilaterale III: Westschweizer FDP-Sektionen greifen Parteispitze an",
@@ -26,19 +31,14 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZm9PclprNWlvOWlZeGtQOEpOQlpFWEU3SnRWa2RhQ0FTQ2daSjhsdFoyanZBX1c3aV9ab0pSQUFOVTkwRUNjZlQ1R3NsRDl4ZWRvc2FYbHVMT2l2YlN3UndPNG1NUWFfWXdBWXNHcmVRMmJ4a0M5dHppREt3RUFhR1dkRmtVSGMtXzhndzFkdVA2Wm5iSDk5TXY2TTFjdw?oc=5"
     },
     {
-     "title": "«Ich gebe Deutschland auch keine Tipps»: GLP-Chef Grossen kontert AfD-Chefin Weidel bei EU-Verträgen",
+     "title": "EU-Verträge: Wer profitiert von wem – und was ein Nein bedeutet",
      "source": "20 Minuten",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczJjNzduaTBiSVY2YWZOUE1QUFZwVXlOcUVhT2NHUno5bzczQzBybDVuZ2pBOWJrVzBVRFNydVFSYjloUV9ta0FHakItdVlMSzFSbzJueVZtWTNsTmFnMGxyUzUxeG0tZ0cxM0t2dUJJSlZDeTY4ZTNxTXpXMDYzUDFueEpOY0VQY3VlM1RZVllmcmt4MHB6RTN5bVVfOER6eXdvQ1B3?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbU1VSndwV0JDQUhNR0dYS2xST1FyajFYbXNKb21OS1lGdzlSWTFJRG9SUy1nYmQ5SXFfQkVHbWNoUi1IQVgxVElITHVzU2twLVY5dDFfX1NVYzk0OTZKNDZqN0hSQjZDQjNaa2RZNzNYS1pqVndWWGVGajdOR0dSckstd3IxYjJxQUFUQ0xySlhxV0VjMDdFOC1CbEtFYVdrak9FbXJYQlVrSnZhY19Sc2VBUnpNLUVfbUR4MTFxaw?oc=5"
     },
     {
-     "title": "Switzerland’s polarised path to the 2027 elections",
-     "source": "SWI swissinfo.ch",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGpKQTJacDNtVy1URGdRZ1dsNDJNTEpUd0JlTHZmRGlRSUUxTURyaUhhUGdjaGh2Z2gyb2Rqc3NmU3BnNXktR0dJaHBKOFE5aTN5Ukx5a3lYSzB1N2V1WEV6czZRY1RRWlg4VG9peGkwdGtLNzlXVGNmQmkyVjZWWU1EcklSRm5ZZTNvb3pFcm1yQkpnQ1dpd19ScURNZlFtaDhiSQ?oc=5"
-    },
-    {
-     "title": "Wahlen, Europa und AHV: Die grossen Polit-Ereignisse im Jahr 2027",
-     "source": "SRF",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzBnNkgxekp4c3RRa3V4azVxbW55YXNVUEJTb1p5YVBmMWZKdjAxRUlBYktRUmFnWFRNTUxWUXVaVkJDV2xRRUlwdkREN3YzX19qQ2V0dE9paUxhX216TV91T19qeEt5dWFpY2NQSVVUXzlZVnNBY2lVSEVFZnAxY1lnTTg5SWxLb0lab2RJbnJiU24tN1RRdjBQOUg3bjM3QkxoSTZsTQ?oc=5"
+     "title": "FDP-Spitze und Westschweiz: Streit ums doppelte Mehr bei Bilateralen III",
+     "source": "20 Minuten",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWZSMlF2enhBRTU5X3NfaHRFUmFYa2RhUWNaU0hhMDFRY2kxQUc1Y0xGcHB3bTVQcnJIWGthNDc5YnhtMjNjaFJuQXVGR3dhZ2FHTDhnVlpFYlB5WS1pelhIQnNaV0Fod0lvSHZnSUFndU1Sb2phd2cyLTJUU2FqNnROR3dzYUt5NHRXaUluVHZ3bEJlZ0ViWkI0cWhwT0JPX0xrVzNNMzZhOHh1NnBYVHFPOFAtSkI4LWVjQg?oc=5"
     },
     {
      "title": "Switzerland - Alpine, Multicultural, Neutrality",
@@ -51,22 +51,17 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjVHJyV2N2OVJhV09zaW5lbGt4ZXRGaWdRMzhoYjBFdXltN2hhVW1oUzJqeUdQY0oyQWFXNnNaRWpUQXVzbTZLREJWNUZlTUs0WnkxSVlCZXhwamd4UzJOclg3Vks?oc=5"
     },
     {
-     "title": "Schengen Agreement | Facts, History, & Schengen Area",
-     "source": "Britannica",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tUGtCenpOdzVrODR1NlZrVjdOaWlOQVBZZll6V3M4MTloVU8wNTd4ZENlUWZTTmNHZFBUOVhXVHQ3VnFldlk0Z2dsZFQ1eWxOZzZ2MVY2R2Q4b09rT0xsUQ?oc=5"
-    },
-    {
      "title": "Jahres-SonnTalk: Bilaterale III, Historischer Hitzesommer 2026 und Bundesratswahlen",
      "source": "TVO",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51QkJGeHF0cXV5UGxJZ2JyeTJsb2FlTzFBdklBT3ZMSU5vVWs0U3liWlp0NTF2ZE5FMXFEVW9rMElxNnVMcUd1dzhMYTJfWXJXX1lGMnBDNGRpYmpocEpBY3o3bFdpMzBza3Bn?oc=5"
     },
     {
-     "title": "Switzerland confident that $100 bn investment under EFTA pact will come ahead of 15-year timeline: Goyal",
-     "source": "ET Manufacturing",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNV9iN29nOXZDOHN1U3l3UWhuemdKcXE1T0dJUHptRldjeUNuN3lrWFBLeE5EcV9zYUYzU3VNN3NfcGN0Y3JfLTNxWEFFU0duc2EtbV8wLWx6MUs2T2ZESDlzcHBFTFJ1NTE5M2llem1EY1lwVGpTdFdnZFNTLS15X1hwOVp2RE9SQXd4eGpkb2NpRnJvcURtTjNBeTY3OWdETWs2cFlaS0VBRGREVWUzd2x2Mi1OYnhPanBMSDgzeU5yaVZ5WllKSlR5Y1pGdkhHQWhMMVNoSTZMVEQtXzZoWFZRRHNEV1lNb1IzVTZXQVQ1NkdBM0JyV2U4N1BvR1ppMDdiSDRKalHSAY4CQVVfeXFMUE1uTjZTVmpya3lqOTVTRm5Ua0dkWGhtWV9EUEE1UVhiZHZ0V1puYW1Kb1lDOWtHTXlaSDVtS2JuWTVwS3VRbnNhM2p5MW1jMjU2VTlMVFRtdGI3cUJzMS1ZSU9md2NPRE53TndUWGFBV2JWaF9kZDZVZnhxYWhycXVzNG5RMmp4WmpaVTZhYk9KdnMtaDVRRmdweGU2VUsyQXFxdFk3VXp6Q3dMNkxFeWdTU1Vrb3pCSzU1MWFUUVI0ZDNLclJaV0hCVG5QbVBJYXdoMG1nN3dRZ1ZpQ0NEdThmU241VkJQWXQ1RlVGcmpRRnp2SzdZUlpNRmswRy1UdFB6WXdnTDFPeWlZSm9n?oc=5"
+     "title": "Rückblick auf das Politjahr 2026 - Die SVP machte sich zum Dauerthema",
+     "source": "Plattform J",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1scHpQam9uZzBQaXdLVkJOTTcxTC1halhyY3lLLWtEZjk4Rnp3S2R3WlRtSVlnbTdyTmM1Nk1sZjI3UTU1Q052LUExT0JiUTZjRmJ3?oc=5"
     }
    ],
-   "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 12 Google News headlines"
+   "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 11 Google News headlines"
   },
   "student": {
    "label": "Podría pagar para ser estudiante en Suiza",
@@ -168,6 +163,6 @@
    "generatedBy": "nvidia/nemotron-3.5-super-vl-120b-a12b + 4 Google News headlines"
   }
  },
- "asOf": "2026-12-31",
- "generatedAt": "2027-01-02T06:00:02.796618+00:00"
+ "asOf": "2027-01-01",
+ "generatedAt": "2027-01-02T07:00:02.205831+00:00"
 }
